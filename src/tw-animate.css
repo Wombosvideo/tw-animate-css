@@ -364,7 +364,7 @@
 @utility -zoom-in-* {
   --tw-enter-scale: calc(--value(number) * -1%);
   --tw-enter-scale: calc(--value(ratio) * -1);
-  --tw-enter-scale: --value(--percentage-*, [*]);
+  --tw-enter-scale: calc(--value(--percentage-*, [*]) * -1);
 }
 
 @utility zoom-out {
@@ -378,7 +378,7 @@
 @utility -zoom-out-* {
   --tw-exit-scale: calc(--value(number) * -1%);
   --tw-exit-scale: calc(--value(ratio) * -1);
-  --tw-exit-scale: --value(--percentage-*, [*]);
+  --tw-exit-scale: calc(--value(--percentage-*, [*]) * -1);
 }
 
 @utility spin-in {
@@ -395,7 +395,7 @@
 @utility -spin-in-* {
   --tw-enter-rotate: calc(--value(number) * -1deg);
   --tw-enter-rotate: calc(--value(ratio) * -360deg);
-  --tw-enter-rotate: --value(--rotate-*, [*]);
+  --tw-enter-rotate: calc(--value(--rotate-*, [*]) * -1);
 }
 
 @utility spin-out {
@@ -412,7 +412,7 @@
 @utility -spin-out-* {
   --tw-exit-rotate: calc(--value(number) * -1deg);
   --tw-exit-rotate: calc(--value(ratio) * -360deg);
-  --tw-exit-rotate: --value(--rotate-*, [*]);
+  --tw-exit-rotate: calc(--value(--rotate-*, [*]) * -1);
 }
 
 @utility slide-in-from-top {
