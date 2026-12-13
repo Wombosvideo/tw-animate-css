@@ -42,6 +42,9 @@ jobs:
       - name: Build package
         run: pnpm build
 
+      - name: Update npm for trusted publishing
+        run: npm install --global npm@latest
+
       - name: Prepare main package README
         run: |
           sed -i 's/\[!NOTE\]/ℹ️ **NOTE**  /g' README.md
@@ -51,9 +54,7 @@ jobs:
           sed -i 's/\[!CAUTION\]/⛔ **CAUTION**  /g' README.md
 
       - name: Publish main package to npm
-        run: pnpm publish --provenance --access public --no-git-checks
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+        run: npm publish --provenance --access public
 
       - name: Create and publish alias package
         run: |
@@ -79,6 +80,4 @@ jobs:
           jq '.name = "tailwindcss-animate-x"' package.json > temp.json && mv temp.json package.json
 
           # Publish alias package
-          pnpm publish --provenance --access public --no-git-checks
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+          npm publish --provenance --access public
