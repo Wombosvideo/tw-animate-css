@@ -2,6 +2,9 @@
 
 ## `animation-delay-*`
 
+> [!NOTE]
+> Until the next major version, `delay-*` also sets `animation-delay`, so do not use it on the same element as `animation-delay-*`: which one wins depends on the values. To set a transition delay that differs from the animation delay, use `animation-delay-*` with an arbitrary `[transition-delay:<value>]`.
+
 <table>
 <thead>
 <tr>
