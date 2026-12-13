@@ -19,18 +19,17 @@ jobs:
 
     steps:
       - name: Checkout Repo
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
 
       - name: Install pnpm
-        uses: pnpm/action-setup@v4
+        uses: pnpm/action-setup@v6
 
       - name: Set up Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
-          node-version: latest
-          cache: pnpm
+          node-version: 26
           registry-url: https://registry.npmjs.org
 
       - name: Install dependencies
@@ -38,6 +37,9 @@ jobs:
 
       - name: Build package
         run: pnpm build
+
+      - name: Update npm for trusted publishing
+        run: npm install --global npm@latest
 
       - name: Publish canary to npm
         run: |
@@ -50,16 +52,15 @@ jobs:
           # --- Determine and release the next canary version ---
           current_latest=$(pnpx json -f package.json -a version)
           IFS='.' read -r major minor patch <<<"$current_latest"
-          upcoming_minor="$major.$((minor + 1)).0"
+          upcoming_patch="$major.$minor.$((patch + 1))"
           current_canary=$(npm view "$package_name" dist-tags.canary 2>/dev/null)
-          if [ -z "$current_canary" ]; then
-            release_version="$upcoming_minor-canary.0"
+          if [[ "$current_canary" == "$upcoming_patch-canary."* ]]; then
+            release_version="$upcoming_patch-canary.$((${current_canary##*.} + 1))"
           else
-            IFS='.-' read -r canary_major canary_minor canary_patch canary_tag canary_version <<<"$current_canary"
-            release_version="$canary_major.$canary_minor.$canary_patch-canary.$((canary_version + 1))"
+            release_version="$upcoming_patch-canary.0"
           fi
           pnpx json -I -f package.json -e "this.version=\"$release_version\""
-          pnpm publish --provenance --access public --no-git-checks --tag canary
+          npm publish --provenance --access public --tag canary
           # --- Set the status with the release link ---
           package_url="https://www.npmjs.com/package/$package_name/v/$release_version"
           curl -L \
@@ -74,5 +75,3 @@ jobs:
             -H "Authorization: Bearer ${{ secrets.GITHUB_TOKEN }}" \
             "https://api.github.com/repos/$GITHUB_REPOSITORY/statuses/$GITHUB_SHA" \
             -d "{\"state\": \"success\", \"context\": \"Package released\", \"description\": \"$package_name@$release_version\", \"target_url\": \"$package_url\"}"
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}

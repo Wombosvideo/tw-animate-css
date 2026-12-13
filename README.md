@@ -5,17 +5,21 @@
 [![MIT license](https://img.shields.io/github/license/Wombosvideo/tw-animate-css)]()
 [![GitHub stars](https://img.shields.io/github/stars/Wombosvideo/tw-animate-css?color=blue)](https://github.com/Wombosvideo/tw-animate-css)
 
-A collection of Tailwind CSS v4.0 utilities for creating beautiful animations. Includes ready-to-use animations `accordion-down`, `accordion-up` and `caret-blink`, as well as a set of utilities for creating your own animations.
+A collection of Tailwind CSS v4.0 utilities for creating beautiful animations. Includes ready-to-use animations `animate-accordion-down`, `animate-accordion-up`, `animate-collapsible-down`, `animate-collapsible-up` and `animate-caret-blink`, as well as a set of utilities for creating your own animations.
 
 ---
 
 This package is a replacement for [`tailwindcss-animate`][Original_Plugin_GitHub]. It embraces the new [CSS-first architecture][TailwindCSS_Custom_Utilities], providing a pure CSS solution for adding animation capabilities to your Tailwind CSS project without relying on the legacy JavaScript plugin system or having to define all keywords from scratch.
+
+> [!WARNING]
+> The upcoming release v2.0.0 will include breaking changes. A migration script and a guide will be provided to help you transition smoothly.
 
 ## Table of Contents
 
 - [Getting Started](#getting-started)
   - [NPM](#npm)
   - [Manual Download](#manual-download)
+  - [Tailwind CSS Prefix](#tailwind-css-prefix)
 - [Usage](#usage)
   - [Enter/Exit Animations](#enterexit-animations)
     - [Base Classes](#base-classes)
@@ -90,6 +94,17 @@ This package is a replacement for [`tailwindcss-animate`][Original_Plugin_GitHub
    <!-- And so much more! -->
    ```
 
+### Tailwind CSS Prefix
+
+If you set a [prefix][TailwindCSS_Prefix] on Tailwind CSS, import the prefixed version instead:
+
+```css
+@import "tailwindcss" prefix(tw);
+@import "tw-animate-css/prefix";
+```
+
+Then use the classes with your prefix, for example `tw:animate-in tw:fade-in tw:slide-in-from-top-8`. The default import reads `var(--spacing)`, which Tailwind CSS renames to `var(--tw-spacing)` under a prefix, so slide values in spacing steps only work with the prefixed version.
+
 ## Usage
 
 ### Enter/Exit Animations
@@ -97,7 +112,7 @@ This package is a replacement for [`tailwindcss-animate`][Original_Plugin_GitHub
 To keep the README concise, I'll define a few variables:
 
 - `<io>`: Specify the type of animation. This can be `in` for enter or `out` for exit animations.
-- `<dir>`: Specify the direction of the slide. This can be `in-from-top`, `in-from-bottom`, `in-from-left`, `in-from-right`, `out-to-top`, `out-to-bottom`, `out-to-left` or `out-to-right`.
+- `<dir>`: Specify the direction of the slide. This can be `in-from-top`, `in-from-bottom`, `in-from-left`, `in-from-right`, `in-from-start`, `in-from-end`, `out-to-top`, `out-to-bottom`, `out-to-left`, `out-to-right`, `out-to-start`, or `out-to-end`.
 - `*`: Specify a value to apply. See list of possible values.
 
 #### Base Classes
@@ -124,26 +139,30 @@ To customize the animation parameters, use the following classes:
 
 #### Transform Classes
 
-| Class                         | Description                                                                                                                      |
-| ----------------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
-| [`fade-<io>`][Docs_Fade]      | Fades the element in from or out to `opacity: 0`.                                                                                |
-| [`fade-<io>-*`][Docs_Fade]    | Fades the element in from or out to the specified value. Possible values: Any `<number>` (percentage) or any other `[<value>]`.  |
-| [`zoom-<io>`][Docs_Zoom]      | Zooms the element in from or out to `scale3D(0,0,0)`.                                                                            |
-| [`zoom-<io>-*`][Docs_Zoom]    | Zooms the element in from or out to the specified value. Possible values: Any `<number>` (percentage) or any other `[<value>]`.  |
-| [`spin-<io>`][Docs_Spin]      | Spins the element in from or out to `rotate(30deg)`.                                                                             |
-| [`spin-<io>-*`][Docs_Spin]    | Spins the element in from or out to the specified value. Possible values: Any `<number>` (degrees) or any other `[<value>]`.     |
-| [`slide-<dir>`][Docs_Slide]   | Slides the element in from or out to the specified direction (`100%`).                                                           |
-| [`slide-<dir>-*`][Docs_Slide] | Slides the element in from or out to the specified value. Possible values: Any `<number>` (percentage) or any other `[<value>]`. |
+| Class                         | Description                                                                                                                                                                                                        |
+| ----------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| [`blur-in-*`][Docs_Blur]      | Applies a blur effect on the element when it enters. Possible values: `blur-in`, `blur-in-<number>`, `blur-in-(<custom-property>)`, or `blur-in-[<value>]`.                                                        |
+| [`blur-out-*`][Docs_Blur]     | Applies a blur effect on the element when it exits. Possible values: `blur-out`, `blur-out-<number>`, `blur-out-(<custom-property>)`, or `blur-out-[<value>]`.                                                     |
+| [`fade-<io>`][Docs_Fade]      | Fades the element in from or out to `opacity: 0`.                                                                                                                                                                  |
+| [`fade-<io>-*`][Docs_Fade]    | Fades the element in from or out to the specified value. Possible values: Any `<number>` (percentage) or any other `[<value>]`.                                                                                    |
+| [`zoom-<io>`][Docs_Zoom]      | Zooms the element in from or out to `scale3D(0,0,0)`.                                                                                                                                                              |
+| [`zoom-<io>-*`][Docs_Zoom]    | Zooms the element in from or out to the specified value. Possible values: Any `<number>` (percentage) or any other `[<value>]`.                                                                                    |
+| [`spin-<io>`][Docs_Spin]      | Spins the element in from or out to `rotate(30deg)`.                                                                                                                                                               |
+| [`spin-<io>-*`][Docs_Spin]    | Spins the element in from or out to the specified value. Possible values: Any `<number>` (degrees) or any other `[<value>]`.                                                                                       |
+| [`slide-<dir>`][Docs_Slide]   | Slides the element in from or out to the specified direction (`100%`).                                                                                                                                             |
+| [`slide-<dir>-*`][Docs_Slide] | Slides the element in from or out to the specified value. Possible values: a multiple of 5 from `0` to `100`, a fraction or `full` (percentage), any other whole number (spacing steps), or any other `[<value>]`. |
 
 ### Ready-to-Use Animations
 
-| Class                                  | Description                                                                                                      |
-| -------------------------------------- | ---------------------------------------------------------------------------------------------------------------- |
-| [`accordion-down`][Docs_Accordion]     | Accordion down animation. Requires [`accordion-h-*`][Docs_AccordionHeight] to set to the content's height.       |
-| [`accordion-up`][Docs_Accordion]       | Accordion up animation. Requires [`accordion-h-*`][Docs_AccordionHeight] to set to the content's height.         |
-| [`collapsible-down`][Docs_Collapsible] | Collapsible down animation. Requires [`collapsible-h-*`][Docs_CollapsibleHeight] to set to the content's height. |
-| [`collapsible-up`][Docs_Collapsible]   | Collapsible up animation. Requires [`collapsible-h-*`][Docs_CollapsibleHeight] to set to the content's height.   |
-| [`caret-blink`][Docs_Caret]            | Blinking animation for caret/cursor.                                                                             |
+| Class                                          | Description                                                                                                                                                                                              |
+| ---------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [`animate-accordion-down`][Docs_Accordion]     | Accordion down animation. Requires `--radix-accordion-content-height` or one of the [other accordion content height variables][Docs_Accordion_Content_Height] to be set to the content's height.         |
+| [`animate-accordion-up`][Docs_Accordion]       | Accordion up animation. Requires `--radix-accordion-content-height` or one of the [other accordion content height variables][Docs_Accordion_Content_Height] to be set to the content's height.           |
+| [`animate-collapsible-down`][Docs_Collapsible] | Collapsible down animation. Requires `--radix-collapsible-content-height` or one of the [other collapsible content height variables][Docs_Collapsible_Content_Height] to be set to the content's height. |
+| [`animate-collapsible-up`][Docs_Collapsible]   | Collapsible up animation. Requires `--radix-collapsible-content-height` or one of the [other collapsible content height variables][Docs_Collapsible_Content_Height] to be set to the content's height.   |
+| [`animate-caret-blink`][Docs_Caret]            | Blinking animation for caret/cursor.                                                                                                                                                                     |
+
+By the way, if you don't use some of the above animations, they will not be included in the final CSS file. This is because Tailwind CSS kind of does tree-shaking for you. So, if you don't use `animate-accordion-down`, it won't be included in the final CSS file.
 
 #### Accordion and Collapsible Utilities
 
@@ -153,9 +172,6 @@ For the accordion and collapsible animations to work correctly, you need to set 
 | ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `accordion-h-*`   | Sets the height of the accordion content to the given value. Possible values: Any `<number>` (spacing units) or any other `[<value>]`. This is required for the accordion animations to work correctly.     |
 | `collapsible-h-*` | Sets the height of the collapsible content to the given value. Possible values: Any `<number>` (spacing units) or any other `[<value>]`. This is required for the collapsible animations to work correctly. |
-
-> [!TIP]
-> If you don't use any of the above animations, they will not be included in the final CSS file. This is because Tailwind CSS kind of does tree-shaking for you. So, if you don't use `accordion-down`, it won't be included in the final CSS file.
 
 ## Examples
 
@@ -191,6 +207,8 @@ For the accordion and collapsible animations to work correctly, you need to set 
 </div>
 ```
 
+By default, an element shows again once `animate-out` ends, and shows during the delay before `animate-in` starts. To keep it hidden after an exit, remove it from the layout, or keep it hidden through a delay, see [Start and End State][Docs_Start_End_State].
+
 ## Notes on Compatibility
 
 > [!NOTE]
@@ -204,6 +222,7 @@ For the accordion and collapsible animations to work correctly, you need to set 
 [TailwindCSS_Duration]: https://tailwindcss.com/docs/transition-duration
 [TailwindCSS_Easing]: https://tailwindcss.com/docs/transition-timing-function
 [TailwindCSS_Delay]: https://tailwindcss.com/docs/transition-delay
+[TailwindCSS_Prefix]: https://tailwindcss.com/docs/styling-with-utility-classes#using-the-prefix-option
 [Docs_IO]: ./docs/animations/in-out.md
 [Docs_Duration]: ./docs/parameters/animation-duration.md
 [Docs_Ease]: ./docs/parameters/animation-timing-function.md
@@ -214,15 +233,17 @@ For the accordion and collapsible animations to work correctly, you need to set 
 [Docs_Running]: ./docs/parameters/animation-play-state.md#running
 [Docs_Paused]: ./docs/parameters/animation-play-state.md#paused
 [Docs_Play_State]: ./docs/parameters/animation-play-state.md#play-state-
+[Docs_Blur]: ./docs/transforms/blur.md
 [Docs_Fade]: ./docs/transforms/opacity.md
 [Docs_Zoom]: ./docs/transforms/scale.md
 [Docs_Spin]: ./docs/transforms/rotate.md
 [Docs_Slide]: ./docs/transforms/translate.md
 [Docs_Accordion]: ./docs/animations/accordion.md
-[Docs_AccordionHeight]: ./docs/animations/accordion.md#accordion-h-
+[Docs_Accordion_Content_Height]: ./docs/animations/accordion.md#setting-content-height
 [Docs_Collapsible]: ./docs/animations/collapsible.md
-[Docs_CollapsibleHeight]: ./docs/animations/collapsible.md#collapsible-h-
+[Docs_Collapsible_Content_Height]: ./docs/animations/collapsible.md#setting-content-height
 [Docs_Caret]: ./docs/animations/caret-blink.md
+[Docs_Start_End_State]: ./docs/animations/start-end-state.md
 [MDN_Duration]: https://developer.mozilla.org/en-US/docs/Web/CSS/animation-duration
 [MDN_Ease]: https://developer.mozilla.org/en-US/docs/Web/CSS/animation-timing-function
 [MDN_Delay]: https://developer.mozilla.org/en-US/docs/Web/CSS/animation-delay

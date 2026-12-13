@@ -1,6 +1,6 @@
 {
   "name": "tw-animate-css",
-  "version": "1.3.2",
+  "version": "1.4.0",
   "description": "TailwindCSS v4.0 compatible replacement for `tailwindcss-animate`.",
   "keywords": [
     "accordion",
@@ -35,13 +35,23 @@
     "name": "Luca Bosin",
     "url": "https://github.com/Wombosvideo"
   },
-  "exports": "./dist/tw-animate.css",
+  "type": "module",
+  "exports": {
+    ".": {
+      "style": "./dist/tw-animate.css",
+      "default": "./dist/tw-animate.css"
+    },
+    "./prefix": {
+      "style": "./dist/tw-animate-prefix.css",
+      "default": "./dist/tw-animate-prefix.css"
+    }
+  },
   "main": "./dist/tw-animate.css",
   "files": [
     "dist"
   ],
   "scripts": {
-    "build": "pnpx @tailwindcss/cli -i ./src/tw-animate.css -o ./dist/tw-animate.css -m",
+    "build": "node ./minify.ts ./src/tw-animate.css ./dist/tw-animate.css && node ./transform.ts ./dist/tw-animate.css ./dist/tw-animate-prefix.css && node ./check-dist.ts ./dist/tw-animate.css ./dist/tw-animate-prefix.css",
     "format": "prettier --write --ignore-unknown .",
     "prepare": "simple-git-hooks"
   },
@@ -58,21 +68,18 @@
     "*": "prettier --write --ignore-unknown",
     "package.json": "sort-package-json"
   },
-  "prettier": {
-    "printWidth": 100
-  },
   "devDependencies": {
-    "@commitlint/cli": "^19.8.1",
-    "@commitlint/config-conventional": "^19.8.1",
-    "lint-staged": "^16.1.0",
-    "prettier": "^3.5.3",
-    "simple-git-hooks": "^2.13.0",
-    "sort-package-json": "^3.2.1"
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
+    "@tailwindcss/node": "^4.3.5",
+    "@types/node": "^26.6.12",
+    "lightningcss": "^1.33.0",
+    "lint-staged": "^17.7.0",
+    "prettier": "^3.10.2",
+    "prettier-plugin-tailwindcss": "^0.8.1",
+    "simple-git-hooks": "^2.14.0",
+    "sort-package-json": "^4.1.0",
+    "tailwindcss": "^4.3.5"
   },
-  "packageManager": "pnpm@10.11.0",
-  "pnpm": {
-    "onlyBuiltDependencies": [
-      "simple-git-hooks"
-    ]
-  }
+  "packageManager": "pnpm@12.29.0"
 }

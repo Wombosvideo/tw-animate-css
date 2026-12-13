@@ -12,26 +12,27 @@ concurrency:
 
 permissions:
   id-token: write
+  contents: read
 
 jobs:
   publish:
     name: Publish
+    environment: release
     runs-on: ubuntu-latest
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
 
       - name: Install pnpm
-        uses: pnpm/action-setup@v4
+        uses: pnpm/action-setup@v6
 
       - name: Set up Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
-          node-version: latest
-          cache: pnpm
+          node-version: 26
           registry-url: https://registry.npmjs.org
 
       - name: Install dependencies
@@ -40,13 +41,19 @@ jobs:
       - name: Build package
         run: pnpm build
 
+      - name: Update npm for trusted publishing
+        run: npm install --global npm@latest
+
       - name: Prepare main package README
-        run: sed -i 's/\[!NOTE\]/ℹ️ **NOTE**  /g' README.md
+        run: |
+          sed -i 's/\[!NOTE\]/ℹ️ **NOTE**  /g' README.md
+          sed -i 's/\[!TIP\]/💡 **TIP**  /g' README.md
+          sed -i 's/\[!IMPORTANT\]/❗ **IMPORTANT**  /g' README.md
+          sed -i 's/\[!WARNING\]/⚠️ **WARNING**  /g' README.md
+          sed -i 's/\[!CAUTION\]/⛔ **CAUTION**  /g' README.md
 
       - name: Publish main package to npm
-        run: pnpm publish --provenance --access public --no-git-checks
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+        run: npm publish --provenance --access public
 
       - name: Create and publish alias package
         run: |
@@ -72,6 +79,4 @@ jobs:
           jq '.name = "tailwindcss-animate-x"' package.json > temp.json && mv temp.json package.json
 
           # Publish alias package
-          pnpm publish --provenance --access public --no-git-checks
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+          npm publish --provenance --access public
