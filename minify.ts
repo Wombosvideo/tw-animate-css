@@ -1,0 +1,21 @@
+#!/usr/bin/env node
+/**
+ * Script to minify the source CSS with Lightning CSS alone.
+ * The Tailwind CLI compiles any file holding `@theme` since 4.1.14, which drops every unused block,
+ * so the library's source CSS is only minified here, the way the CLI passed it through before.
+ */
+
+import { readFileSync, writeFileSync } from "fs";
+import { resolve } from "path";
+import { transform } from "lightningcss";
+
+const [input, output] = process.argv.slice(2).map((arg) => resolve(arg));
+if (!input || !output) {
+  console.error("Usage: node minify.ts <input-file> <output-file>");
+  process.exit(1);
+}
+
+const minify = (code: Uint8Array) =>
+  transform({ filename: input, code, minify: true, errorRecovery: true }).code;
+writeFileSync(output, minify(minify(readFileSync(input))));
+console.log(`Minified ${input} to ${output}`);
