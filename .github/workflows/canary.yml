@@ -58,9 +58,10 @@ jobs:
           for attempt in 1 2 3 4 5; do
             release_version="$upcoming_patch-canary.$n"
             pnpx json -I -f package.json -e "this.version=\"$release_version\""
-            if npm publish --provenance --access public --tag canary 2>publish.err; then published=1; break; fi
+            if npm publish --provenance --access public --tag canary 2>publish.err; then published=1; fi
             cat publish.err >&2
-            grep -q E409 publish.err || exit 1
+            [ -z "$published" ] || break
+            grep -qE 'E409|cannot publish over the previously published version' publish.err || exit 1
             n=$((n + 1))
           done
           [ -n "$published" ] || exit 1
