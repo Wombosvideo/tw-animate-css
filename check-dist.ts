@@ -2,7 +2,7 @@
 /**
  * Script to check that each built file still holds the theme, utilities and keyframes,
  * and that a Tailwind app importing it gets the `animate-in` and `animate-out` keyframes.
- * A Tailwind CLI that drops the blocks would otherwise produce a nearly empty file.
+ * A minifier or a source change that drops them would otherwise ship a nearly empty file.
  */
 
 import { readFileSync } from "fs";

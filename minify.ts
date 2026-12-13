@@ -15,8 +15,23 @@ if (!input || !output) {
   process.exit(1);
 }
 
-const minify = (code: Uint8Array) =>
-  transform({ filename: input, code, minify: true, errorRecovery: true }).code;
+// Lightning CSS does not know Tailwind's own at-rules and keeps them as written, so only other warnings matter.
+const tailwindAtRules = ["theme", "utility"];
+
+function minify(code: Uint8Array) {
+  const result = transform({ filename: input, code, minify: true, errorRecovery: true });
+  const warnings = result.warnings.filter(
+    (warning) => !(warning.type === "AtRuleInvalid" && tailwindAtRules.includes(warning.value)),
+  );
+  for (const warning of warnings) {
+    console.error(
+      `${warning.loc.filename}:${warning.loc.line}:${warning.loc.column} ${warning.message}`,
+    );
+  }
+  if (warnings.length) process.exit(1);
+  return result.code;
+}
+
 mkdirSync(dirname(output), { recursive: true });
 writeFileSync(output, minify(minify(readFileSync(input))));
 console.log(`Minified ${input} to ${output}`);
