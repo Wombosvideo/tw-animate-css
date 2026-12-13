@@ -62,7 +62,7 @@ jobs:
             cat publish.err >&2
             [ -z "$published" ] || break
             grep -qE 'E409|cannot publish over the previously published version' publish.err || exit 1
-            [ "$attempt" = 5 ] || sleep "${CANARY_CLASH_WAIT:-180}"
+            [ "$attempt" = 5 ] || sleep 180
           done
           [ -n "$published" ] || exit 1
           # --- Set the status with the release link ---
