@@ -5,8 +5,8 @@
  * so the library's source CSS is only minified here, the way the CLI passed it through before.
  */
 
-import { readFileSync, writeFileSync } from "fs";
-import { resolve } from "path";
+import { mkdirSync, readFileSync, writeFileSync } from "fs";
+import { dirname, resolve } from "path";
 import { transform } from "lightningcss";
 
 const [input, output] = process.argv.slice(2).map((arg) => resolve(arg));
@@ -17,5 +17,6 @@ if (!input || !output) {
 
 const minify = (code: Uint8Array) =>
   transform({ filename: input, code, minify: true, errorRecovery: true }).code;
+mkdirSync(dirname(output), { recursive: true });
 writeFileSync(output, minify(minify(readFileSync(input))));
 console.log(`Minified ${input} to ${output}`);
