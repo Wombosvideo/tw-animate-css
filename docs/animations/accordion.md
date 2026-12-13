@@ -37,7 +37,10 @@ animation: accordion-down var(--tw-duration, 200ms) ease-out;
         --bits-accordion-content-height,
         var(
           --reka-accordion-content-height,
-          var(--kb-accordion-content-height, var(--ngp-accordion-content-height, auto))
+          var(
+            --kb-accordion-content-height,
+            var(--ngp-accordion-content-height, var(--accordion-panel-height, auto))
+          )
         )
       )
     );
@@ -84,7 +87,10 @@ animation: accordion-up var(--tw-duration, 200ms) ease-out;
         --bits-accordion-content-height,
         var(
           --reka-accordion-content-height,
-          var(--kb-accordion-content-height, var(--ngp-accordion-content-height, auto))
+          var(
+            --kb-accordion-content-height,
+            var(--ngp-accordion-content-height, var(--accordion-panel-height, auto))
+          )
         )
       )
     );
@@ -109,6 +115,7 @@ Until browser support for [`interpolate-size: allow-keywords`][MDN_Interpolate_S
 - `--reka-accordion-content-height` as in the [Reka documentation][Reka_Docs]
 - `--kb-accordion-content-height` as in the [Kobalte documentation][Kobalte_Docs]
 - `--ngp-accordion-content-height` as in the [Angular Primitives documentation][Angular_Primitives_Docs]
+- `--accordion-panel-height` as in the [Base UI documentation][Base_UI_Docs]
 
 ### HTML
 
@@ -235,6 +242,27 @@ Angular Primitives automatically sets the `--ngp-accordion-content-height` varia
 
 Learn more about Angular Primitives' accordion primitive in the [Angular Primitives documentation][Angular_Primitives_Docs].
 
+### Using Base UI (React)
+
+Base UI automatically sets the `--accordion-panel-height` variable. Just use the headless accordion component primitive!
+
+```jsx
+import { Accordion } from "@base-ui/react/accordion";
+
+export default () => (
+  <Accordion.Root>
+    <Accordion.Item>
+      <Accordion.Header>
+        <Accordion.Trigger />
+      </Accordion.Header>
+      <Accordion.Panel />
+    </Accordion.Item>
+  </Accordion.Root>
+);
+```
+
+Learn more about Base UI's accordion component in the [Base UI documentation][Base_UI_Docs].
+
 <!-- Links -->
 
 [MDN_Interpolate_Size]: https://developer.mozilla.org/en-US/docs/Web/CSS/interpolate-size
@@ -243,3 +271,4 @@ Learn more about Angular Primitives' accordion primitive in the [Angular Primiti
 [Reka_Docs]: https://reka-ui.com/docs/components/accordion#content
 [Kobalte_Docs]: https://kobalte.dev/docs/core/components/accordion#animating-content-size
 [Angular_Primitives_Docs]: https://angularprimitives.com/primitives/accordion#ngpaccordioncontent
+[Base_UI_Docs]: https://base-ui.com/react/components/accordion#panel
