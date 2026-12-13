@@ -23,14 +23,14 @@ To hide the element with `display: none` once it has faded out, use Tailwind's o
 
 ```html
 <div
-  class="opacity-100 transition-all transition-discrete duration-500 data-[state=hide]:hidden data-[state=hide]:opacity-0 starting:opacity-0"
+  class="transition-all transition-discrete duration-500 data-[state=hide]:hidden data-[state=hide]:opacity-0 starting:opacity-0"
   data-state="show"
 >
   Fades out, then takes no space when data-state is "hide".
 </div>
 ```
 
-`transition-discrete` keeps the element displayed until the fade ends, then applies `hidden`, so the elements after it move up. `starting:opacity-0` fades it in again when `data-state` goes back to `show`. Use it when the element should stop taking up space after its exit.
+`transition-discrete` keeps the element displayed until the fade ends, then applies `hidden`, so the elements after it move up. `starting:opacity-0` fades it in when it first renders, and again when `data-state` goes back to `show`. Use it when the element should stop taking up space after its exit.
 
 > [!NOTE]
 > As of Firefox 162, Firefox does not transition `display`, so the element hides at once, without the fade out. The fade in still works.
