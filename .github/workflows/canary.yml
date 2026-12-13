@@ -39,6 +39,9 @@ jobs:
       - name: Build package
         run: pnpm build
 
+      - name: Update npm for trusted publishing
+        run: npm install --global npm@latest
+
       - name: Publish canary to npm
         run: |
           # --- Check if package exists in npm registry ---
@@ -59,7 +62,7 @@ jobs:
             release_version="$canary_major.$canary_minor.$canary_patch-canary.$((canary_version + 1))"
           fi
           pnpx json -I -f package.json -e "this.version=\"$release_version\""
-          pnpm publish --provenance --access public --no-git-checks --tag canary
+          npm publish --provenance --access public --tag canary
           # --- Set the status with the release link ---
           package_url="https://www.npmjs.com/package/$package_name/v/$release_version"
           curl -L \
@@ -74,5 +77,3 @@ jobs:
             -H "Authorization: Bearer ${{ secrets.GITHUB_TOKEN }}" \
             "https://api.github.com/repos/$GITHUB_REPOSITORY/statuses/$GITHUB_SHA" \
             -d "{\"state\": \"success\", \"context\": \"Package released\", \"description\": \"$package_name@$release_version\", \"target_url\": \"$package_url\"}"
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
