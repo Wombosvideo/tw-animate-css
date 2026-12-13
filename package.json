@@ -69,22 +69,17 @@
     "package.json": "sort-package-json"
   },
   "devDependencies": {
-    "@commitlint/cli": "^19.8.1",
-    "@commitlint/config-conventional": "^19.8.1",
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
     "@tailwindcss/node": "^4.3.5",
-    "@types/node": "^24.5.2",
+    "@types/node": "^26.6.12",
     "lightningcss": "^1.33.0",
-    "lint-staged": "^16.2.0",
-    "prettier": "^3.7.4",
-    "prettier-plugin-tailwindcss": "^0.7.2",
-    "simple-git-hooks": "^2.13.1",
-    "sort-package-json": "^3.4.0",
+    "lint-staged": "^17.7.0",
+    "prettier": "^3.10.2",
+    "prettier-plugin-tailwindcss": "^0.8.1",
+    "simple-git-hooks": "^2.14.0",
+    "sort-package-json": "^4.1.0",
     "tailwindcss": "^4.3.5"
   },
-  "packageManager": "pnpm@10.17.1",
-  "pnpm": {
-    "onlyBuiltDependencies": [
-      "simple-git-hooks"
-    ]
-  }
+  "packageManager": "pnpm@12.29.0"
 }
