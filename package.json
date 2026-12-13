@@ -49,7 +49,7 @@
     "dist"
   ],
   "scripts": {
-    "build": "pnpx @tailwindcss/cli -i ./src/tw-animate.css -o ./dist/tw-animate.css -m && node ./transform.ts ./dist/tw-animate.css ./dist/tw-animate-prefix.css",
+    "build": "tailwindcss -i ./src/tw-animate.css -o ./dist/tw-animate.css -m && node ./transform.ts ./dist/tw-animate.css ./dist/tw-animate-prefix.css && node ./check-dist.ts ./dist/tw-animate.css ./dist/tw-animate-prefix.css",
     "format": "prettier --write --ignore-unknown .",
     "prepare": "simple-git-hooks"
   },
@@ -69,6 +69,7 @@
   "devDependencies": {
     "@commitlint/cli": "^19.8.1",
     "@commitlint/config-conventional": "^19.8.1",
+    "@tailwindcss/cli": "4.1.13",
     "@types/node": "^24.5.2",
     "lint-staged": "^16.2.0",
     "prettier": "^3.7.4",
