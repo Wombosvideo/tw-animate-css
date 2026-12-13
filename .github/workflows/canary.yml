@@ -53,13 +53,12 @@ jobs:
           # --- Determine and release the next canary version ---
           current_latest=$(pnpx json -f package.json -a version)
           IFS='.' read -r major minor patch <<<"$current_latest"
-          upcoming_minor="$major.$((minor + 1)).0"
+          upcoming_patch="$major.$minor.$((patch + 1))"
           current_canary=$(npm view "$package_name" dist-tags.canary 2>/dev/null)
-          if [ -z "$current_canary" ]; then
-            release_version="$upcoming_minor-canary.0"
+          if [[ "$current_canary" == "$upcoming_patch-canary."* ]]; then
+            release_version="$upcoming_patch-canary.$((${current_canary##*.} + 1))"
           else
-            IFS='.-' read -r canary_major canary_minor canary_patch canary_tag canary_version <<<"$current_canary"
-            release_version="$canary_major.$canary_minor.$canary_patch-canary.$((canary_version + 1))"
+            release_version="$upcoming_patch-canary.0"
           fi
           pnpx json -I -f package.json -e "this.version=\"$release_version\""
           npm publish --provenance --access public --tag canary
