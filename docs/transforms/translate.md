@@ -5,6 +5,9 @@ Translate transforms can be used to slide elements in and out from different dir
 > [!NOTE]
 > You also need to apply [`animate-in`][Animate_in] or [`animate-out`][Animate_out] classes respectively.
 
+> [!NOTE]
+> A `<number>` is spacing steps, so `slide-in-from-top-8` slides by `2rem` with the default spacing. A multiple of 5 from `0` to `100` is the exception: it is a percentage of the element, so `slide-in-from-top-50` slides by `50%`. A fraction such as `1/2`, and `full`, are percentages too.
+
 ## `slide-in-from-top-*`
 
 <table>
