@@ -53,14 +53,17 @@ jobs:
           current_latest=$(pnpx json -f package.json -a version)
           IFS='.' read -r major minor patch <<<"$current_latest"
           upcoming_patch="$major.$minor.$((patch + 1))"
-          current_canary=$(npm view "$package_name" dist-tags.canary 2>/dev/null)
-          if [[ "$current_canary" == "$upcoming_patch-canary."* ]]; then
-            release_version="$upcoming_patch-canary.$((${current_canary##*.} + 1))"
-          else
-            release_version="$upcoming_patch-canary.0"
-          fi
-          pnpx json -I -f package.json -e "this.version=\"$release_version\""
-          npm publish --provenance --access public --tag canary
+          last=$(npm view "$package_name" versions --json 2>/dev/null | tr -d ' ",[]' | grep "^$upcoming_patch-canary\." | sed 's/.*\.//' | sort -n | tail -1 || true)
+          n=$(( ${last:--1} + 1 )) published=
+          for attempt in 1 2 3 4 5; do
+            release_version="$upcoming_patch-canary.$n"
+            pnpx json -I -f package.json -e "this.version=\"$release_version\""
+            if npm publish --provenance --access public --tag canary 2>publish.err; then published=1; break; fi
+            cat publish.err >&2
+            grep -q E409 publish.err || exit 1
+            n=$((n + 1))
+          done
+          [ -n "$published" ] || exit 1
           # --- Set the status with the release link ---
           package_url="https://www.npmjs.com/package/$package_name/v/$release_version"
           curl -L \
