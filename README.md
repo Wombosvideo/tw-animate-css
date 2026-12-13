@@ -198,6 +198,8 @@ By the way, if you don't use some of the above animations, they will not be incl
 </div>
 ```
 
+By default, an element shows again once `animate-out` ends, and shows during the delay before `animate-in` starts. To keep it hidden after an exit, remove it from the layout, or keep it hidden through a delay, see [Start and End State][Docs_Start_End_State].
+
 ## Notes on Compatibility
 
 > [!NOTE]
@@ -232,6 +234,7 @@ By the way, if you don't use some of the above animations, they will not be incl
 [Docs_Collapsible]: ./docs/animations/collapsible.md
 [Docs_Collapsible_Content_Height]: ./docs/animations/collapsible.md#setting-content-height
 [Docs_Caret]: ./docs/animations/caret-blink.md
+[Docs_Start_End_State]: ./docs/animations/start-end-state.md
 [MDN_Duration]: https://developer.mozilla.org/en-US/docs/Web/CSS/animation-duration
 [MDN_Ease]: https://developer.mozilla.org/en-US/docs/Web/CSS/animation-timing-function
 [MDN_Delay]: https://developer.mozilla.org/en-US/docs/Web/CSS/animation-delay
