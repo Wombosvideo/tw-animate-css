@@ -212,6 +212,9 @@ Learn more in the [rotate](docs/reference/transforms/spin.md) documentation.
 
 Use the `slide-in-from-{side}-{amount}` and `slide-out-to-{side}-{amount}` utilities to set where an element enters from or exits to, where `{side}` is `top`, `bottom`, `left`, `right`, `start` or `end`. A `-` prefix negates the amount, such as `-slide-in-from-top-4`.
 
+> [!TIP]
+> A slide value that is a multiple of 5 from `0` to `100` is a percentage, so `slide-in-from-top-10` slides by `10%`, and it keeps that meaning until the next major version. Write `slide-in-from-top-1/10` or `slide-in-from-top-[10%]` for a percentage, and a spacing number otherwise, such as `slide-in-from-top-0.5`, `slide-in-from-top-px` or `slide-in-from-top-[2.5rem]` for 10 spacing steps with the default spacing.
+
 ```html
 <div class="animate-in slide-in-from-top">...</div>
 <div class="animate-in slide-in-from-left-8">...</div>

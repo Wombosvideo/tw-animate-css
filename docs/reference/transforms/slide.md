@@ -6,7 +6,10 @@ Utilities for setting the offset an element slides in from or out to.
 > You also need to apply [`animate-in`][Animate_in] or [`animate-out`][Animate_out] classes respectively.
 
 > [!NOTE]
-> A whole number is spacing steps, so `slide-in-from-top-8` slides by `2rem` with the default spacing. A multiple of 5 from `0` to `100` is the exception: it is a percentage of the element, so `slide-in-from-top-50` slides by `50%`. A fraction such as `1/2`, and `full`, are percentages too. A multiple of 5 writes both forms, and the percentage, written second, wins, as the `-50` rows below show. A value that is not a whole number, such as `slide-in-from-top-2.5`, writes no rule. A custom property works bare, such as `slide-in-from-top-(--my-offset)`, or with a type hint, such as `slide-in-from-top-(length:--my-offset)`.
+> A number is spacing steps, so `slide-in-from-top-8` slides by `2rem` with the default spacing. It can step by `0.25`, such as `slide-in-from-top-0.5`, and `px` is `1px`, the same as Tailwind CSS's `translate-y-*`. A multiple of 5 from `0` to `100` is the exception: it is a percentage of the element, so `slide-in-from-top-50` slides by `50%`. A fraction such as `1/2`, and `full`, are percentages too. A multiple of 5 writes both forms, and the percentage, written second, wins, as the `-50` rows below show. A number off the `0.25` steps, such as `slide-in-from-top-0.3`, writes no rule. A custom property works bare, such as `slide-in-from-top-(--my-offset)`, or with a type hint, such as `slide-in-from-top-(length:--my-offset)`.
+
+> [!TIP]
+> To make a value read the same way in every version, write a fraction or an arbitrary value for a percentage, such as `slide-in-from-top-1/10` or `slide-in-from-top-[10%]`, and a spacing number otherwise. A multiple of 5 from `0` to `100` keeps reading as a percentage until the next major version, so `slide-in-from-top-10` slides by `10%`: for 10 spacing steps with the default spacing, write `slide-in-from-top-[2.5rem]`.
 
 > [!WARNING]
 > In older browsers (Safari before 16.4, Firefox before 128), a slide class with a value that is not a length, such as the v3 shorthand `slide-in-from-top-[--x]` or `[45deg]`, can drop a zoom or spin on the same element. The typed form `slide-in-from-top-(length:--x)` works everywhere.
