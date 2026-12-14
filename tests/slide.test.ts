@@ -1,6 +1,6 @@
 /**
  * Pins what every slide utility compiles to today, for each kind of value, so a change shows up in the snapshot.
- * A bare number that is a multiple of 5 from 0 to 100 reads as a percentage and any other as spacing (issue #49).
+ * A bare number that is a multiple of 5 from 0 to 100 reads as a percentage and any other as spacing (Wombosvideo/tw-animate-css#49).
  */
 
 import { readFileSync } from "node:fs";
