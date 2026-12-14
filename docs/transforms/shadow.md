@@ -24,6 +24,7 @@ Every class below sets the animation's timing from the same parameters as `anima
 | `shadow-in-<size>`              | `--tw-enter-shadow: var(--shadow-<size>);`<br>`animation: enter <timing>, enter-shadow <timing>;`   |
 | `shadow-in-(<custom-property>)` | `--tw-enter-shadow: var(<custom-property>);`<br>`animation: enter <timing>, enter-shadow <timing>;` |
 | `shadow-in-[<value>]`           | `--tw-enter-shadow: <value>;`<br>`animation: enter <timing>, enter-shadow <timing>;`                |
+
 ## `shadow-out-*`
 
 | Class                            | Properties                                                                                       |
@@ -32,6 +33,7 @@ Every class below sets the animation's timing from the same parameters as `anima
 | `shadow-out-<size>`              | `--tw-exit-shadow: var(--shadow-<size>);`<br>`animation: exit <timing>, exit-shadow <timing>;`   |
 | `shadow-out-(<custom-property>)` | `--tw-exit-shadow: var(<custom-property>);`<br>`animation: exit <timing>, exit-shadow <timing>;` |
 | `shadow-out-[<value>]`           | `--tw-exit-shadow: <value>;`<br>`animation: exit <timing>, exit-shadow <timing>;`                |
+
 ## Example
 
 ```html

@@ -13,6 +13,7 @@ While technically not a transform, opacity can be used to fade elements in and o
 | `fade-in-<number>`            | `--tw-enter-opacity: calc(<number> / 100);`   |
 | `fade-in-(<custom-property>)` | `--tw-enter-opacity: var(<custom-property>);` |
 | `fade-in-[<value>]`           | `--tw-enter-opacity: <value>;`                |
+
 ## `fade-out-*`
 
 | Class                          | Properties                                   |
@@ -21,6 +22,7 @@ While technically not a transform, opacity can be used to fade elements in and o
 | `fade-out-<number>`            | `--tw-exit-opacity: calc(<number> / 100);`   |
 | `fade-out-(<custom-property>)` | `--tw-exit-opacity: var(<custom-property>);` |
 | `fade-out-[<value>]`           | `--tw-exit-opacity: <value>;`                |
+
 ## Usage
 
 ```html

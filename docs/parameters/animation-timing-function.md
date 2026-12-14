@@ -15,6 +15,7 @@ With the default theme, `--ease-in` is `cubic-bezier(0.4, 0, 1, 1)`, `--ease-out
 | `ease-initial`             | `--tw-ease: initial;`                                                                         |
 | `ease-(<custom-property>)` | `--tw-ease: var(<custom-property>);`<br>`transition-timing-function: var(<custom-property>);` |
 | `ease-[<value>]`           | `--tw-ease: <value>;`<br>`transition-timing-function: <value>;`                               |
+
 > [!NOTE]
 > This utility is not defined in `tw-animate-css` and is included only for completeness. Check out the [Tailwind CSS documentation][TailwindCSS_Easing] to see the actual implementation.
 

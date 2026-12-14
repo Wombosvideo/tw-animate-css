@@ -19,6 +19,7 @@ Rotate transforms can be used to spin elements in and out with a rotation animat
 | `spin-in-<number>`            | `--tw-enter-rotate: calc(<number> * 1deg);`  |
 | `spin-in-(<custom-property>)` | `--tw-enter-rotate: var(<custom-property>);` |
 | `spin-in-[<value>]`           | `--tw-enter-rotate: <value>;`                |
+
 ## `spin-out-*`
 
 | Class                          | Properties                                  |
@@ -27,6 +28,7 @@ Rotate transforms can be used to spin elements in and out with a rotation animat
 | `spin-out-<number>`            | `--tw-exit-rotate: calc(<number> * 1deg);`  |
 | `spin-out-(<custom-property>)` | `--tw-exit-rotate: var(<custom-property>);` |
 | `spin-out-[<value>]`           | `--tw-exit-rotate: <value>;`                |
+
 ## Usage
 
 ```html

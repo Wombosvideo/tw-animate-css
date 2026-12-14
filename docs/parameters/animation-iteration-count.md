@@ -11,6 +11,7 @@ Utilities for setting how many times an animation runs.
 | `repeat-initial`             | `animation-iteration-count: initial;`<br>`--tw-animation-iteration-count: initial;`                               |
 | `repeat-(<custom-property>)` | `animation-iteration-count: var(<custom-property>);`<br>`--tw-animation-iteration-count: var(<custom-property>);` |
 | `repeat-[<value>]`           | `animation-iteration-count: <value>;`<br>`--tw-animation-iteration-count: <value>;`                               |
+
 ## Usage
 
 ```html

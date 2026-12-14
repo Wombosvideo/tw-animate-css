@@ -13,6 +13,7 @@ Utilities for setting how long an animation waits before it starts.
 | `animation-delay-initial`             | `--tw-animation-delay: initial;`<br>`animation-delay: initial;`                               |
 | `animation-delay-(<custom-property>)` | `--tw-animation-delay: var(<custom-property>);`<br>`animation-delay: var(<custom-property>);` |
 | `animation-delay-[<value>]`           | `--tw-animation-delay: <value>;`<br>`animation-delay: <value>;`                               |
+
 ## `delay-*`
 
 | Class                       | Properties                                                                                                                                   |
@@ -21,6 +22,7 @@ Utilities for setting how long an animation waits before it starts.
 | `delay-initial`             | `animation-delay: initial;`<br>`--tw-animation-delay: initial;`                                                                              |
 | `delay-(<custom-property>)` | `transition-delay: var(<custom-property>);`<br>`animation-delay: var(<custom-property>);`<br>`--tw-animation-delay: var(<custom-property>);` |
 | `delay-[<value>]`           | `transition-delay: <value>;`<br>`animation-delay: <value>;`<br>`--tw-animation-delay: <value>;`                                              |
+
 ## Usage
 
 ```html

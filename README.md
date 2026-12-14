@@ -120,54 +120,60 @@ To keep the README concise, I'll define a few variables:
 
 #### Base Classes
 
-| Class                     | Description                                                                                                |
-| ------------------------- | ---------------------------------------------------------------------------------------------------------- |
-| [`animate-<io>`][Docs_IO] | Base class for enter/exit animations. This needs to be applied in order for enter/exit animations to work. |
+> Every enter or exit animation needs its base class.
+
+| Class                     | What it does                     | Values      |
+| ------------------------- | -------------------------------- | ----------- |
+| [`animate-<io>`][Docs_IO] | runs the enter or exit animation | `in`, `out` |
 
 #### Parameter Classes
 
-To customize the animation parameters, use the following classes:
+> Customize the animation's duration, easing, delay, repeat, direction, fill mode and play state.
 
-| Class                                   | Description                                                                                                                                                                                                                                                       |
-| --------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [`duration-*`][Docs_Duration]           | Sets `--tw-duration`, which the enter, exit, accordion, collapsible and shadow animations read as their [`animation-duration`][MDN_Duration], and Tailwind's `transition-duration`, see [Tailwind CSS docs][TailwindCSS_Duration]. Defaults to `duration-150`.    |
-| [`animation-duration-*`][Docs_Duration] | Sets [`animation-duration`][MDN_Duration] alone. Possible values: Any `<number>`, `initial`, or any other `[<value>]`.                                                                                                                                            |
-| [`ease-*`][Docs_Ease]                   | Sets `--tw-ease`, which the enter, exit, accordion, collapsible and shadow animations read as their [`animation-timing-function`][MDN_Ease], and Tailwind's `transition-timing-function`, see [Tailwind CSS docs][TailwindCSS_Easing]. Defaults to `ease-[ease]`. |
-| [`delay-*`][Docs_Delay]                 | Sets [`animation-delay`][MDN_Delay]. Possible values: Any `<number>`, `initial`, or any other `[<value>]`.                                                                                                                                                        |
-| [`animation-delay-*`][Docs_Delay]       | Sets [`animation-delay`][MDN_Delay] alone. Possible values: Any `<number>`, `initial`, or any other `[<value>]`.                                                                                                                                                  |
-| [`repeat-*`][Docs_Repeat]               | Sets [`animation-iteration-count`][MDN_Repeat]. Possible values: Any `<number>`, `infinite`, `initial` or any other `[<value>]`.                                                                                                                                  |
-| [`direction-*`][Docs_Direction]         | Sets [`animation-direction`][MDN_Direction]. Possible values: `normal`, `reverse`, `alternate`, `alternate-reverse`, `initial` or any other `[<value>]`.                                                                                                          |
-| [`fill-mode-*`][Docs_Fill_Mode]         | Sets [`animation-fill-mode`][MDN_Fill_Mode]. Possible values: `none`, `forwards`, `backwards`, `both`, `initial` or any other `[<value>]`.                                                                                                                        |
-| [`running`][Docs_Running]               | Sets [`animation-play-state`][MDN_Play_State] to `running`.                                                                                                                                                                                                       |
-| [`paused`][Docs_Paused]                 | Sets [`animation-play-state`][MDN_Play_State] to `paused`.                                                                                                                                                                                                        |
-| [`play-state-*`][Docs_Play_State]       | Sets [`animation-play-state`][MDN_Play_State]. Possible values: `initial` or any other `[<value>]`.                                                                                                                                                               |
+| Class                                   | What it does                                               | Values                                                                         |
+| --------------------------------------- | ---------------------------------------------------------- | ------------------------------------------------------------------------------ |
+| [`duration-*`][Docs_Duration]           | sets the animation and transition duration[^duration]      | `<number>`, `initial`, `(<custom-property>)`, `[<value>]`                      |
+| [`animation-duration-*`][Docs_Duration] | sets [`animation-duration`][MDN_Duration] alone            | `<number>`, `initial`, `[<value>]`                                             |
+| [`ease-*`][Docs_Ease]                   | sets the animation and transition easing[^ease]            | `linear`, `in`, `out`, `in-out`, `initial`, `(<custom-property>)`, `[<value>]` |
+| [`delay-*`][Docs_Delay]                 | sets [`animation-delay`][MDN_Delay]                        | `<number>`, `initial`, `[<value>]`                                             |
+| [`animation-delay-*`][Docs_Delay]       | sets [`animation-delay`][MDN_Delay] alone                  | `<number>`, `initial`, `[<value>]`                                             |
+| [`repeat-*`][Docs_Repeat]               | sets [`animation-iteration-count`][MDN_Repeat]             | `<number>`, `infinite`, `initial`, `[<value>]`                                 |
+| [`direction-*`][Docs_Direction]         | sets [`animation-direction`][MDN_Direction]                | `normal`, `reverse`, `alternate`, `alternate-reverse`, `initial`, `[<value>]`  |
+| [`fill-mode-*`][Docs_Fill_Mode]         | sets [`animation-fill-mode`][MDN_Fill_Mode]                | `none`, `forwards`, `backwards`, `both`, `initial`, `[<value>]`                |
+| [`running`][Docs_Running]               | sets [`animation-play-state`][MDN_Play_State] to `running` | -                                                                              |
+| [`paused`][Docs_Paused]                 | sets [`animation-play-state`][MDN_Play_State] to `paused`  | -                                                                              |
+| [`play-state-*`][Docs_Play_State]       | sets [`animation-play-state`][MDN_Play_State]              | `initial`, `[<value>]`                                                         |
 
 #### Transform Classes
 
-| Class                         | Description                                                                                                                                                                                                        |
-| ----------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| [`blur-in-*`][Docs_Blur]      | Applies a blur effect on the element when it enters. Possible values: `blur-in`, `blur-in-<number>`, `blur-in-(<custom-property>)`, or `blur-in-[<value>]`.                                                        |
-| [`blur-out-*`][Docs_Blur]     | Applies a blur effect on the element when it exits. Possible values: `blur-out`, `blur-out-<number>`, `blur-out-(<custom-property>)`, or `blur-out-[<value>]`.                                                     |
-| [`fade-<io>`][Docs_Fade]      | Fades the element in from or out to `opacity: 0`.                                                                                                                                                                  |
-| [`fade-<io>-*`][Docs_Fade]    | Fades the element in from or out to the specified value. Possible values: Any `<number>` (percentage) or any other `[<value>]`.                                                                                    |
-| [`zoom-<io>`][Docs_Zoom]      | Zooms the element in from or out to `scale3D(0,0,0)`.                                                                                                                                                              |
-| [`zoom-<io>-*`][Docs_Zoom]    | Zooms the element in from or out to the specified value. Possible values: Any `<number>` (percentage) or any other `[<value>]`. A `-` prefix negates it, such as `-zoom-in-50`.                                    |
-| [`spin-<io>`][Docs_Spin]      | Spins the element in from or out to `rotate(30deg)`. A `-` prefix negates it, such as `-spin-in`.                                                                                                                  |
-| [`spin-<io>-*`][Docs_Spin]    | Spins the element in from or out to the specified value. Possible values: Any `<number>` (degrees) or any other `[<value>]`. A `-` prefix negates it, such as `-spin-in-90`.                                       |
-| [`slide-<dir>`][Docs_Slide]   | Slides the element in from or out to the specified direction (`100%`).                                                                                                                                             |
-| [`slide-<dir>-*`][Docs_Slide] | Slides the element in from or out to the specified value. Possible values: a multiple of 5 from `0` to `100`, a fraction or `full` (percentage), any other whole number (spacing steps), or any other `[<value>]`. |
-| [`shadow-<io>`][Docs_Shadow] | Animates the element's box shadow in from or out to none (`0 0 #0000`), and runs the enter or exit animation itself. |
-| [`shadow-<io>-*`][Docs_Shadow] | Animates the element's box shadow in from or out to the specified value, and runs the enter or exit animation itself. Possible values: a `--shadow-*` theme key (`2xs` to `2xl` by default), `(<custom-property>)`, or any other `[<value>]`. |
+> Set where an enter animation starts and where an exit animation ends.
+
+| Class                          | What it does                                               | Values                                              |
+| ------------------------------ | ---------------------------------------------------------- | --------------------------------------------------- |
+| [`blur-<io>`][Docs_Blur]       | blurs in from or out to `20px`                             | -                                                   |
+| [`blur-<io>-*`][Docs_Blur]     | blurs in from or out to a value                            | `<number>` (px), `(<custom-property>)`, `[<value>]` |
+| [`fade-<io>`][Docs_Fade]       | fades in from or out to `opacity: 0`                       | -                                                   |
+| [`fade-<io>-*`][Docs_Fade]     | fades in from or out to a value                            | `<number>` (%), `[<value>]`                         |
+| [`zoom-<io>`][Docs_Zoom]       | zooms in from or out to `scale3D(0,0,0)`                   | -                                                   |
+| [`zoom-<io>-*`][Docs_Zoom]     | zooms in from or out to a value[^negate]                   | `<number>` (%), `[<value>]`                         |
+| [`spin-<io>`][Docs_Spin]       | spins in from or out to `rotate(30deg)`[^negate]           | -                                                   |
+| [`spin-<io>-*`][Docs_Spin]     | spins in from or out to a value[^negate]                   | `<number>` (deg), `[<value>]`                       |
+| [`slide-<dir>`][Docs_Slide]    | slides in from or out to a side (`100%`)                   | -                                                   |
+| [`slide-<dir>-*`][Docs_Slide]  | slides in from or out to a value                           | `<number>`, a fraction, `full`, `[<value>]`[^slide] |
+| [`shadow-<io>`][Docs_Shadow]   | animates the box shadow in from or out to none[^shadow]    | -                                                   |
+| [`shadow-<io>-*`][Docs_Shadow] | animates the box shadow in from or out to a value[^shadow] | a theme key, `(<custom-property>)`, `[<value>]`     |
 
 ### Ready-to-Use Animations
 
-| Class                                          | Description                                                                                                                                                                                              |
-| ---------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [`animate-accordion-down`][Docs_Accordion]     | Accordion down animation. Requires `--radix-accordion-content-height` or one of the [other accordion content height variables][Docs_Accordion_Content_Height] to be set to the content's height.         |
-| [`animate-accordion-up`][Docs_Accordion]       | Accordion up animation. Requires `--radix-accordion-content-height` or one of the [other accordion content height variables][Docs_Accordion_Content_Height] to be set to the content's height.           |
-| [`animate-collapsible-down`][Docs_Collapsible] | Collapsible down animation. Requires `--radix-collapsible-content-height` or one of the [other collapsible content height variables][Docs_Collapsible_Content_Height] to be set to the content's height. |
-| [`animate-collapsible-up`][Docs_Collapsible]   | Collapsible up animation. Requires `--radix-collapsible-content-height` or one of the [other collapsible content height variables][Docs_Collapsible_Content_Height] to be set to the content's height.   |
-| [`animate-caret-blink`][Docs_Caret]            | Blinking animation for caret/cursor.                                                                                                                                                                     |
+> Finished animations for accordions, collapsibles and carets.
+
+| Class                                          | What it does                       | Values |
+| ---------------------------------------------- | ---------------------------------- | ------ |
+| [`animate-accordion-down`][Docs_Accordion]     | opens an accordion[^accordion]     | -      |
+| [`animate-accordion-up`][Docs_Accordion]       | closes an accordion[^accordion]    | -      |
+| [`animate-collapsible-down`][Docs_Collapsible] | opens a collapsible[^collapsible]  | -      |
+| [`animate-collapsible-up`][Docs_Collapsible]   | closes a collapsible[^collapsible] | -      |
+| [`animate-caret-blink`][Docs_Caret]            | blinks a caret or cursor           | -      |
 
 An animation you don't use writes none of its own CSS. A small fixed part of the package is written on every page, see [What Ends Up in Your CSS](#what-ends-up-in-your-css).
 
@@ -232,6 +238,20 @@ By default, an element shows again once `animate-out` ends, and shows during the
 
 > [!NOTE]
 > I use only a small portion of the original plugin, so it might not be a 100% compatible drop-in replacement. If you notice any inconsistencies, feel free to contribute to this repository by opening a pull-request.
+
+[^duration]: `duration-*` sets `--tw-duration`, which the enter, exit, accordion, collapsible and shadow animations read as their [`animation-duration`][MDN_Duration], and Tailwind's `transition-duration`, see [Tailwind CSS docs][TailwindCSS_Duration]. Defaults to 150ms, or 200ms for accordion and collapsible.
+
+[^ease]: `ease-*` sets `--tw-ease`, which the enter, exit, accordion, collapsible and shadow animations read as their [`animation-timing-function`][MDN_Ease], and Tailwind's `transition-timing-function`, see [Tailwind CSS docs][TailwindCSS_Easing]. Defaults to `ease`, or `ease-out` for accordion and collapsible.
+
+[^negate]: A `-` prefix negates it, such as `-zoom-in-50`, `-spin-in` or `-spin-in-90`.
+
+[^slide]: A multiple of 5 from `0` to `100`, a fraction or `full` is a percentage of the element; any other whole number is spacing steps.
+
+[^shadow]: Runs the enter or exit animation itself. None is `0 0 #0000`, and a theme key is any `--shadow-*` key, `2xs` to `2xl` by default.
+
+[^accordion]: Requires `--radix-accordion-content-height` or one of the [other accordion content height variables][Docs_Accordion_Content_Height] to be set to the content's height.
+
+[^collapsible]: Requires `--radix-collapsible-content-height` or one of the [other collapsible content height variables][Docs_Collapsible_Content_Height] to be set to the content's height.
 
 <!-- Links -->
 

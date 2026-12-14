@@ -13,6 +13,7 @@ Utilities for setting whether an animation plays forwards, backwards or alternat
 | `direction-initial`             | `animation-direction: initial;`<br>`--tw-animation-direction: initial;`                               |
 | `direction-(<custom-property>)` | `animation-direction: var(<custom-property>);`<br>`--tw-animation-direction: var(<custom-property>);` |
 | `direction-[<value>]`           | `animation-direction: <value>;`<br>`--tw-animation-direction: <value>;`                               |
+
 ## Usage
 
 ```html

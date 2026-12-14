@@ -13,6 +13,7 @@ Utilities for setting which styles an animation applies before it starts and aft
 | `fill-mode-initial`             | `animation-fill-mode: initial;`<br>`--tw-animation-fill-mode: initial;`                               |
 | `fill-mode-(<custom-property>)` | `animation-fill-mode: var(<custom-property>);`<br>`--tw-animation-fill-mode: var(<custom-property>);` |
 | `fill-mode-[<value>]`           | `animation-fill-mode: <value>;`<br>`--tw-animation-fill-mode: <value>;`                               |
+
 ## Usage
 
 ```html

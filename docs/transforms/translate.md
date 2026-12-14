@@ -22,6 +22,7 @@ Translate transforms can be used to slide elements in and out from different dir
 | `slide-in-from-top-<number>`            | `--tw-enter-translate-y: calc(<number> * var(--spacing) * -1);` |
 | `slide-in-from-top-(<custom-property>)` | `--tw-enter-translate-y: calc(var(<custom-property>) * -1);`    |
 | `slide-in-from-top-[<value>]`           | `--tw-enter-translate-y: calc(<value> * -1);`                   |
+
 ## `slide-in-from-bottom-*`
 
 | Class                                      | Properties                                                 |
@@ -30,6 +31,7 @@ Translate transforms can be used to slide elements in and out from different dir
 | `slide-in-from-bottom-<number>`            | `--tw-enter-translate-y: calc(<number> * var(--spacing));` |
 | `slide-in-from-bottom-(<custom-property>)` | `--tw-enter-translate-y: var(<custom-property>);`          |
 | `slide-in-from-bottom-[<value>]`           | `--tw-enter-translate-y: <value>;`                         |
+
 ## `slide-in-from-left-*`
 
 | Class                                    | Properties                                                      |
@@ -38,6 +40,7 @@ Translate transforms can be used to slide elements in and out from different dir
 | `slide-in-from-left-<number>`            | `--tw-enter-translate-x: calc(<number> * var(--spacing) * -1);` |
 | `slide-in-from-left-(<custom-property>)` | `--tw-enter-translate-x: calc(var(<custom-property>) * -1);`    |
 | `slide-in-from-left-[<value>]`           | `--tw-enter-translate-x: calc(<value> * -1);`                   |
+
 ## `slide-in-from-right-*`
 
 | Class                                     | Properties                                                 |
@@ -46,6 +49,7 @@ Translate transforms can be used to slide elements in and out from different dir
 | `slide-in-from-right-<number>`            | `--tw-enter-translate-x: calc(<number> * var(--spacing));` |
 | `slide-in-from-right-(<custom-property>)` | `--tw-enter-translate-x: var(<custom-property>);`          |
 | `slide-in-from-right-[<value>]`           | `--tw-enter-translate-x: <value>;`                         |
+
 ## `slide-in-from-start-*`
 
 | Class                                     | Properties                                                                                                                                                                                                                          |
@@ -54,6 +58,7 @@ Translate transforms can be used to slide elements in and out from different dir
 | `slide-in-from-start-<number>`            | `&:where(:dir(ltr), [dir="ltr"], [dir="ltr"] *) { --tw-enter-translate-x: calc(<number> * var(--spacing) * -1); }`<br>`&:where(:dir(rtl), [dir="rtl"], [dir="rtl"] *) { --tw-enter-translate-x: calc(<number> * var(--spacing)); }` |
 | `slide-in-from-start-(<custom-property>)` | `&:where(:dir(ltr), [dir="ltr"], [dir="ltr"] *) { --tw-enter-translate-x: calc(var(<custom-property>) * -1); }`<br>`&:where(:dir(rtl), [dir="rtl"], [dir="rtl"] *) { --tw-enter-translate-x: var(<custom-property>); }`             |
 | `slide-in-from-start-[<value>]`           | `&:where(:dir(ltr), [dir="ltr"], [dir="ltr"] *) { --tw-enter-translate-x: calc(<value> * -1); }`<br>`&:where(:dir(rtl), [dir="rtl"], [dir="rtl"] *) { --tw-enter-translate-x: <value>; }`                                           |
+
 ## `slide-in-from-end-*`
 
 | Class                                   | Properties                                                                                                                                                                                                                          |
@@ -62,6 +67,7 @@ Translate transforms can be used to slide elements in and out from different dir
 | `slide-in-from-end-<number>`            | `&:where(:dir(ltr), [dir="ltr"], [dir="ltr"] *) { --tw-enter-translate-x: calc(<number> * var(--spacing)); }`<br>`&:where(:dir(rtl), [dir="rtl"], [dir="rtl"] *) { --tw-enter-translate-x: calc(<number> * var(--spacing) * -1); }` |
 | `slide-in-from-end-(<custom-property>)` | `&:where(:dir(ltr), [dir="ltr"], [dir="ltr"] *) { --tw-enter-translate-x: var(<custom-property>); }`<br>`&:where(:dir(rtl), [dir="rtl"], [dir="rtl"] *) { --tw-enter-translate-x: calc(var(<custom-property>) * -1); }`             |
 | `slide-in-from-end-[<value>]`           | `&:where(:dir(ltr), [dir="ltr"], [dir="ltr"] *) { --tw-enter-translate-x: <value>; }`<br>`&:where(:dir(rtl), [dir="rtl"], [dir="rtl"] *) { --tw-enter-translate-x: calc(<value> * -1); }`                                           |
+
 ## `slide-out-to-top-*`
 
 | Class                                  | Properties                                                     |
@@ -70,6 +76,7 @@ Translate transforms can be used to slide elements in and out from different dir
 | `slide-out-to-top-<number>`            | `--tw-exit-translate-y: calc(<number> * var(--spacing) * -1);` |
 | `slide-out-to-top-(<custom-property>)` | `--tw-exit-translate-y: calc(var(<custom-property>) * -1);`    |
 | `slide-out-to-top-[<value>]`           | `--tw-exit-translate-y: calc(<value> * -1);`                   |
+
 ## `slide-out-to-bottom-*`
 
 | Class                                     | Properties                                                |
@@ -78,6 +85,7 @@ Translate transforms can be used to slide elements in and out from different dir
 | `slide-out-to-bottom-<number>`            | `--tw-exit-translate-y: calc(<number> * var(--spacing));` |
 | `slide-out-to-bottom-(<custom-property>)` | `--tw-exit-translate-y: var(<custom-property>);`          |
 | `slide-out-to-bottom-[<value>]`           | `--tw-exit-translate-y: <value>;`                         |
+
 ## `slide-out-to-left-*`
 
 | Class                                   | Properties                                                     |
@@ -86,6 +94,7 @@ Translate transforms can be used to slide elements in and out from different dir
 | `slide-out-to-left-<number>`            | `--tw-exit-translate-x: calc(<number> * var(--spacing) * -1);` |
 | `slide-out-to-left-(<custom-property>)` | `--tw-exit-translate-x: calc(var(<custom-property>) * -1);`    |
 | `slide-out-to-left-[<value>]`           | `--tw-exit-translate-x: calc(<value> * -1);`                   |
+
 ## `slide-out-to-right-*`
 
 | Class                                    | Properties                                                |
@@ -94,6 +103,7 @@ Translate transforms can be used to slide elements in and out from different dir
 | `slide-out-to-right-<number>`            | `--tw-exit-translate-x: calc(<number> * var(--spacing));` |
 | `slide-out-to-right-(<custom-property>)` | `--tw-exit-translate-x: var(<custom-property>);`          |
 | `slide-out-to-right-[<value>]`           | `--tw-exit-translate-x: <value>;`                         |
+
 ## `slide-out-to-start-*`
 
 | Class                                    | Properties                                                                                                                                                                                                                        |
@@ -102,6 +112,7 @@ Translate transforms can be used to slide elements in and out from different dir
 | `slide-out-to-start-<number>`            | `&:where(:dir(ltr), [dir="ltr"], [dir="ltr"] *) { --tw-exit-translate-x: calc(<number> * var(--spacing) * -1); }`<br>`&:where(:dir(rtl), [dir="rtl"], [dir="rtl"] *) { --tw-exit-translate-x: calc(<number> * var(--spacing)); }` |
 | `slide-out-to-start-(<custom-property>)` | `&:where(:dir(ltr), [dir="ltr"], [dir="ltr"] *) { --tw-exit-translate-x: calc(var(<custom-property>) * -1); }`<br>`&:where(:dir(rtl), [dir="rtl"], [dir="rtl"] *) { --tw-exit-translate-x: var(<custom-property>); }`             |
 | `slide-out-to-start-[<value>]`           | `&:where(:dir(ltr), [dir="ltr"], [dir="ltr"] *) { --tw-exit-translate-x: calc(<value> * -1); }`<br>`&:where(:dir(rtl), [dir="rtl"], [dir="rtl"] *) { --tw-exit-translate-x: <value>; }`                                           |
+
 ## `slide-out-to-end-*`
 
 | Class                                  | Properties                                                                                                                                                                                                                        |
@@ -110,6 +121,7 @@ Translate transforms can be used to slide elements in and out from different dir
 | `slide-out-to-end-<number>`            | `&:where(:dir(ltr), [dir="ltr"], [dir="ltr"] *) { --tw-exit-translate-x: calc(<number> * var(--spacing)); }`<br>`&:where(:dir(rtl), [dir="rtl"], [dir="rtl"] *) { --tw-exit-translate-x: calc(<number> * var(--spacing) * -1); }` |
 | `slide-out-to-end-(<custom-property>)` | `&:where(:dir(ltr), [dir="ltr"], [dir="ltr"] *) { --tw-exit-translate-x: var(<custom-property>); }`<br>`&:where(:dir(rtl), [dir="rtl"], [dir="rtl"] *) { --tw-exit-translate-x: calc(var(<custom-property>) * -1); }`             |
 | `slide-out-to-end-[<value>]`           | `&:where(:dir(ltr), [dir="ltr"], [dir="ltr"] *) { --tw-exit-translate-x: <value>; }`<br>`&:where(:dir(rtl), [dir="rtl"], [dir="rtl"] *) { --tw-exit-translate-x: calc(<value> * -1); }`                                           |
+
 ## Usage
 
 ```html

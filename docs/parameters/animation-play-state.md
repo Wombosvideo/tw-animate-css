@@ -7,11 +7,13 @@ The animation play state can be controlled using the following utility classes.
 | Class     | Properties                       |
 | --------- | -------------------------------- |
 | `running` | `animation-play-state: running;` |
+
 ## `paused`
 
 | Class    | Properties                      |
 | -------- | ------------------------------- |
 | `paused` | `animation-play-state: paused;` |
+
 ## `play-state-*`
 
 | Class                            | Properties                                      |
@@ -19,6 +21,7 @@ The animation play state can be controlled using the following utility classes.
 | `play-state-initial`             | `animation-play-state: initial;`                |
 | `play-state-(<custom-property>)` | `animation-play-state: var(<custom-property>);` |
 | `play-state-[<value>]`           | `animation-play-state: <value>;`                |
+
 ## Usage
 
 ```html
