@@ -1,6 +1,6 @@
 # Animation Direction
 
-Utilities for setting whether an animation plays forwards, backwards or alternates between the two.
+Use the `direction-{keyword}` utilities to control an element's [`animation-direction`](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-direction).
 
 ## `direction-*`
 
@@ -126,6 +126,11 @@ animation-direction: <value>;
 <!-- Zoom in, then back out, forever -->
 <div class="animate-in zoom-in-95 repeat-infinite direction-alternate">...</div>
 ```
+
+## Related Pages
+
+- Previous: [Animation Iteration Count](./repeat.md)
+- Next: [Animation Fill Mode](./fill-mode.md)
 
 <!-- Links -->
 

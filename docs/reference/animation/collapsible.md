@@ -1,5 +1,7 @@
 # Collapsible Animations
 
+Use the `animate-collapsible-down` and `animate-collapsible-up` utilities to open and close a collapsible's content.
+
 Both animations read the same variables as [`animate-in` and `animate-out`](./animate-in-out.md): `ease-*` changes their timing function (`ease-out` by default), and the [parameter classes](../README.md#animation) set their duration (200ms by default), delay, iteration count, direction and fill mode.
 
 ## `animate-collapsible-down`
@@ -174,6 +176,21 @@ export default () => (
 ```
 
 Learn more about Base UI's collapsible component in the [Base UI documentation][Base_UI_Docs].
+
+## Usage
+
+```html
+<div class="data-[state=open]:animate-collapsible-down data-[state=closed]:animate-collapsible-up">
+  ...
+</div>
+```
+
+<img src="../../assets/accordion-collapsible.svg" alt="animate-accordion-down and animate-collapsible-down, then animate-accordion-up and animate-collapsible-up: each panel opens, then closes" width="600" />
+
+## Related Pages
+
+- Previous: [Accordion Animations](./accordion.md)
+- Next: [Caret Blink Animation](./caret-blink.md)
 
 <!-- Links -->
 
