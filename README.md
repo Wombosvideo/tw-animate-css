@@ -126,19 +126,19 @@ To keep the README concise, I'll define a few variables:
 
 To customize the animation parameters, use the following classes:
 
-| Class                             | Description                                                                                                                                              |
-| --------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [`duration-*`][Docs_Duration]     | Sets `--tw-duration`, which the animations read as their [`animation-duration`][MDN_Duration], and Tailwind's `transition-duration`, see [Tailwind CSS docs][TailwindCSS_Duration]. Defaults to `duration-150`. |
-| [`animation-duration-*`][Docs_Duration] | Sets [`animation-duration`][MDN_Duration] alone. Possible values: Any `<number>`, `initial`, or any other `[<value>]`.                                   |
-| [`ease-*`][Docs_Ease]             | Sets `--tw-ease`, which the animations read as their [`animation-timing-function`][MDN_Ease], and Tailwind's `transition-timing-function`, see [Tailwind CSS docs][TailwindCSS_Easing]. Defaults to `ease-[ease]`. |
-| [`delay-*`][Docs_Delay]           | Sets [`animation-delay`][MDN_Delay]. Possible values: Any `<number>`, `initial`, or any other `[<value>]`.                                               |
-| [`animation-delay-*`][Docs_Delay] | Sets [`animation-delay`][MDN_Delay] alone. Possible values: Any `<number>`, `initial`, or any other `[<value>]`.                                         |
-| [`repeat-*`][Docs_Repeat]         | Sets [`animation-iteration-count`][MDN_Repeat]. Possible values: Any `<number>`, `infinite`, `initial` or any other `[<value>]`.                         |
-| [`direction-*`][Docs_Direction]   | Sets [`animation-direction`][MDN_Direction]. Possible values: `normal`, `reverse`, `alternate`, `alternate-reverse`, `initial` or any other `[<value>]`. |
-| [`fill-mode-*`][Docs_Fill_Mode]   | Sets [`animation-fill-mode`][MDN_Fill_Mode]. Possible values: `none`, `forwards`, `backwards`, `both`, `initial` or any other `[<value>]`.               |
-| [`running`][Docs_Running]         | Sets [`animation-play-state`][MDN_Play_State] to `running`.                                                                                              |
-| [`paused`][Docs_Paused]           | Sets [`animation-play-state`][MDN_Play_State] to `paused`.                                                                                               |
-| [`play-state-*`][Docs_Play_State] | Sets [`animation-play-state`][MDN_Play_State]. Possible values: `initial` or any other `[<value>]`.                                                      |
+| Class                                   | Description                                                                                                                                                                                                        |
+| --------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| [`duration-*`][Docs_Duration]           | Sets `--tw-duration`, which the animations read as their [`animation-duration`][MDN_Duration], and Tailwind's `transition-duration`, see [Tailwind CSS docs][TailwindCSS_Duration]. Defaults to `duration-150`.    |
+| [`animation-duration-*`][Docs_Duration] | Sets [`animation-duration`][MDN_Duration] alone. Possible values: Any `<number>`, `initial`, or any other `[<value>]`.                                                                                             |
+| [`ease-*`][Docs_Ease]                   | Sets `--tw-ease`, which the animations read as their [`animation-timing-function`][MDN_Ease], and Tailwind's `transition-timing-function`, see [Tailwind CSS docs][TailwindCSS_Easing]. Defaults to `ease-[ease]`. |
+| [`delay-*`][Docs_Delay]                 | Sets [`animation-delay`][MDN_Delay]. Possible values: Any `<number>`, `initial`, or any other `[<value>]`.                                                                                                         |
+| [`animation-delay-*`][Docs_Delay]       | Sets [`animation-delay`][MDN_Delay] alone. Possible values: Any `<number>`, `initial`, or any other `[<value>]`.                                                                                                   |
+| [`repeat-*`][Docs_Repeat]               | Sets [`animation-iteration-count`][MDN_Repeat]. Possible values: Any `<number>`, `infinite`, `initial` or any other `[<value>]`.                                                                                   |
+| [`direction-*`][Docs_Direction]         | Sets [`animation-direction`][MDN_Direction]. Possible values: `normal`, `reverse`, `alternate`, `alternate-reverse`, `initial` or any other `[<value>]`.                                                           |
+| [`fill-mode-*`][Docs_Fill_Mode]         | Sets [`animation-fill-mode`][MDN_Fill_Mode]. Possible values: `none`, `forwards`, `backwards`, `both`, `initial` or any other `[<value>]`.                                                                         |
+| [`running`][Docs_Running]               | Sets [`animation-play-state`][MDN_Play_State] to `running`.                                                                                                                                                        |
+| [`paused`][Docs_Paused]                 | Sets [`animation-play-state`][MDN_Play_State] to `paused`.                                                                                                                                                         |
+| [`play-state-*`][Docs_Play_State]       | Sets [`animation-play-state`][MDN_Play_State]. Possible values: `initial` or any other `[<value>]`.                                                                                                                |
 
 #### Transform Classes
 
@@ -179,14 +179,14 @@ The package's own file grows with each utility, but Tailwind CSS reads it at bui
 
 Measured with Tailwind CSS v4.3.5 and the default import:
 
-| What the page uses                                       | Minified CSS added                                                |
-| -------------------------------------------------------- | ----------------------------------------------------------------- |
+| What the page uses                                       | Minified CSS added                                                           |
+| -------------------------------------------------------- | ---------------------------------------------------------------------------- |
 | None of the package's classes                            | 1,925 B (2,368 B unminified): the `@property` rules and their fallback block |
-| `animation-delay-500`, beside other animation classes    | 66 B: its rule only                                               |
-| `shadow-in`, beside `animate-in`                         | 555 B: its rule and `@keyframes enter-shadow`                     |
-| `shadow-in`, beside animation classes but `animate-in`   | 847 B: its rule, `@keyframes enter` and `@keyframes enter-shadow` |
-| `shadow-out`, beside `animate-out`                       | 551 B: its rule and `@keyframes exit-shadow`                      |
-| `shadow-out`, beside animation classes but `animate-out` | 834 B: its rule, `@keyframes exit` and `@keyframes exit-shadow`   |
+| `animation-delay-500`, beside other animation classes    | 66 B: its rule only                                                          |
+| `shadow-in`, beside `animate-in`                         | 555 B: its rule and `@keyframes enter-shadow`                                |
+| `shadow-in`, beside animation classes but `animate-in`   | 847 B: its rule, `@keyframes enter` and `@keyframes enter-shadow`            |
+| `shadow-out`, beside `animate-out`                       | 551 B: its rule and `@keyframes exit-shadow`                                 |
+| `shadow-out`, beside animation classes but `animate-out` | 834 B: its rule, `@keyframes exit` and `@keyframes exit-shadow`              |
 
 Adding `animation-delay-*`, `shadow-in-*` and `shadow-out-*` changed no byte of the compiled CSS of a page that uses none of them, with the default or the prefixed import, minified or not.
 
