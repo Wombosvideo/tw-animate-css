@@ -1,1 +1,1 @@
-Moved to [docs/animations/animate-in-out.md](./animate-in-out.md).
+Moved to [docs/reference/animation/animate-in-out.md](../reference/animation/animate-in-out.md).

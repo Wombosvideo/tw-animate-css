@@ -1,1 +1,1 @@
-Moved to [docs/parameters/fade.md](../parameters/fade.md).
+Moved to [docs/reference/effects/fade.md](../reference/effects/fade.md).

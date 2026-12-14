@@ -1,1 +1,1 @@
-Moved to [docs/parameters/ease.md](./ease.md).
+Moved to [docs/reference/animation/ease.md](../reference/animation/ease.md).

@@ -1,1 +1,1 @@
-Moved to [docs/parameters/shadow.md](../parameters/shadow.md).
+Moved to [docs/reference/effects/shadow.md](../reference/effects/shadow.md).

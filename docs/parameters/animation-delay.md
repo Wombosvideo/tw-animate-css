@@ -1,1 +1,1 @@
-Moved to [docs/parameters/delay.md](./delay.md).
+Moved to [docs/reference/animation/delay.md](../reference/animation/delay.md).

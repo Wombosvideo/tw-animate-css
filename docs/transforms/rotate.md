@@ -1,1 +1,1 @@
-Moved to [docs/parameters/spin.md](../parameters/spin.md).
+Moved to [docs/reference/transforms/spin.md](../reference/transforms/spin.md).

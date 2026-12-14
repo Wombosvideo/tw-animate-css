@@ -1,1 +1,1 @@
-Moved to [docs/parameters/duration.md](./duration.md).
+Moved to [docs/reference/animation/duration.md](../reference/animation/duration.md).

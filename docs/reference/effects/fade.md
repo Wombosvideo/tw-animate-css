@@ -155,5 +155,5 @@ While technically not a transform, opacity can be used to fade elements in and o
 
 <!-- Links -->
 
-[Animate_in]: ../animations/animate-in-out.md#animate-in
-[Animate_out]: ../animations/animate-in-out.md#animate-out
+[Animate_in]: ../animation/animate-in-out.md#animate-in
+[Animate_out]: ../animation/animate-in-out.md#animate-out

@@ -1,1 +1,1 @@
-Moved to [docs/parameters/repeat.md](./repeat.md).
+Moved to [docs/reference/animation/repeat.md](../reference/animation/repeat.md).

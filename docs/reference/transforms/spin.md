@@ -161,5 +161,5 @@ Rotate transforms can be used to spin elements in and out with a rotation animat
 
 <!-- Links -->
 
-[Animate_in]: ../animations/animate-in-out.md#animate-in
-[Animate_out]: ../animations/animate-in-out.md#animate-out
+[Animate_in]: ../animation/animate-in-out.md#animate-in
+[Animate_out]: ../animation/animate-in-out.md#animate-out

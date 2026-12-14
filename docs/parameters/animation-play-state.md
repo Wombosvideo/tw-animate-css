@@ -1,1 +1,1 @@
-Moved to [docs/parameters/play-state.md](./play-state.md).
+Moved to [docs/reference/animation/play-state.md](../reference/animation/play-state.md).

@@ -1,12 +1,12 @@
 # Enter/Exit Animations
 
-The following are base classes for enter and exit animations. You can use [parameters](../parameters/README.md) to customize things like duration, easing, and delay, or you can use [transformations](../parameters/README.md#transforms) to specify the animations themselves.
+The following are base classes for enter and exit animations. You can use [parameters](../README.md#animation) to customize things like duration, easing, and delay, or you can use [transformations](../README.md#transforms) to specify the animations themselves.
 
 ## `animate-in`
 
 Base class for enter animations. This needs to be applied in order for enter animations to work.
 
-The [parameter classes](../parameters/README.md) (`animation-duration-*` or `duration-*`, `ease-*`, `animation-delay-*` or `delay-*`, `repeat-*`, `direction-*` and `fill-mode-*`) set the variables this `animation` reads. The `filter` line reads `--tw-enter-blur`, which only a [`blur-in-*`](../parameters/blur.md) class sets.
+The [parameter classes](../README.md#animation) (`animation-duration-*` or `duration-*`, `ease-*`, `animation-delay-*` or `delay-*`, `repeat-*`, `direction-*` and `fill-mode-*`) set the variables this `animation` reads. The `filter` line reads `--tw-enter-blur`, which only a [`blur-in-*`](../filters/blur.md) class sets.
 
 ```css
 animation: enter var(--tw-animation-duration, var(--tw-duration, 150ms)) var(--tw-ease, ease)
@@ -28,7 +28,7 @@ animation: enter var(--tw-animation-duration, var(--tw-duration, 150ms)) var(--t
 
 Base class for exit animations. This needs to be applied in order for exit animations to work.
 
-The same parameter classes apply. The `filter` line reads `--tw-exit-blur`, which only a [`blur-out-*`](../parameters/blur.md) class sets.
+The same parameter classes apply. The `filter` line reads `--tw-exit-blur`, which only a [`blur-out-*`](../filters/blur.md) class sets.
 
 ```css
 animation: exit var(--tw-animation-duration, var(--tw-duration, 150ms)) var(--tw-ease, ease)

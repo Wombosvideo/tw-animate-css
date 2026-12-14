@@ -1,1 +1,1 @@
-Moved to [docs/parameters/slide.md](../parameters/slide.md).
+Moved to [docs/reference/transforms/slide.md](../reference/transforms/slide.md).

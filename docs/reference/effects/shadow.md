@@ -194,12 +194,12 @@ animation:
 
 <!-- Links -->
 
-[Animate_in]: ../animations/animate-in-out.md#animate-in
-[Animate_out]: ../animations/animate-in-out.md#animate-out
-[Docs_Duration]: duration.md
-[Docs_Ease]: ease.md
-[Docs_Delay]: delay.md
-[Docs_Repeat]: repeat.md
-[Docs_Direction]: direction.md
-[Docs_Fill_Mode]: fill-mode.md
+[Animate_in]: ../animation/animate-in-out.md#animate-in
+[Animate_out]: ../animation/animate-in-out.md#animate-out
+[Docs_Duration]: ../animation/duration.md
+[Docs_Ease]: ../animation/ease.md
+[Docs_Delay]: ../animation/delay.md
+[Docs_Repeat]: ../animation/repeat.md
+[Docs_Direction]: ../animation/direction.md
+[Docs_Fill_Mode]: ../animation/fill-mode.md
 [TailwindCSS_Shadow]: https://tailwindcss.com/docs/box-shadow

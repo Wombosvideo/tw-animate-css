@@ -1,1 +1,1 @@
-Moved to [docs/parameters/zoom.md](../parameters/zoom.md).
+Moved to [docs/reference/transforms/zoom.md](../reference/transforms/zoom.md).

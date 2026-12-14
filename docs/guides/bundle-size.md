@@ -1,4 +1,4 @@
-# Bundle size
+# Bundle Size
 
 > What tw-animate-css adds to the CSS your page ships, measured with Tailwind CSS v4.3.5.
 

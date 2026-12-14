@@ -1,1 +1,1 @@
-Moved to [docs/parameters/blur.md](../parameters/blur.md).
+Moved to [docs/reference/filters/blur.md](../reference/filters/blur.md).
