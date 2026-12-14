@@ -1,26 +1,25 @@
 # tw-animate-css
 
+> Tailwind CSS v4 animations in pure CSS: enter and exit effects, accordion and collapsible animations, and a drop-in replacement for `tailwindcss-animate`.
+
 [![npm version](https://img.shields.io/npm/v/tw-animate-css?color=red&logo=npm)](https://www.npmjs.com/package/tw-animate-css)
 [![npm downloads](https://img.shields.io/npm/dt/tw-animate-css?color=red&logo=npm)](https://www.npmjs.com/package/tw-animate-css)
-[![MIT license](https://img.shields.io/github/license/Wombosvideo/tw-animate-css)]()
 [![GitHub stars](https://img.shields.io/github/stars/Wombosvideo/tw-animate-css?color=blue)](https://github.com/Wombosvideo/tw-animate-css)
+[![MIT license](https://img.shields.io/github/license/Wombosvideo/tw-animate-css)]()
 
-A collection of Tailwind CSS v4.0 utilities for creating beautiful animations. Includes ready-to-use animations `animate-accordion-down`, `animate-accordion-up`, `animate-collapsible-down`, `animate-collapsible-up` and `animate-caret-blink`, as well as a set of utilities for creating your own animations.
-
----
-
-This package is a replacement for [`tailwindcss-animate`][Original_Plugin_GitHub]. It embraces the new [CSS-first architecture][TailwindCSS_Custom_Utilities], providing a pure CSS solution for adding animation capabilities to your Tailwind CSS project without relying on the legacy JavaScript plugin system or having to define all keywords from scratch.
+<p align="center">
+  <img src="docs/assets/hero.gif" alt="animate-in fade-in with zoom-in, spin-in, slide-in-from-top and blur-in: four boxes animate in at once" width="600" />
+</p>
 
 > [!WARNING]
 > The upcoming release v2.0.0 will include breaking changes. A migration script and a guide will be provided to help you transition smoothly.
 
 ## Table of Contents
 
-- [Getting Started](#getting-started)
-  - [NPM](#npm)
-  - [Manual Download](#manual-download)
-  - [Tailwind CSS Prefix](#tailwind-css-prefix)
-- [Usage](#usage)
+- [✨ Features](#-features)
+- [🚀 Quick Start](#-quick-start)
+- [📖 Examples](#-examples)
+- [🎬 Usage](#-usage)
   - [Enter and Exit Animations](#enter-and-exit-animations)
     - [Adding enter animations](#adding-enter-animations)
     - [Adding exit animations](#adding-exit-animations)
@@ -42,13 +41,24 @@ This package is a replacement for [`tailwindcss-animate`][Original_Plugin_GitHub
     - [Animating an accordion](#animating-an-accordion)
     - [Animating a collapsible](#animating-a-collapsible)
     - [Animating a caret](#animating-a-caret)
-- [Bundle Size](#bundle-size)
-- [Examples](#examples)
-- [Migrating From `tailwindcss-animate`](#migrating-from-tailwindcss-animate)
+- [📦 Bundle Size](#-bundle-size)
+- [🔁 Migrating From `tailwindcss-animate`](#-migrating-from-tailwindcss-animate)
+- [📚 Documentation](#-documentation)
+- [🤝 Contributing](#-contributing)
+- [❤️ Contributors](#️-contributors)
+- [📄 License](#-license)
 
-## Getting Started
+## ✨ Features
 
-### NPM
+- 🎬 Enter and exit animations with `animate-in` and `animate-out`, built from fade, zoom, spin, slide, blur and shadow
+- ⏱️ Duration, delay, timing function, iteration count, direction, fill mode and play state utilities
+- 🪗 Ready-to-use `animate-accordion-down`, `animate-accordion-up`, `animate-collapsible-down`, `animate-collapsible-up` and `animate-caret-blink`
+- 🧩 Pure CSS on Tailwind CSS v4's [CSS-first architecture][TailwindCSS_Custom_Utilities], without the legacy JavaScript plugin system or defining every keyword yourself
+- 🪶 An animation you don't use adds nothing to your CSS
+- 🔁 A replacement for [`tailwindcss-animate`][Original_Plugin_GitHub], with the same class names and [three differences](#-migrating-from-tailwindcss-animate)
+- 🏷️ A prefixed build for a Tailwind CSS prefix
+
+## 🚀 Quick Start
 
 1. Install the package with `npm`:
 
@@ -64,24 +74,6 @@ This package is a replacement for [`tailwindcss-animate`][Original_Plugin_GitHub
    - @plugin "tailwindcss-animate";
    ```
 
-3. Start using the animations!
-
-   ```html
-   <!-- Add an animated fade and zoom entrance -->
-   <div class="animate-in fade-in zoom-in">...</div>
-
-   <!-- Add an animated slide to top-left exit -->
-   <div class="animate-out slide-out-to-top slide-out-to-left">...</div>
-
-   <!-- Control animation duration -->
-   <div class="... duration-300">...</div>
-
-   <!-- Control animation delay -->
-   <div class="... delay-150">...</div>
-
-   <!-- And so much more! -->
-   ```
-
 > [!NOTE]
 > The above guide works for esbuild, Vite and probably other bundlers too. If you are using a different bundler, the syntax may differ. [Let me know][Create_Issue] how it works and I'll update the documentation.
 
@@ -95,24 +87,6 @@ This package is a replacement for [`tailwindcss-animate`][Original_Plugin_GitHub
    @import "./tw-animate.css";
    ```
 
-3. Start using the animations!
-
-   ```html
-   <!-- Add an animated fade and zoom entrance -->
-   <div class="animate-in fade-in zoom-in">...</div>
-
-   <!-- Add an animated slide to top-left exit -->
-   <div class="animate-out slide-out-to-top slide-out-to-left">...</div>
-
-   <!-- Control animation duration -->
-   <div class="... duration-300">...</div>
-
-   <!-- Control animation delay -->
-   <div class="... delay-150">...</div>
-
-   <!-- And so much more! -->
-   ```
-
 ### Tailwind CSS Prefix
 
 If you set a [prefix][TailwindCSS_Prefix] on Tailwind CSS, import the prefixed version instead:
@@ -124,13 +98,51 @@ If you set a [prefix][TailwindCSS_Prefix] on Tailwind CSS, import the prefixed v
 
 Then use the classes with your prefix, for example `tw:animate-in tw:fade-in tw:slide-in-from-top-8`. The default import reads `var(--spacing)`, which Tailwind CSS renames to `var(--tw-spacing)` under a prefix, so slide values in spacing steps only work with the prefixed version.
 
-## Usage
+## 📖 Examples
+
+<!-- prettier-ignore -->
+```html
+<!-- fade and zoom in -->
+<div class="animate-in fade-in zoom-in">...</div>
+
+<!-- slide out to the top left -->
+<div class="animate-out slide-out-to-top slide-out-to-left">...</div>
+
+<!-- fade in over 300ms -->
+<div class="animate-in fade-in duration-300">...</div>
+
+<!-- fade in after a 150ms delay -->
+<div class="animate-in fade-in delay-150">...</div>
+
+<!-- fade in from 0% opacity and slide down from 8 spacing units (2rem) above, over 500ms -->
+<div class="animate-in fade-in slide-in-from-top-8 duration-500">...</div>
+
+<!-- data-state="show": fade in and slide down from 8 spacing units above, over 500ms -->
+<!-- data-state="hide": fade out to 0% opacity and slide up by 8 spacing units, over 500ms -->
+<div
+  class="data-[state=show]:animate-in data-[state=hide]:animate-out fade-in slide-in-from-top-8
+    fade-out slide-out-to-top-8 duration-500"
+  data-state="show"
+>
+  ...
+</div>
+```
+
+By default, an element shows again once `animate-out` ends, and shows during the delay before `animate-in` starts. To keep it hidden after an exit, remove it from the layout, or keep it hidden through a delay, see [Start and End State](docs/animations/start-end-state.md).
+
+## 🎬 Usage
+
+> [!TIP]
+> Add Tailwind CSS's `motion-safe:` variant, as in `motion-safe:animate-in`, to run an animation only for users who have not asked for reduced motion, or `motion-reduce:animate-none` to stop one for those who have.
 
 ### Enter and Exit Animations
 
+> [!NOTE]
+> For every class and the CSS it writes, see the [enter and exit animations](docs/animations/in-out.md) and [transforms](docs/transforms/README.md) documentation.
+
 #### Adding enter animations
 
-Use the `animate-in` utility to give an element an enter animation, together with one or more of the [`fade-in`][Docs_Fade], [`zoom-in`][Docs_Zoom], [`spin-in`][Docs_Spin], [`slide-in-from-*`][Docs_Slide], [`blur-in`][Docs_Blur] and [`shadow-in`][Docs_Shadow] utilities.
+Use the `animate-in` utility to give an element an enter animation, together with one or more of the [`fade-in`](docs/transforms/opacity.md), [`zoom-in`](docs/transforms/scale.md), [`spin-in`](docs/transforms/rotate.md), [`slide-in-from-*`](docs/transforms/translate.md), [`blur-in`](docs/transforms/blur.md) and [`shadow-in`](docs/transforms/shadow.md) utilities.
 
 ```html
 <div class="animate-in fade-in">...</div>
@@ -138,11 +150,11 @@ Use the `animate-in` utility to give an element an enter animation, together wit
 <div class="animate-in fade-in slide-in-from-top-8">...</div>
 ```
 
-Learn more in the [enter and exit animations][Docs_IO] documentation.
+Learn more in the [enter and exit animations](docs/animations/in-out.md) documentation.
 
 #### Adding exit animations
 
-Use the `animate-out` utility to give an element an exit animation, together with one or more of the [`fade-out`][Docs_Fade], [`zoom-out`][Docs_Zoom], [`spin-out`][Docs_Spin], [`slide-out-to-*`][Docs_Slide], [`blur-out`][Docs_Blur] and [`shadow-out`][Docs_Shadow] utilities.
+Use the `animate-out` utility to give an element an exit animation, together with one or more of the [`fade-out`](docs/transforms/opacity.md), [`zoom-out`](docs/transforms/scale.md), [`spin-out`](docs/transforms/rotate.md), [`slide-out-to-*`](docs/transforms/translate.md), [`blur-out`](docs/transforms/blur.md) and [`shadow-out`](docs/transforms/shadow.md) utilities.
 
 ```html
 <div class="animate-out fade-out">...</div>
@@ -150,7 +162,9 @@ Use the `animate-out` utility to give an element an exit animation, together wit
 <div class="animate-out fade-out slide-out-to-bottom-8">...</div>
 ```
 
-Learn more in the [enter and exit animations][Docs_IO] documentation.
+<img src="docs/assets/enter-exit.gif" alt="animate-in fade-in zoom-in-95, then animate-out fade-out zoom-out-95: the box fades and zooms in, then out" width="600" />
+
+Learn more in the [enter and exit animations](docs/animations/in-out.md) documentation.
 
 #### Changing the starting or ending opacity
 
@@ -162,7 +176,9 @@ Use the `fade-in-{amount}` and `fade-out-{amount}` utilities to set the opacity 
 <div class="animate-out fade-out-25">...</div>
 ```
 
-Learn more in the [opacity][Docs_Fade] documentation.
+<img src="docs/assets/opacity.gif" alt="animate-in with fade-in, fade-in-25 and fade-in-50: each box fades in from 0, 25% and 50% opacity" width="600" />
+
+Learn more in the [opacity](docs/transforms/opacity.md) documentation.
 
 #### Changing the starting or ending scale
 
@@ -174,7 +190,9 @@ Use the `zoom-in-{amount}` and `zoom-out-{amount}` utilities to set the scale an
 <div class="animate-out zoom-out-75">...</div>
 ```
 
-Learn more in the [scale][Docs_Zoom] documentation.
+<img src="docs/assets/scale.gif" alt="animate-in with zoom-in, zoom-in-50 and zoom-in-95: each box grows from 0, 50% and 95% scale" width="600" />
+
+Learn more in the [scale](docs/transforms/scale.md) documentation.
 
 #### Changing the starting or ending rotation
 
@@ -186,7 +204,9 @@ Use the `spin-in-{amount}` and `spin-out-{amount}` utilities to set the rotation
 <div class="animate-out -spin-out-45">...</div>
 ```
 
-Learn more in the [rotate][Docs_Spin] documentation.
+<img src="docs/assets/rotate.gif" alt="animate-in with spin-in, spin-in-90 and -spin-in-90: each box turns into place, the last one the other way" width="600" />
+
+Learn more in the [rotate](docs/transforms/rotate.md) documentation.
 
 #### Changing the starting or ending position
 
@@ -198,7 +218,9 @@ Use the `slide-in-from-{side}-{amount}` and `slide-out-to-{side}-{amount}` utili
 <div class="animate-out slide-out-to-end-1/2">...</div>
 ```
 
-Learn more in the [translate][Docs_Slide] documentation.
+<img src="docs/assets/translate.gif" alt="animate-in with slide-in-from-top, slide-in-from-left-8 and slide-in-from-bottom-4: each box slides in from that side" width="600" />
+
+Learn more in the [translate](docs/transforms/translate.md) documentation.
 
 #### Changing the starting or ending blur
 
@@ -209,7 +231,9 @@ Use the `blur-in-{amount}` and `blur-out-{amount}` utilities to set the blur an 
 <div class="animate-out blur-out-8">...</div>
 ```
 
-Learn more in the [blur][Docs_Blur] documentation.
+<img src="docs/assets/blur.gif" alt="animate-in with blur-in, blur-in-8 and blur-in-2: each box sharpens from a 20px, 8px and 2px blur" width="600" />
+
+Learn more in the [blur](docs/transforms/blur.md) documentation.
 
 #### Animating the box shadow
 
@@ -219,9 +243,14 @@ Use the `shadow-in-{size}` and `shadow-out-{size}` utilities to animate an eleme
 <div class="data-[state=open]:shadow-in data-[state=closed]:shadow-out shadow-lg">...</div>
 ```
 
-Learn more in the [shadow][Docs_Shadow] documentation.
+<img src="docs/assets/shadow.gif" alt="shadow-in, then shadow-out, on a shadow-xl box: the shadow grows in, then fades out" width="600" />
+
+Learn more in the [shadow](docs/transforms/shadow.md) documentation.
 
 ### Animation Parameters
+
+> [!NOTE]
+> For every class and the CSS it writes, see the [parameters](docs/parameters/README.md) documentation.
 
 #### Changing animation duration
 
@@ -232,7 +261,7 @@ Use the `animation-duration-{amount}` utilities to control an element's [`animat
 <div class="animate-in fade-in animation-duration-700">...</div>
 ```
 
-Learn more in the [animation duration][Docs_Duration] documentation.
+Learn more in the [animation duration](docs/parameters/animation-duration.md) documentation.
 
 #### Changing animation timing function
 
@@ -244,7 +273,7 @@ Use the `ease-{keyword}` utilities to set the [timing function][MDN_Ease] the en
 <div class="animate-in fade-in ease-in-out">...</div>
 ```
 
-Learn more in the [animation timing function][Docs_Ease] documentation.
+Learn more in the [animation timing function](docs/parameters/animation-timing-function.md) documentation.
 
 #### Changing animation delay
 
@@ -256,7 +285,9 @@ Use the `animation-delay-{amount}` utilities to control an element's [`animation
 <div class="animate-in fade-in fill-mode-both animation-delay-700">...</div>
 ```
 
-Learn more in the [animation delay][Docs_Delay] documentation.
+<img src="docs/assets/timing.gif" alt="animate-in fade-in slide-in-from-bottom-4 with animation-duration-300, animation-duration-1000 and animation-delay-500: the boxes enter fast, slow and late" width="600" />
+
+Learn more in the [animation delay](docs/parameters/animation-delay.md) documentation.
 
 #### Changing animation iteration count
 
@@ -268,7 +299,7 @@ Use the `repeat-{amount}` utilities to control an element's [`animation-iteratio
 <div class="animate-in spin-in repeat-infinite">...</div>
 ```
 
-Learn more in the [animation iteration count][Docs_Repeat] documentation.
+Learn more in the [animation iteration count](docs/parameters/animation-iteration-count.md) documentation.
 
 #### Changing animation direction
 
@@ -279,7 +310,7 @@ Use the `direction-{keyword}` utilities to control an element's [`animation-dire
 <div class="animate-in zoom-in-95 repeat-infinite direction-alternate-reverse">...</div>
 ```
 
-Learn more in the [animation direction][Docs_Direction] documentation.
+Learn more in the [animation direction](docs/parameters/animation-direction.md) documentation.
 
 #### Changing animation fill mode
 
@@ -290,7 +321,7 @@ Use the `fill-mode-{keyword}` utilities to control an element's [`animation-fill
 <div class="animate-in fade-in fill-mode-both animation-delay-500">...</div>
 ```
 
-Learn more in the [animation fill mode][Docs_Fill_Mode] documentation.
+Learn more in the [animation fill mode](docs/parameters/animation-fill-mode.md) documentation.
 
 #### Changing animation play state
 
@@ -301,9 +332,12 @@ Use the `running` and `paused` utilities to control an element's [`animation-pla
 <div class="animate-in spin-in repeat-infinite hover:paused">...</div>
 ```
 
-Learn more in the [animation play state](./docs/parameters/animation-play-state.md) documentation.
+Learn more in the [animation play state](docs/parameters/animation-play-state.md) documentation.
 
 ### Ready-to-Use Animations
+
+> [!NOTE]
+> For the keyframes and the height each one needs, see the [animations](docs/animations/README.md) documentation.
 
 #### Animating an accordion
 
@@ -315,7 +349,7 @@ Use the `animate-accordion-down` and `animate-accordion-up` utilities to open an
 </div>
 ```
 
-Learn more in the [accordion animations][Docs_Accordion] documentation.
+Learn more in the [accordion animations](docs/animations/accordion.md) documentation.
 
 #### Animating a collapsible
 
@@ -327,7 +361,9 @@ Use the `animate-collapsible-down` and `animate-collapsible-up` utilities to ope
 </div>
 ```
 
-Learn more in the [collapsible animations][Docs_Collapsible] documentation.
+<img src="docs/assets/accordion-collapsible.gif" alt="animate-accordion-down and animate-collapsible-down, then animate-accordion-up and animate-collapsible-up: each panel opens, then closes" width="600" />
+
+Learn more in the [collapsible animations](docs/animations/collapsible.md) documentation.
 
 #### Animating a caret
 
@@ -337,82 +373,46 @@ Use the `animate-caret-blink` utility to make a caret or cursor blink.
 <span class="animate-caret-blink">|</span>
 ```
 
-Learn more in the [caret blink animation][Docs_Caret] documentation.
+Learn more in the [caret blink animation](docs/animations/caret-blink.md) documentation.
 
-An animation you don't use writes none of its own CSS. A small fixed part of the package is written on every page, see [bundle size](docs/bundle-size.md).
-
-## Bundle Size
+## 📦 Bundle Size
 
 Tailwind CSS only writes the CSS for classes you use, so unused animations add nothing to your bundle. The only fixed cost is about 1.9 KB of `@property` rules; see [bundle size](docs/bundle-size.md) for the measurements.
 
-## Examples
+## 🔁 Migrating From `tailwindcss-animate`
 
-**Basic usage:**
-
-```html
-<div class="animate-in fade-in slide-in-from-top-8 duration-500">
-  Fade in from 0% opacity,<br />
-  slide from top by 8 spacing units (2rem),<br />
-  with a 500ms duration.
-</div>
-```
-
-**Advanced usage:**
-
-<!-- prettier-ignore -->
-```html
-<div
-  class="data-[state=show]:animate-in data-[state=hide]:animate-out fade-in slide-in-from-top-8
-    fade-out slide-out-to-top-8 duration-500"
-  data-state="show"
->
-  <p>
-    If the element has the <code>data-state="show"</code> attribute,<br />
-    fade in from 0% opacity,<br />
-    slide from top by 8 spacing units (2rem),<br />
-    with a 500ms duration.
-  </p>
-  <p>
-    If the element has the <code>data-state="hide"</code> attribute,<br />
-    fade out to 0% opacity,<br />
-    slide to top by 8 spacing units (2rem),<br />
-    with a 500ms duration.
-  </p>
-</div>
-```
-
-By default, an element shows again once `animate-out` ends, and shows during the delay before `animate-in` starts. To keep it hidden after an exit, remove it from the layout, or keep it hidden through a delay, see [Start and End State][Docs_Start_End_State].
-
-## Migrating From `tailwindcss-animate`
-
-Replace the `@plugin "tailwindcss-animate";` line with `@import "tw-animate-css";`, and the same class names keep working. Three things differ: a [`slide-*`][Docs_Slide] value of `5`, `10`, `20`, `40`, `60` or `80` moves by that percentage instead of that spacing step, `px` and decimal steps such as `slide-in-from-top-0.5` write no rule, and `duration-*` and `ease-*` set only this package's animations, so they no longer change one such as `animate-spin`.
+Replace the `@plugin "tailwindcss-animate";` line with `@import "tw-animate-css";`, and the same class names keep working. Three things differ: a [`slide-*`](docs/transforms/translate.md) value of `5`, `10`, `20`, `40`, `60` or `80` moves by that percentage instead of that spacing step, `px` and decimal steps such as `slide-in-from-top-0.5` write no rule, and `duration-*` and `ease-*` set only this package's animations, so they no longer change one such as `animate-spin`.
 
 Found a class that behaves differently? [Open an issue][Issues].
+
+## 📚 Documentation
+
+- **[Enter and exit animations](docs/animations/in-out.md)**: `animate-in`, `animate-out` and the variables they read
+- **[Start and end state](docs/animations/start-end-state.md)**: keeping an element hidden after an exit or through a delay
+- **[Transforms](docs/transforms/README.md)**: [blur](docs/transforms/blur.md), [opacity](docs/transforms/opacity.md), [rotate](docs/transforms/rotate.md), [scale](docs/transforms/scale.md), [shadow](docs/transforms/shadow.md) and [translate](docs/transforms/translate.md)
+- **[Parameters](docs/parameters/README.md)**: [delay](docs/parameters/animation-delay.md), [direction](docs/parameters/animation-direction.md), [duration](docs/parameters/animation-duration.md), [fill mode](docs/parameters/animation-fill-mode.md), [iteration count](docs/parameters/animation-iteration-count.md), [play state](docs/parameters/animation-play-state.md) and [timing function](docs/parameters/animation-timing-function.md)
+- **[Ready-to-use animations](docs/animations/README.md)**: [accordion](docs/animations/accordion.md), [collapsible](docs/animations/collapsible.md) and [caret blink](docs/animations/caret-blink.md)
+- **[Bundle size](docs/bundle-size.md)**: what the package adds to your CSS, measured
+
+## 🤝 Contributing
+
+Contributions are welcome. Please read the [contributing guide](CONTRIBUTING.md) first, and [open an issue][Issues] for a bug or a class that behaves differently.
+
+## ❤️ Contributors
+
+<a href="https://github.com/Wombosvideo/tw-animate-css/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=Wombosvideo/tw-animate-css" alt="Contributors" />
+</a>
+
+## 📄 License
+
+MIT License. See [LICENSE](LICENSE) for details.
 
 <!-- Links -->
 
 [Original_Plugin_GitHub]: https://github.com/jamiebuilds/tailwindcss-animate
-[Original_Plugin_Docs]: https://github.com/jamiebuilds/tailwindcss-animate/blob/main/README.md
 [TailwindCSS_Custom_Utilities]: https://tailwindcss.com/docs/adding-custom-styles#adding-custom-utilities
-[TailwindCSS_Delay]: https://tailwindcss.com/docs/transition-delay
 [TailwindCSS_Prefix]: https://tailwindcss.com/docs/styling-with-utility-classes#using-the-prefix-option
-[Docs_IO]: ./docs/animations/in-out.md
-[Docs_Duration]: ./docs/parameters/animation-duration.md
-[Docs_Ease]: ./docs/parameters/animation-timing-function.md
-[Docs_Delay]: ./docs/parameters/animation-delay.md
-[Docs_Repeat]: ./docs/parameters/animation-iteration-count.md
-[Docs_Direction]: ./docs/parameters/animation-direction.md
-[Docs_Fill_Mode]: ./docs/parameters/animation-fill-mode.md
-[Docs_Blur]: ./docs/transforms/blur.md
-[Docs_Fade]: ./docs/transforms/opacity.md
-[Docs_Zoom]: ./docs/transforms/scale.md
-[Docs_Spin]: ./docs/transforms/rotate.md
-[Docs_Slide]: ./docs/transforms/translate.md
-[Docs_Shadow]: ./docs/transforms/shadow.md
-[Docs_Accordion]: ./docs/animations/accordion.md
-[Docs_Collapsible]: ./docs/animations/collapsible.md
-[Docs_Caret]: ./docs/animations/caret-blink.md
-[Docs_Start_End_State]: ./docs/animations/start-end-state.md
 [MDN_Duration]: https://developer.mozilla.org/en-US/docs/Web/CSS/animation-duration
 [MDN_Ease]: https://developer.mozilla.org/en-US/docs/Web/CSS/animation-timing-function
 [MDN_Delay]: https://developer.mozilla.org/en-US/docs/Web/CSS/animation-delay
