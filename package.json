@@ -53,7 +53,8 @@
   "scripts": {
     "build": "node ./minify.ts ./src/tw-animate.css ./dist/tw-animate.css && node ./transform.ts ./dist/tw-animate.css ./dist/tw-animate-prefix.css && node ./check-dist.ts ./dist/tw-animate.css ./dist/tw-animate-prefix.css",
     "format": "prettier --write --ignore-unknown .",
-    "prepare": "simple-git-hooks"
+    "prepare": "simple-git-hooks",
+    "test": "node ./tests/matrix.ts"
   },
   "simple-git-hooks": {
     "pre-commit": "pnpx lint-staged",
