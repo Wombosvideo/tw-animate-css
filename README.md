@@ -42,9 +42,9 @@ This package is a replacement for [`tailwindcss-animate`][Original_Plugin_GitHub
     - [Animating an accordion](#animating-an-accordion)
     - [Animating a collapsible](#animating-a-collapsible)
     - [Animating a caret](#animating-a-caret)
-- [Bundle size](#bundle-size)
+- [Bundle Size](#bundle-size)
 - [Examples](#examples)
-- [Migrating from tailwindcss-animate](#migrating-from-tailwindcss-animate)
+- [Migrating From `tailwindcss-animate`](#migrating-from-tailwindcss-animate)
 
 ## Getting Started
 
@@ -341,7 +341,7 @@ Learn more in the [caret blink animation][Docs_Caret] documentation.
 
 An animation you don't use writes none of its own CSS. A small fixed part of the package is written on every page, see [bundle size](docs/bundle-size.md).
 
-## Bundle size
+## Bundle Size
 
 Tailwind CSS only writes the CSS for classes you use, so unused animations add nothing to your bundle. The only fixed cost is about 1.9 KB of `@property` rules; see [bundle size](docs/bundle-size.md) for the measurements.
 
@@ -383,7 +383,7 @@ Tailwind CSS only writes the CSS for classes you use, so unused animations add n
 
 By default, an element shows again once `animate-out` ends, and shows during the delay before `animate-in` starts. To keep it hidden after an exit, remove it from the layout, or keep it hidden through a delay, see [Start and End State][Docs_Start_End_State].
 
-## Migrating from tailwindcss-animate
+## Migrating From `tailwindcss-animate`
 
 Replace the `@plugin "tailwindcss-animate";` line with `@import "tw-animate-css";`, and the same class names keep working. Three things differ: a [`slide-*`][Docs_Slide] value of `5`, `10`, `20`, `40`, `60` or `80` moves by that percentage instead of that spacing step, `px` and decimal steps such as `slide-in-from-top-0.5` write no rule, and `duration-*` and `ease-*` set only this package's animations, so they no longer change one such as `animate-spin`.
 
