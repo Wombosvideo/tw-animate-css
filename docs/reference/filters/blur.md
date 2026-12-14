@@ -1,6 +1,6 @@
 # Blur
 
-While technically not a transform, blur can be used to unblur elements when they appear or blur them when they disappear.
+Utilities for setting the blur an element enters from or exits to.
 
 > [!NOTE]
 > You also need to apply [`animate-in`][Animate_in] or [`animate-out`][Animate_out] classes respectively.
@@ -152,6 +152,10 @@ While technically not a transform, blur can be used to unblur elements when they
 <!-- Blur by 8px on exit -->
 <div class="animate-out blur-out-8">...</div>
 ```
+
+<img src="../../assets/blur.svg" alt="animate-in with blur-in, blur-in-8 and blur-in-2: each box sharpens from a 20px, 8px and 2px blur" width="600" />
+
+Previous: [Shadow](../effects/shadow.md) · [Reference](../README.md)
 
 <!-- Links -->
 

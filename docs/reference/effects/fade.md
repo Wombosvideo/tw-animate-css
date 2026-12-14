@@ -1,6 +1,6 @@
 # Opacity
 
-While technically not a transform, opacity can be used to fade elements in and out.
+Utilities for setting the opacity an element fades in from or out to.
 
 > [!NOTE]
 > You also need to apply [`animate-in`][Animate_in] or [`animate-out`][Animate_out] classes respectively.
@@ -155,6 +155,10 @@ While technically not a transform, opacity can be used to fade elements in and o
 <!-- Fade out to half opacity -->
 <div class="animate-out fade-out-50">...</div>
 ```
+
+<img src="../../assets/fade.svg" alt="animate-in with fade-in, fade-in-25 and fade-in-50: each box fades in from 0, 25% and 50% opacity" width="600" />
+
+Previous: [Translate](../transforms/slide.md) · Next: [Shadow](./shadow.md) · [Reference](../README.md)
 
 <!-- Links -->
 

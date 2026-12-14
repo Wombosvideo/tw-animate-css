@@ -1,5 +1,7 @@
 # Accordion Animations
 
+Utilities for opening and closing an accordion's content.
+
 Both animations read the same variables as [`animate-in` and `animate-out`](./animate-in-out.md): `ease-*` changes their timing function (`ease-out` by default), and the [parameter classes](../README.md#animation) set their duration (200ms by default), delay, iteration count, direction and fill mode.
 
 ## `animate-accordion-down`
@@ -226,6 +228,18 @@ export default () => (
 ```
 
 Learn more about Base UI's accordion component in the [Base UI documentation][Base_UI_Docs].
+
+## Usage
+
+```html
+<div class="data-[state=open]:animate-accordion-down data-[state=closed]:animate-accordion-up">
+  ...
+</div>
+```
+
+<img src="../../assets/accordion-collapsible.svg" alt="animate-accordion-down and animate-collapsible-down, then animate-accordion-up and animate-collapsible-up: each panel opens, then closes" width="600" />
+
+Previous: [Enter/Exit Animations](./animate-in-out.md) · Next: [Collapsible Animations](./collapsible.md) · [Reference](../README.md)
 
 <!-- Links -->
 

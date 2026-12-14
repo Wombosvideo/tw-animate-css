@@ -167,6 +167,10 @@ With a whole number, `delay-*` also sets Tailwind's `transition-delay`; a decima
 <div class="animate-in fade-in fill-mode-both animation-delay-700">...</div>
 ```
 
+<img src="../../assets/timing.svg" alt="animate-in fade-in slide-in-from-bottom-4 with animation-duration-300, animation-duration-1000 and animation-delay-500: the boxes enter fast, slow and late" width="600" />
+
+Previous: [Animation Timing Function](./ease.md) · Next: [Animation Iteration Count](./repeat.md) · [Reference](../README.md)
+
 <!-- Links -->
 
 [MDN_Delay]: https://developer.mozilla.org/en-US/docs/Web/CSS/animation-delay

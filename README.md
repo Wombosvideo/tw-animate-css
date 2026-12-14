@@ -273,6 +273,8 @@ Use the `ease-{keyword}` utilities to set the [timing function][MDN_Ease] the en
 <div class="animate-in fade-in ease-in-out">...</div>
 ```
 
+<img src="docs/assets/ease.svg" alt="animate-in fade-in slide-in-from-left-8 duration-1000 with ease-linear, ease-in, ease-out and ease-in-out: each box slides in at its own pace" width="600" />
+
 Learn more in the [animation timing function](docs/reference/animation/ease.md) documentation.
 
 #### Changing animation delay
@@ -299,6 +301,8 @@ Use the `repeat-{amount}` utilities to control an element's [`animation-iteratio
 <div class="animate-in spin-in repeat-infinite">...</div>
 ```
 
+<img src="docs/assets/repeat.svg" alt="animate-in fade-in zoom-in duration-500 with repeat-1, repeat-2 and repeat-3: the boxes grow in once, twice and three times" width="600" />
+
 Learn more in the [animation iteration count](docs/reference/animation/repeat.md) documentation.
 
 #### Changing animation direction
@@ -309,6 +313,8 @@ Use the `direction-{keyword}` utilities to control an element's [`animation-dire
 <div class="animate-in zoom-in-95 repeat-infinite direction-alternate">...</div>
 <div class="animate-in zoom-in-95 repeat-infinite direction-alternate-reverse">...</div>
 ```
+
+<img src="docs/assets/direction.svg" alt="animate-in fade-in slide-in-from-left-8 repeat-2 duration-500 with direction-reverse, direction-alternate and direction-alternate-reverse: the boxes slide out twice, in then out, and out then in" width="600" />
 
 Learn more in the [animation direction](docs/reference/animation/direction.md) documentation.
 
@@ -372,6 +378,8 @@ Use the `animate-caret-blink` utility to make a caret or cursor blink.
 ```html
 <span class="animate-caret-blink">|</span>
 ```
+
+<img src="docs/assets/caret-blink.svg" alt="animate-caret-blink on a caret after npm i tw-animate-css: the caret fades out and back in every 1.25 s" width="600" />
 
 Learn more in the [caret blink animation](docs/reference/animation/caret-blink.md) documentation.
 

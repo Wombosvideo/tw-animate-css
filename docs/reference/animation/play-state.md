@@ -1,6 +1,6 @@
 # Animation Play State
 
-The animation play state can be controlled using the following utility classes.
+Utilities for pausing and resuming an animation.
 
 ## `running`
 
@@ -117,6 +117,8 @@ animation-play-state: <value>;
 <!-- Spin forever, and pause on hover -->
 <div class="animate-in spin-in-90 repeat-infinite hover:paused">...</div>
 ```
+
+Previous: [Animation Fill Mode](./fill-mode.md) · Next: [Scale](../transforms/zoom.md) · [Reference](../README.md)
 
 <!-- Links -->
 

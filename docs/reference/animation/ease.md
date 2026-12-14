@@ -1,5 +1,7 @@
 # Animation Timing Function
 
+Utilities for setting the timing function of the enter, exit, accordion, collapsible and shadow animations.
+
 `ease-*` is Tailwind's own utility. It sets `--tw-ease`, which the tw-animate-css animations (`animate-in`, `animate-out`, accordion, collapsible and the shadow classes) read as their timing function, and Tailwind's `transition-timing-function`. It sets no `animation-timing-function`, so it changes no other animation. `ease-initial` sets only `--tw-ease: initial`, which brings back each animation's default: `ease`, or `ease-out` for accordion and collapsible.
 
 With the default theme, `--ease-in` is `cubic-bezier(0.4, 0, 1, 1)`, `--ease-out` is `cubic-bezier(0, 0, 0.2, 1)` and `--ease-in-out` is `cubic-bezier(0.4, 0, 0.2, 1)`.
@@ -133,6 +135,10 @@ transition-timing-function: <value>;
 <!-- Keep one speed all the way -->
 <div class="animate-in spin-in ease-linear">...</div>
 ```
+
+<img src="../../assets/ease.svg" alt="animate-in fade-in slide-in-from-left-8 duration-1000 with ease-linear, ease-in, ease-out and ease-in-out: each box slides in at its own pace" width="600" />
+
+Previous: [Animation Duration](./duration.md) · Next: [Animation Delay](./delay.md) · [Reference](../README.md)
 
 <!-- Links -->
 

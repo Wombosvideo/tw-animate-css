@@ -161,6 +161,10 @@ transition-duration: <value>;
 <div class="animate-in fade-in animation-duration-700">...</div>
 ```
 
+<img src="../../assets/timing.svg" alt="animate-in fade-in slide-in-from-bottom-4 with animation-duration-300, animation-duration-1000 and animation-delay-500: the boxes enter fast, slow and late" width="600" />
+
+Previous: [Caret Blink Animation](./caret-blink.md) · Next: [Animation Timing Function](./ease.md) · [Reference](../README.md)
+
 <!-- Links -->
 
 [TailwindCSS_Duration]: https://tailwindcss.com/docs/transition-duration

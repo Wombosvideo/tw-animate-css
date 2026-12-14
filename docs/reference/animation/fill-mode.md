@@ -130,6 +130,8 @@ animation-fill-mode: <value>;
 <div class="animate-in fade-in fill-mode-both animation-delay-500">...</div>
 ```
 
+Previous: [Animation Direction](./direction.md) · Next: [Animation Play State](./play-state.md) · [Reference](../README.md)
+
 <!-- Links -->
 
 [MDN_Fill_Mode]: https://developer.mozilla.org/en-US/docs/Web/CSS/animation-fill-mode
