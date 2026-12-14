@@ -73,6 +73,7 @@ export function utilityOf(candidate: string) {
  * The declarations that win in a class's CSS, the last one for each property, keyed by property.
  * A declaration inside a `:dir(ltr)` or `:dir(rtl)` rule is keyed `ltr <property>` or `rtl <property>`.
  * Tailwind 4.0 nests a variant's rule and later minors flatten it, so both read the same here.
+ * An `@property` rule the class brings along is left out.
  */
 export function declarations(css: string) {
   const result: Record<string, string> = {};
@@ -88,6 +89,11 @@ export function declarations(css: string) {
     } else if (char === ";") {
       const colon = text.indexOf(":");
       const path = selectors.join(" ");
+      // An `@property` rule registers a variable; its descriptors are not the class's declarations
+      if (path.includes("@property")) {
+        text = "";
+        continue;
+      }
       const dir = path.includes("dir(ltr)") ? "ltr " : path.includes("dir(rtl)") ? "rtl " : "";
       // Tailwind 4.0 and 4.1 print a fraction as `1/2`, later minors as `1 / 2`
       const value = text
