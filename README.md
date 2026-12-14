@@ -44,7 +44,7 @@ This package is a replacement for [`tailwindcss-animate`][Original_Plugin_GitHub
     - [Animating a caret](#animating-a-caret)
 - [Bundle size](#bundle-size)
 - [Examples](#examples)
-- [Notes on Compatibility](#notes-on-compatibility)
+- [Migrating from tailwindcss-animate](#migrating-from-tailwindcss-animate)
 
 ## Getting Started
 
@@ -383,10 +383,11 @@ Tailwind CSS only writes the CSS for classes you use, so unused animations add n
 
 By default, an element shows again once `animate-out` ends, and shows during the delay before `animate-in` starts. To keep it hidden after an exit, remove it from the layout, or keep it hidden through a delay, see [Start and End State][Docs_Start_End_State].
 
-## Notes on Compatibility
+## Migrating from tailwindcss-animate
 
-> [!NOTE]
-> I use only a small portion of the original plugin, so it might not be a 100% compatible drop-in replacement. If you notice any inconsistencies, feel free to contribute to this repository by opening a pull-request.
+Replace the `@plugin "tailwindcss-animate";` line with `@import "tw-animate-css";`, and the same class names keep working. Three things differ: a [`slide-*`][Docs_Slide] value of `5`, `10`, `20`, `40`, `60` or `80` moves by that percentage instead of that spacing step, `px` and decimal steps such as `slide-in-from-top-0.5` write no rule, and `duration-*` and `ease-*` set only this package's animations, so they no longer change one such as `animate-spin`.
+
+Found a class that behaves differently? [Open an issue][Issues].
 
 <!-- Links -->
 
@@ -420,4 +421,5 @@ By default, an element shows again once `animate-out` ends, and shows during the
 [MDN_Fill_Mode]: https://developer.mozilla.org/en-US/docs/Web/CSS/animation-fill-mode
 [MDN_Play_State]: https://developer.mozilla.org/en-US/docs/Web/CSS/animation-play-state
 [Create_Issue]: https://github.com/Wombosvideo/tw-animate-css/issues/new
+[Issues]: https://github.com/Wombosvideo/tw-animate-css/issues
 [CSS_File]: https://raw.githubusercontent.com/Wombosvideo/tw-animate-css/refs/heads/main/src/tw-animate.css
