@@ -185,6 +185,18 @@
     }
   }
 
+  @keyframes enter-shadow {
+    from {
+      box-shadow: var(--tw-enter-shadow);
+    }
+  }
+
+  @keyframes exit-shadow {
+    to {
+      box-shadow: var(--tw-exit-shadow);
+    }
+  }
+
   --animate-accordion-down: accordion-down var(--tw-animation-duration, var(--tw-duration, 200ms))
     var(--tw-ease, ease-out) var(--tw-animation-delay, 0s) var(--tw-animation-iteration-count, 1)
     var(--tw-animation-direction, normal) var(--tw-animation-fill-mode, none);
@@ -354,6 +366,53 @@
 @utility blur-out-* {
   --tw-exit-blur: calc(--value(number) * 1px);
   --tw-exit-blur: --value(--blur-*, [*]);
+}
+
+/* Opt-in: enter or exit plus a shadow animation on the same timing, so an app that never uses it compiles as before */
+@utility shadow-in {
+  --tw-sort: cursor;
+  --tw-enter-shadow: 0 0 #0000;
+  animation:
+    enter var(--tw-animation-duration, var(--tw-duration, 150ms)) var(--tw-ease, ease)
+      var(--tw-animation-delay, 0s) var(--tw-animation-iteration-count, 1)
+      var(--tw-animation-direction, normal) var(--tw-animation-fill-mode, none),
+    enter-shadow var(--tw-animation-duration, var(--tw-duration, 150ms)) var(--tw-ease, ease)
+      var(--tw-animation-delay, 0s) var(--tw-animation-iteration-count, 1)
+      var(--tw-animation-direction, normal) var(--tw-animation-fill-mode, none);
+}
+@utility shadow-in-* {
+  --tw-sort: cursor;
+  --tw-enter-shadow: --value(--shadow-*, [*]);
+  animation:
+    enter var(--tw-animation-duration, var(--tw-duration, 150ms)) var(--tw-ease, ease)
+      var(--tw-animation-delay, 0s) var(--tw-animation-iteration-count, 1)
+      var(--tw-animation-direction, normal) var(--tw-animation-fill-mode, none),
+    enter-shadow var(--tw-animation-duration, var(--tw-duration, 150ms)) var(--tw-ease, ease)
+      var(--tw-animation-delay, 0s) var(--tw-animation-iteration-count, 1)
+      var(--tw-animation-direction, normal) var(--tw-animation-fill-mode, none);
+}
+
+@utility shadow-out {
+  --tw-sort: cursor;
+  --tw-exit-shadow: 0 0 #0000;
+  animation:
+    exit var(--tw-animation-duration, var(--tw-duration, 150ms)) var(--tw-ease, ease)
+      var(--tw-animation-delay, 0s) var(--tw-animation-iteration-count, 1)
+      var(--tw-animation-direction, normal) var(--tw-animation-fill-mode, none),
+    exit-shadow var(--tw-animation-duration, var(--tw-duration, 150ms)) var(--tw-ease, ease)
+      var(--tw-animation-delay, 0s) var(--tw-animation-iteration-count, 1)
+      var(--tw-animation-direction, normal) var(--tw-animation-fill-mode, none);
+}
+@utility shadow-out-* {
+  --tw-sort: cursor;
+  --tw-exit-shadow: --value(--shadow-*, [*]);
+  animation:
+    exit var(--tw-animation-duration, var(--tw-duration, 150ms)) var(--tw-ease, ease)
+      var(--tw-animation-delay, 0s) var(--tw-animation-iteration-count, 1)
+      var(--tw-animation-direction, normal) var(--tw-animation-fill-mode, none),
+    exit-shadow var(--tw-animation-duration, var(--tw-duration, 150ms)) var(--tw-ease, ease)
+      var(--tw-animation-delay, 0s) var(--tw-animation-iteration-count, 1)
+      var(--tw-animation-direction, normal) var(--tw-animation-fill-mode, none);
 }
 
 @utility fade-in {

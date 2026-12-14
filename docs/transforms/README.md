@@ -49,6 +49,10 @@ In the context of animations, transforms define the starting and ending styles o
 | [`slide-out-to-start-*`][Docs_Slide_Out_To_Start]     | Slides the element out to `inline-start` by the specified value. Corresponds to `slide-out-to-left-*` in LTR and `slide-out-to-right-*` in RTL. Possible values: a multiple of 5 from `0` to `100`, a fraction or `full` (percentage), any other whole number (spacing steps), or any other `[<value>]`.    |
 | [`slide-out-to-end`][Docs_Slide_Out_To_End]           | Slides the element out to `inline-end` (`100%`). Corresponds to `slide-out-to-right` in LTR and `slide-out-to-left` in RTL.                                                                                                                                                                                 |
 | [`slide-out-to-end-*`][Docs_Slide_Out_To_End]         | Slides the element out to `inline-end` by the specified value. Corresponds to `slide-out-to-right-*` in LTR and `slide-out-to-left-*` in RTL. Possible values: a multiple of 5 from `0` to `100`, a fraction or `full` (percentage), any other whole number (spacing steps), or any other `[<value>]`.      |
+| [`shadow-in`][Docs_Shadow_In]                         | Animates the box shadow in from none (`0 0 #0000`). Runs the `animate-in` animation itself.                                                                                                                                                                                                                 |
+| [`shadow-in-*`][Docs_Shadow_In]                       | Animates the box shadow in from the specified value. Runs the `animate-in` animation itself. Possible values: a `--shadow-*` theme key, `(<custom-property>)`, or any other `[<value>]`.                                                                                                                    |
+| [`shadow-out`][Docs_Shadow_Out]                       | Animates the box shadow out to none (`0 0 #0000`). Runs the `animate-out` animation itself.                                                                                                                                                                                                                 |
+| [`shadow-out-*`][Docs_Shadow_Out]                     | Animates the box shadow out to the specified value. Runs the `animate-out` animation itself. Possible values: a `--shadow-*` theme key, `(<custom-property>)`, or any other `[<value>]`.                                                                                                                    |
 
 <!-- Links -->
 
@@ -74,3 +78,5 @@ In the context of animations, transforms define the starting and ending styles o
 [Docs_Slide_Out_To_Right]: ./translate.md#slide-out-to-right-
 [Docs_Slide_Out_To_Start]: ./translate.md#slide-out-to-start-
 [Docs_Slide_Out_To_End]: ./translate.md#slide-out-to-end-
+[Docs_Shadow_In]: ./shadow.md#shadow-in-
+[Docs_Shadow_Out]: ./shadow.md#shadow-out-

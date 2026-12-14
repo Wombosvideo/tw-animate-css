@@ -151,6 +151,8 @@ To customize the animation parameters, use the following classes:
 | [`spin-<io>-*`][Docs_Spin]    | Spins the element in from or out to the specified value. Possible values: Any `<number>` (degrees) or any other `[<value>]`.                                                                                       |
 | [`slide-<dir>`][Docs_Slide]   | Slides the element in from or out to the specified direction (`100%`).                                                                                                                                             |
 | [`slide-<dir>-*`][Docs_Slide] | Slides the element in from or out to the specified value. Possible values: a multiple of 5 from `0` to `100`, a fraction or `full` (percentage), any other whole number (spacing steps), or any other `[<value>]`. |
+| [`shadow-<io>`][Docs_Shadow] | Animates the element's box shadow in from or out to none (`0 0 #0000`), and runs the enter or exit animation itself. |
+| [`shadow-<io>-*`][Docs_Shadow] | Animates the element's box shadow in from or out to the specified value, and runs the enter or exit animation itself. Possible values: a `--shadow-*` theme key (`2xs` to `2xl` by default), `(<custom-property>)`, or any other `[<value>]`. |
 
 ### Ready-to-Use Animations
 
@@ -198,6 +200,8 @@ By the way, if you don't use some of the above animations, they will not be incl
 </div>
 ```
 
+By default, an element shows again once `animate-out` ends, and shows during the delay before `animate-in` starts. To keep it hidden after an exit, remove it from the layout, or keep it hidden through a delay, see [Start and End State][Docs_Start_End_State].
+
 ## Notes on Compatibility
 
 > [!NOTE]
@@ -227,11 +231,13 @@ By the way, if you don't use some of the above animations, they will not be incl
 [Docs_Zoom]: ./docs/transforms/scale.md
 [Docs_Spin]: ./docs/transforms/rotate.md
 [Docs_Slide]: ./docs/transforms/translate.md
+[Docs_Shadow]: ./docs/transforms/shadow.md
 [Docs_Accordion]: ./docs/animations/accordion.md
 [Docs_Accordion_Content_Height]: ./docs/animations/accordion.md#setting-content-height
 [Docs_Collapsible]: ./docs/animations/collapsible.md
 [Docs_Collapsible_Content_Height]: ./docs/animations/collapsible.md#setting-content-height
 [Docs_Caret]: ./docs/animations/caret-blink.md
+[Docs_Start_End_State]: ./docs/animations/start-end-state.md
 [MDN_Duration]: https://developer.mozilla.org/en-US/docs/Web/CSS/animation-duration
 [MDN_Ease]: https://developer.mozilla.org/en-US/docs/Web/CSS/animation-timing-function
 [MDN_Delay]: https://developer.mozilla.org/en-US/docs/Web/CSS/animation-delay
