@@ -2,7 +2,7 @@
 
 [![npm version](https://img.shields.io/npm/v/tw-animate-css?color=red&logo=npm)](https://www.npmjs.com/package/tw-animate-css)
 [![npm downloads](https://img.shields.io/npm/dt/tw-animate-css?color=red&logo=npm)](https://www.npmjs.com/package/tw-animate-css)
-[![MIT license](https://img.shields.io/github/license/Wombosvideo/tw-animate-css)](<>)
+[![MIT license](https://img.shields.io/github/license/Wombosvideo/tw-animate-css)]()
 [![GitHub stars](https://img.shields.io/github/stars/Wombosvideo/tw-animate-css?color=blue)](https://github.com/Wombosvideo/tw-animate-css)
 
 A collection of Tailwind CSS v4.0 utilities for creating beautiful animations. Includes ready-to-use animations `animate-accordion-down`, `animate-accordion-up`, `animate-collapsible-down`, `animate-collapsible-up` and `animate-caret-blink`, as well as a set of utilities for creating your own animations.
@@ -56,10 +56,10 @@ This package is a replacement for [`tailwindcss-animate`][Original_Plugin_GitHub
    <div class="animate-out slide-out-to-top slide-out-to-left">...</div>
 
    <!-- Control animation duration -->
-   <div class="duration-300 ...">...</div>
+   <div class="... duration-300">...</div>
 
    <!-- Control animation delay -->
-   <div class="delay-150 ...">...</div>
+   <div class="... delay-150">...</div>
 
    <!-- And so much more! -->
    ```
@@ -87,10 +87,10 @@ This package is a replacement for [`tailwindcss-animate`][Original_Plugin_GitHub
    <div class="animate-out slide-out-to-top slide-out-to-left">...</div>
 
    <!-- Control animation duration -->
-   <div class="duration-300 ...">...</div>
+   <div class="... duration-300">...</div>
 
    <!-- Control animation delay -->
-   <div class="delay-150 ...">...</div>
+   <div class="... delay-150">...</div>
 
    <!-- And so much more! -->
    ```
@@ -140,19 +140,19 @@ To customize the animation parameters, use the following classes:
 
 #### Transform Classes
 
-| Class                          | Description                                                                                                                                                                                                                                   |
-| ------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [`blur-in-*`][Docs_Blur]       | Applies a blur effect on the element when it enters. Possible values: `blur-in`, `blur-in-<number>`, `blur-in-(<custom-property>)`, or `blur-in-[<value>]`.                                                                                   |
-| [`blur-out-*`][Docs_Blur]      | Applies a blur effect on the element when it exits. Possible values: `blur-out`, `blur-out-<number>`, `blur-out-(<custom-property>)`, or `blur-out-[<value>]`.                                                                                |
-| [`fade-<io>`][Docs_Fade]       | Fades the element in from or out to `opacity: 0`.                                                                                                                                                                                             |
-| [`fade-<io>-*`][Docs_Fade]     | Fades the element in from or out to the specified value. Possible values: Any `<number>` (percentage) or any other `[<value>]`.                                                                                                               |
-| [`zoom-<io>`][Docs_Zoom]       | Zooms the element in from or out to `scale3D(0,0,0)`.                                                                                                                                                                                         |
-| [`zoom-<io>-*`][Docs_Zoom]     | Zooms the element in from or out to the specified value. Possible values: Any `<number>` (percentage) or any other `[<value>]`.                                                                                                               |
-| [`spin-<io>`][Docs_Spin]       | Spins the element in from or out to `rotate(30deg)`.                                                                                                                                                                                          |
-| [`spin-<io>-*`][Docs_Spin]     | Spins the element in from or out to the specified value. Possible values: Any `<number>` (degrees) or any other `[<value>]`.                                                                                                                  |
-| [`slide-<dir>`][Docs_Slide]    | Slides the element in from or out to the specified direction (`100%`).                                                                                                                                                                        |
-| [`slide-<dir>-*`][Docs_Slide]  | Slides the element in from or out to the specified value. Possible values: a multiple of 5 from `0` to `100`, a fraction or `full` (percentage), any other whole number (spacing steps), or any other `[<value>]`.                            |
-| [`shadow-<io>`][Docs_Shadow]   | Animates the element's box shadow in from or out to none (`0 0 #0000`), and runs the enter or exit animation itself.                                                                                                                          |
+| Class                         | Description                                                                                                                                                                                                        |
+| ----------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| [`blur-in-*`][Docs_Blur]      | Applies a blur effect on the element when it enters. Possible values: `blur-in`, `blur-in-<number>`, `blur-in-(<custom-property>)`, or `blur-in-[<value>]`.                                                        |
+| [`blur-out-*`][Docs_Blur]     | Applies a blur effect on the element when it exits. Possible values: `blur-out`, `blur-out-<number>`, `blur-out-(<custom-property>)`, or `blur-out-[<value>]`.                                                     |
+| [`fade-<io>`][Docs_Fade]      | Fades the element in from or out to `opacity: 0`.                                                                                                                                                                  |
+| [`fade-<io>-*`][Docs_Fade]    | Fades the element in from or out to the specified value. Possible values: Any `<number>` (percentage) or any other `[<value>]`.                                                                                    |
+| [`zoom-<io>`][Docs_Zoom]      | Zooms the element in from or out to `scale3D(0,0,0)`.                                                                                                                                                              |
+| [`zoom-<io>-*`][Docs_Zoom]    | Zooms the element in from or out to the specified value. Possible values: Any `<number>` (percentage) or any other `[<value>]`.                                                                                    |
+| [`spin-<io>`][Docs_Spin]      | Spins the element in from or out to `rotate(30deg)`.                                                                                                                                                               |
+| [`spin-<io>-*`][Docs_Spin]    | Spins the element in from or out to the specified value. Possible values: Any `<number>` (degrees) or any other `[<value>]`.                                                                                       |
+| [`slide-<dir>`][Docs_Slide]   | Slides the element in from or out to the specified direction (`100%`).                                                                                                                                             |
+| [`slide-<dir>-*`][Docs_Slide] | Slides the element in from or out to the specified value. Possible values: a multiple of 5 from `0` to `100`, a fraction or `full` (percentage), any other whole number (spacing steps), or any other `[<value>]`. |
+| [`shadow-<io>`][Docs_Shadow] | Animates the element's box shadow in from or out to none (`0 0 #0000`), and runs the enter or exit animation itself. |
 | [`shadow-<io>-*`][Docs_Shadow] | Animates the element's box shadow in from or out to the specified value, and runs the enter or exit animation itself. Possible values: a `--shadow-*` theme key (`2xs` to `2xl` by default), `(<custom-property>)`, or any other `[<value>]`. |
 
 ### Ready-to-Use Animations
