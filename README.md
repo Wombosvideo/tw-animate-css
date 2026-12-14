@@ -50,13 +50,13 @@
 
 ## ✨ Features
 
-- 🎬 Enter and exit animations with `animate-in` and `animate-out`, built from fade, zoom, spin, slide, blur and shadow
-- ⏱️ Duration, delay, timing function, iteration count, direction, fill mode and play state utilities
-- 🪗 Ready-to-use `animate-accordion-down`, `animate-accordion-up`, `animate-collapsible-down`, `animate-collapsible-up` and `animate-caret-blink`
-- 🧩 Pure CSS on Tailwind CSS v4's [CSS-first architecture][TailwindCSS_Custom_Utilities], without the legacy JavaScript plugin system or defining every keyword yourself
-- 🪶 An animation you don't use adds nothing to your CSS
-- 🔁 A replacement for [`tailwindcss-animate`][Original_Plugin_GitHub], with the same class names and [three differences](#-migrating-from-tailwindcss-animate)
-- 🏷️ A prefixed build for a Tailwind CSS prefix
+- Enter and exit animations with `animate-in` and `animate-out`, built from fade, zoom, spin, slide, blur and shadow
+- Duration, delay, timing function, iteration count, direction, fill mode and play state utilities
+- Ready-to-use `animate-accordion-down`, `animate-accordion-up`, `animate-collapsible-down`, `animate-collapsible-up` and `animate-caret-blink`
+- Pure CSS on Tailwind CSS v4's [CSS-first architecture][TailwindCSS_Custom_Utilities], without the legacy JavaScript plugin system or defining every keyword yourself
+- An animation you don't use adds nothing to your CSS
+- A replacement for [`tailwindcss-animate`][Original_Plugin_GitHub], with the same class names and [three differences](#-migrating-from-tailwindcss-animate)
+- A prefixed build for a Tailwind CSS prefix
 
 ## 🚀 Quick Start
 
