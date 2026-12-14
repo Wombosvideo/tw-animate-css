@@ -4,7 +4,7 @@ An animation only styles the element while it runs. Once `animate-out` ends, the
 
 ## Stay Hidden After an Exit
 
-Add [`fill-mode-forwards`](../parameters/animation-fill-mode.md) to keep the last frame of the exit:
+Add [`fill-mode-forwards`](../parameters/fill-mode.md) to keep the last frame of the exit:
 
 <!-- prettier-ignore -->
 ```html
@@ -41,7 +41,7 @@ To hide the element with `display: none` once it has faded out, use Tailwind's o
 
 ## Stay Hidden Through a Delay
 
-With a [delay](../parameters/animation-delay.md), an enter animation starts only after the delay, so the element shows at full opacity until then. Add [`fill-mode-both`](../parameters/animation-fill-mode.md) (or `fill-mode-backwards`) to apply the first frame during the delay:
+With a [delay](../parameters/delay.md), an enter animation starts only after the delay, so the element shows at full opacity until then. Add [`fill-mode-both`](../parameters/fill-mode.md) (or `fill-mode-backwards`) to apply the first frame during the delay:
 
 ```html
 <div class="animate-in fade-in fill-mode-both delay-500 duration-300">

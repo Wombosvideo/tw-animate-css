@@ -1,6 +1,6 @@
 # Accordion Animations
 
-Both animations read the same variables as [`animate-in` and `animate-out`](./in-out.md): `ease-*` changes their timing function (`ease-out` by default), and the [parameter classes](../parameters/README.md) set their duration (200ms by default), delay, iteration count, direction and fill mode.
+Both animations read the same variables as [`animate-in` and `animate-out`](./animate-in-out.md): `ease-*` changes their timing function (`ease-out` by default), and the [parameter classes](../parameters/README.md) set their duration (200ms by default), delay, iteration count, direction and fill mode.
 
 ## `animate-accordion-down`
 

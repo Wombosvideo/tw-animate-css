@@ -138,11 +138,11 @@ By default, an element shows again once `animate-out` ends, and shows during the
 ### Enter and Exit Animations
 
 > [!NOTE]
-> For every class and the CSS it writes, see the [enter and exit animations](docs/animations/in-out.md) and [transforms](docs/transforms/README.md) documentation.
+> For every class and the CSS it writes, see the [enter and exit animations](docs/animations/animate-in-out.md) and [transforms](docs/parameters/README.md#transforms) documentation.
 
 #### Adding enter animations
 
-Use the `animate-in` utility to give an element an enter animation, together with one or more of the [`fade-in`](docs/transforms/opacity.md), [`zoom-in`](docs/transforms/scale.md), [`spin-in`](docs/transforms/rotate.md), [`slide-in-from-*`](docs/transforms/translate.md), [`blur-in`](docs/transforms/blur.md) and [`shadow-in`](docs/transforms/shadow.md) utilities.
+Use the `animate-in` utility to give an element an enter animation, together with one or more of the [`fade-in`](docs/parameters/fade.md), [`zoom-in`](docs/parameters/zoom.md), [`spin-in`](docs/parameters/spin.md), [`slide-in-from-*`](docs/parameters/slide.md), [`blur-in`](docs/parameters/blur.md) and [`shadow-in`](docs/parameters/shadow.md) utilities.
 
 ```html
 <div class="animate-in fade-in">...</div>
@@ -150,11 +150,11 @@ Use the `animate-in` utility to give an element an enter animation, together wit
 <div class="animate-in fade-in slide-in-from-top-8">...</div>
 ```
 
-Learn more in the [enter and exit animations](docs/animations/in-out.md) documentation.
+Learn more in the [enter and exit animations](docs/animations/animate-in-out.md) documentation.
 
 #### Adding exit animations
 
-Use the `animate-out` utility to give an element an exit animation, together with one or more of the [`fade-out`](docs/transforms/opacity.md), [`zoom-out`](docs/transforms/scale.md), [`spin-out`](docs/transforms/rotate.md), [`slide-out-to-*`](docs/transforms/translate.md), [`blur-out`](docs/transforms/blur.md) and [`shadow-out`](docs/transforms/shadow.md) utilities.
+Use the `animate-out` utility to give an element an exit animation, together with one or more of the [`fade-out`](docs/parameters/fade.md), [`zoom-out`](docs/parameters/zoom.md), [`spin-out`](docs/parameters/spin.md), [`slide-out-to-*`](docs/parameters/slide.md), [`blur-out`](docs/parameters/blur.md) and [`shadow-out`](docs/parameters/shadow.md) utilities.
 
 ```html
 <div class="animate-out fade-out">...</div>
@@ -164,7 +164,7 @@ Use the `animate-out` utility to give an element an exit animation, together wit
 
 <img src="docs/assets/enter-exit.gif" alt="animate-in fade-in zoom-in-95, then animate-out fade-out zoom-out-95: the box fades and zooms in, then out" width="600" />
 
-Learn more in the [enter and exit animations](docs/animations/in-out.md) documentation.
+Learn more in the [enter and exit animations](docs/animations/animate-in-out.md) documentation.
 
 #### Changing the starting or ending opacity
 
@@ -176,9 +176,9 @@ Use the `fade-in-{amount}` and `fade-out-{amount}` utilities to set the opacity 
 <div class="animate-out fade-out-25">...</div>
 ```
 
-<img src="docs/assets/opacity.gif" alt="animate-in with fade-in, fade-in-25 and fade-in-50: each box fades in from 0, 25% and 50% opacity" width="600" />
+<img src="docs/assets/fade.gif" alt="animate-in with fade-in, fade-in-25 and fade-in-50: each box fades in from 0, 25% and 50% opacity" width="600" />
 
-Learn more in the [opacity](docs/transforms/opacity.md) documentation.
+Learn more in the [opacity](docs/parameters/fade.md) documentation.
 
 #### Changing the starting or ending scale
 
@@ -190,9 +190,9 @@ Use the `zoom-in-{amount}` and `zoom-out-{amount}` utilities to set the scale an
 <div class="animate-out zoom-out-75">...</div>
 ```
 
-<img src="docs/assets/scale.gif" alt="animate-in with zoom-in, zoom-in-50 and zoom-in-95: each box grows from 0, 50% and 95% scale" width="600" />
+<img src="docs/assets/zoom.gif" alt="animate-in with zoom-in, zoom-in-50 and zoom-in-95: each box grows from 0, 50% and 95% scale" width="600" />
 
-Learn more in the [scale](docs/transforms/scale.md) documentation.
+Learn more in the [scale](docs/parameters/zoom.md) documentation.
 
 #### Changing the starting or ending rotation
 
@@ -204,9 +204,9 @@ Use the `spin-in-{amount}` and `spin-out-{amount}` utilities to set the rotation
 <div class="animate-out -spin-out-45">...</div>
 ```
 
-<img src="docs/assets/rotate.gif" alt="animate-in with spin-in, spin-in-90 and -spin-in-90: each box turns into place, the last one the other way" width="600" />
+<img src="docs/assets/spin.gif" alt="animate-in with spin-in, spin-in-90 and -spin-in-90: each box turns into place, the last one the other way" width="600" />
 
-Learn more in the [rotate](docs/transforms/rotate.md) documentation.
+Learn more in the [rotate](docs/parameters/spin.md) documentation.
 
 #### Changing the starting or ending position
 
@@ -218,9 +218,9 @@ Use the `slide-in-from-{side}-{amount}` and `slide-out-to-{side}-{amount}` utili
 <div class="animate-out slide-out-to-end-1/2">...</div>
 ```
 
-<img src="docs/assets/translate.gif" alt="animate-in with slide-in-from-top, slide-in-from-left-8 and slide-in-from-bottom-4: each box slides in from that side" width="600" />
+<img src="docs/assets/slide.gif" alt="animate-in with slide-in-from-top, slide-in-from-left-8 and slide-in-from-bottom-4: each box slides in from that side" width="600" />
 
-Learn more in the [translate](docs/transforms/translate.md) documentation.
+Learn more in the [translate](docs/parameters/slide.md) documentation.
 
 #### Changing the starting or ending blur
 
@@ -233,7 +233,7 @@ Use the `blur-in-{amount}` and `blur-out-{amount}` utilities to set the blur an 
 
 <img src="docs/assets/blur.gif" alt="animate-in with blur-in, blur-in-8 and blur-in-2: each box sharpens from a 20px, 8px and 2px blur" width="600" />
 
-Learn more in the [blur](docs/transforms/blur.md) documentation.
+Learn more in the [blur](docs/parameters/blur.md) documentation.
 
 #### Animating the box shadow
 
@@ -245,7 +245,7 @@ Use the `shadow-in-{size}` and `shadow-out-{size}` utilities to animate an eleme
 
 <img src="docs/assets/shadow.gif" alt="shadow-in, then shadow-out, on a shadow-xl box: the shadow grows in, then fades out" width="600" />
 
-Learn more in the [shadow](docs/transforms/shadow.md) documentation.
+Learn more in the [shadow](docs/parameters/shadow.md) documentation.
 
 ### Animation Parameters
 
@@ -261,7 +261,7 @@ Use the `animation-duration-{amount}` utilities to control an element's [`animat
 <div class="animate-in fade-in animation-duration-700">...</div>
 ```
 
-Learn more in the [animation duration](docs/parameters/animation-duration.md) documentation.
+Learn more in the [animation duration](docs/parameters/duration.md) documentation.
 
 #### Changing animation timing function
 
@@ -273,7 +273,7 @@ Use the `ease-{keyword}` utilities to set the [timing function][MDN_Ease] the en
 <div class="animate-in fade-in ease-in-out">...</div>
 ```
 
-Learn more in the [animation timing function](docs/parameters/animation-timing-function.md) documentation.
+Learn more in the [animation timing function](docs/parameters/ease.md) documentation.
 
 #### Changing animation delay
 
@@ -287,7 +287,7 @@ Use the `animation-delay-{amount}` utilities to control an element's [`animation
 
 <img src="docs/assets/timing.gif" alt="animate-in fade-in slide-in-from-bottom-4 with animation-duration-300, animation-duration-1000 and animation-delay-500: the boxes enter fast, slow and late" width="600" />
 
-Learn more in the [animation delay](docs/parameters/animation-delay.md) documentation.
+Learn more in the [animation delay](docs/parameters/delay.md) documentation.
 
 #### Changing animation iteration count
 
@@ -299,7 +299,7 @@ Use the `repeat-{amount}` utilities to control an element's [`animation-iteratio
 <div class="animate-in spin-in repeat-infinite">...</div>
 ```
 
-Learn more in the [animation iteration count](docs/parameters/animation-iteration-count.md) documentation.
+Learn more in the [animation iteration count](docs/parameters/repeat.md) documentation.
 
 #### Changing animation direction
 
@@ -310,7 +310,7 @@ Use the `direction-{keyword}` utilities to control an element's [`animation-dire
 <div class="animate-in zoom-in-95 repeat-infinite direction-alternate-reverse">...</div>
 ```
 
-Learn more in the [animation direction](docs/parameters/animation-direction.md) documentation.
+Learn more in the [animation direction](docs/parameters/direction.md) documentation.
 
 #### Changing animation fill mode
 
@@ -321,7 +321,7 @@ Use the `fill-mode-{keyword}` utilities to control an element's [`animation-fill
 <div class="animate-in fade-in fill-mode-both animation-delay-500">...</div>
 ```
 
-Learn more in the [animation fill mode](docs/parameters/animation-fill-mode.md) documentation.
+Learn more in the [animation fill mode](docs/parameters/fill-mode.md) documentation.
 
 #### Changing animation play state
 
@@ -332,7 +332,7 @@ Use the `running` and `paused` utilities to control an element's [`animation-pla
 <div class="animate-in spin-in repeat-infinite hover:paused">...</div>
 ```
 
-Learn more in the [animation play state](docs/parameters/animation-play-state.md) documentation.
+Learn more in the [animation play state](docs/parameters/play-state.md) documentation.
 
 ### Ready-to-Use Animations
 
@@ -381,16 +381,16 @@ Tailwind CSS only writes the CSS for classes you use, so unused animations add n
 
 ## 🔁 Migrating From `tailwindcss-animate`
 
-Replace the `@plugin "tailwindcss-animate";` line with `@import "tw-animate-css";`, and the same class names keep working. Three things differ: a [`slide-*`](docs/transforms/translate.md) value of `5`, `10`, `20`, `40`, `60` or `80` moves by that percentage instead of that spacing step, `px` and decimal steps such as `slide-in-from-top-0.5` write no rule, and `duration-*` and `ease-*` set only this package's animations, so they no longer change one such as `animate-spin`.
+Replace the `@plugin "tailwindcss-animate";` line with `@import "tw-animate-css";`, and the same class names keep working. Three things differ: a [`slide-*`](docs/parameters/slide.md) value of `5`, `10`, `20`, `40`, `60` or `80` moves by that percentage instead of that spacing step, `px` and decimal steps such as `slide-in-from-top-0.5` write no rule, and `duration-*` and `ease-*` set only this package's animations, so they no longer change one such as `animate-spin`.
 
 Found a class that behaves differently? [Open an issue][Issues].
 
 ## 📚 Documentation
 
-- **[Enter and exit animations](docs/animations/in-out.md)**: `animate-in`, `animate-out` and the variables they read
+- **[Enter and exit animations](docs/animations/animate-in-out.md)**: `animate-in`, `animate-out` and the variables they read
 - **[Start and end state](docs/animations/start-end-state.md)**: keeping an element hidden after an exit or through a delay
-- **[Transforms](docs/transforms/README.md)**: [blur](docs/transforms/blur.md), [opacity](docs/transforms/opacity.md), [rotate](docs/transforms/rotate.md), [scale](docs/transforms/scale.md), [shadow](docs/transforms/shadow.md) and [translate](docs/transforms/translate.md)
-- **[Parameters](docs/parameters/README.md)**: [delay](docs/parameters/animation-delay.md), [direction](docs/parameters/animation-direction.md), [duration](docs/parameters/animation-duration.md), [fill mode](docs/parameters/animation-fill-mode.md), [iteration count](docs/parameters/animation-iteration-count.md), [play state](docs/parameters/animation-play-state.md) and [timing function](docs/parameters/animation-timing-function.md)
+- **[Timing](docs/parameters/README.md#timing)**: [delay](docs/parameters/delay.md), [direction](docs/parameters/direction.md), [duration](docs/parameters/duration.md), [ease](docs/parameters/ease.md), [fill mode](docs/parameters/fill-mode.md), [play state](docs/parameters/play-state.md) and [repeat](docs/parameters/repeat.md)
+- **[Transforms](docs/parameters/README.md#transforms)**: [blur](docs/parameters/blur.md), [fade](docs/parameters/fade.md), [shadow](docs/parameters/shadow.md), [slide](docs/parameters/slide.md), [spin](docs/parameters/spin.md) and [zoom](docs/parameters/zoom.md)
 - **[Ready-to-use animations](docs/animations/README.md)**: [accordion](docs/animations/accordion.md), [collapsible](docs/animations/collapsible.md) and [caret blink](docs/animations/caret-blink.md)
 - **[Bundle size](docs/bundle-size.md)**: what the package adds to your CSS, measured
 
