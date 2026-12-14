@@ -154,6 +154,9 @@ To customize the animation parameters, use the following classes:
 | [`shadow-<io>`][Docs_Shadow]   | Animates the element's box shadow in from or out to none (`0 0 #0000`), and runs the enter or exit animation itself.                                                                                                                                                        |
 | [`shadow-<io>-*`][Docs_Shadow] | Animates the element's box shadow in from or out to the specified value, and runs the enter or exit animation itself. Possible values: a `--shadow-*` theme key (`2xs` to `2xl` by default), `(<custom-property>)`, or any other `[<value>]`.                               |
 
+> [!TIP]
+> A slide value that is a multiple of 5 from `0` to `100` is a percentage, so `slide-in-from-top-10` slides by `10%`, and it keeps that meaning until the next major version. Write `slide-in-from-top-1/10` or `slide-in-from-top-[10%]` for a percentage, and a spacing number otherwise, such as `slide-in-from-top-0.5`, `slide-in-from-top-px` or `slide-in-from-top-[2.5rem]` for 10 spacing steps with the default spacing.
+
 ### Ready-to-Use Animations
 
 | Class                                          | Description                                                                                                                                                                                              |

@@ -6,7 +6,10 @@ Translate transforms can be used to slide elements in and out from different dir
 > You also need to apply [`animate-in`][Animate_in] or [`animate-out`][Animate_out] classes respectively.
 
 > [!NOTE]
-> A whole number is spacing steps, so `slide-in-from-top-8` slides by `2rem` with the default spacing. A multiple of 5 from `0` to `100` is the exception: it is a percentage of the element, so `slide-in-from-top-50` slides by `50%`. A fraction such as `1/2`, and `full`, are percentages too. A custom property works bare, such as `slide-in-from-top-(--my-offset)`, or with a type hint, such as `slide-in-from-top-(length:--my-offset)`.
+> A number is spacing steps, so `slide-in-from-top-8` slides by `2rem` with the default spacing. It can step by `0.25`, such as `slide-in-from-top-0.5`, and `px` is `1px`, the same as Tailwind CSS's `translate-y-*`. A multiple of 5 from `0` to `100` is the exception: it is a percentage of the element, so `slide-in-from-top-50` slides by `50%`. A fraction such as `1/2`, and `full`, are percentages too. A custom property works bare, such as `slide-in-from-top-(--my-offset)`, or with a type hint, such as `slide-in-from-top-(length:--my-offset)`.
+
+> [!TIP]
+> To make a value read the same way in every version, write a fraction or an arbitrary value for a percentage, such as `slide-in-from-top-1/10` or `slide-in-from-top-[10%]`, and a spacing number otherwise. A multiple of 5 from `0` to `100` keeps reading as a percentage until the next major version, so `slide-in-from-top-10` slides by `10%`: for 10 spacing steps with the default spacing, write `slide-in-from-top-[2.5rem]`.
 
 > [!NOTE]
 > A `-` in front of a class with a value negates it, for every side: `-slide-in-from-top-4` sets `--tw-enter-translate-y: calc(4 * var(--spacing))`, `-slide-out-to-left-1/2` sets `--tw-exit-translate-x: calc(1 / 2 * 100%)`, and `-slide-in-from-bottom-[2rem]` sets `--tw-enter-translate-y: calc(2rem * -1)`. A negated class gives the same value as the opposite side, so `-slide-in-from-top-4` matches `slide-in-from-bottom-4`, and a negated `start` or `end` class flips both reading directions. The bare `slide-in-from-top` and the other bare slide classes have no negative form.
