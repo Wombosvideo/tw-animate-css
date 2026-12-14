@@ -2,7 +2,7 @@
 
 [![npm version](https://img.shields.io/npm/v/tw-animate-css?color=red&logo=npm)](https://www.npmjs.com/package/tw-animate-css)
 [![npm downloads](https://img.shields.io/npm/dt/tw-animate-css?color=red&logo=npm)](https://www.npmjs.com/package/tw-animate-css)
-[![MIT license](https://img.shields.io/github/license/Wombosvideo/tw-animate-css)]()
+[![MIT license](https://img.shields.io/github/license/Wombosvideo/tw-animate-css)](<>)
 [![GitHub stars](https://img.shields.io/github/stars/Wombosvideo/tw-animate-css?color=blue)](https://github.com/Wombosvideo/tw-animate-css)
 
 A collection of Tailwind CSS v4.0 utilities for creating beautiful animations. Includes ready-to-use animations `animate-accordion-down`, `animate-accordion-up`, `animate-collapsible-down`, `animate-collapsible-up` and `animate-caret-blink`, as well as a set of utilities for creating your own animations.
@@ -26,6 +26,7 @@ This package is a replacement for [`tailwindcss-animate`][Original_Plugin_GitHub
     - [Parameter Classes](#parameter-classes)
     - [Transform Classes](#transform-classes)
   - [Ready-to-Use Animations](#ready-to-use-animations)
+- [What Ends Up in Your CSS](#what-ends-up-in-your-css)
 - [Examples](#examples)
 - [Notes on Compatibility](#notes-on-compatibility)
 
@@ -55,10 +56,10 @@ This package is a replacement for [`tailwindcss-animate`][Original_Plugin_GitHub
    <div class="animate-out slide-out-to-top slide-out-to-left">...</div>
 
    <!-- Control animation duration -->
-   <div class="... duration-300">...</div>
+   <div class="duration-300 ...">...</div>
 
    <!-- Control animation delay -->
-   <div class="... delay-150">...</div>
+   <div class="delay-150 ...">...</div>
 
    <!-- And so much more! -->
    ```
@@ -86,10 +87,10 @@ This package is a replacement for [`tailwindcss-animate`][Original_Plugin_GitHub
    <div class="animate-out slide-out-to-top slide-out-to-left">...</div>
 
    <!-- Control animation duration -->
-   <div class="... duration-300">...</div>
+   <div class="duration-300 ...">...</div>
 
    <!-- Control animation delay -->
-   <div class="... delay-150">...</div>
+   <div class="delay-150 ...">...</div>
 
    <!-- And so much more! -->
    ```
@@ -139,19 +140,19 @@ To customize the animation parameters, use the following classes:
 
 #### Transform Classes
 
-| Class                         | Description                                                                                                                                                                                                        |
-| ----------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| [`blur-in-*`][Docs_Blur]      | Applies a blur effect on the element when it enters. Possible values: `blur-in`, `blur-in-<number>`, `blur-in-(<custom-property>)`, or `blur-in-[<value>]`.                                                        |
-| [`blur-out-*`][Docs_Blur]     | Applies a blur effect on the element when it exits. Possible values: `blur-out`, `blur-out-<number>`, `blur-out-(<custom-property>)`, or `blur-out-[<value>]`.                                                     |
-| [`fade-<io>`][Docs_Fade]      | Fades the element in from or out to `opacity: 0`.                                                                                                                                                                  |
-| [`fade-<io>-*`][Docs_Fade]    | Fades the element in from or out to the specified value. Possible values: Any `<number>` (percentage) or any other `[<value>]`.                                                                                    |
-| [`zoom-<io>`][Docs_Zoom]      | Zooms the element in from or out to `scale3D(0,0,0)`.                                                                                                                                                              |
-| [`zoom-<io>-*`][Docs_Zoom]    | Zooms the element in from or out to the specified value. Possible values: Any `<number>` (percentage) or any other `[<value>]`.                                                                                    |
-| [`spin-<io>`][Docs_Spin]      | Spins the element in from or out to `rotate(30deg)`.                                                                                                                                                               |
-| [`spin-<io>-*`][Docs_Spin]    | Spins the element in from or out to the specified value. Possible values: Any `<number>` (degrees) or any other `[<value>]`.                                                                                       |
-| [`slide-<dir>`][Docs_Slide]   | Slides the element in from or out to the specified direction (`100%`).                                                                                                                                             |
-| [`slide-<dir>-*`][Docs_Slide] | Slides the element in from or out to the specified value. Possible values: a multiple of 5 from `0` to `100`, a fraction or `full` (percentage), any other whole number (spacing steps), or any other `[<value>]`. |
-| [`shadow-<io>`][Docs_Shadow] | Animates the element's box shadow in from or out to none (`0 0 #0000`), and runs the enter or exit animation itself. |
+| Class                          | Description                                                                                                                                                                                                                                   |
+| ------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [`blur-in-*`][Docs_Blur]       | Applies a blur effect on the element when it enters. Possible values: `blur-in`, `blur-in-<number>`, `blur-in-(<custom-property>)`, or `blur-in-[<value>]`.                                                                                   |
+| [`blur-out-*`][Docs_Blur]      | Applies a blur effect on the element when it exits. Possible values: `blur-out`, `blur-out-<number>`, `blur-out-(<custom-property>)`, or `blur-out-[<value>]`.                                                                                |
+| [`fade-<io>`][Docs_Fade]       | Fades the element in from or out to `opacity: 0`.                                                                                                                                                                                             |
+| [`fade-<io>-*`][Docs_Fade]     | Fades the element in from or out to the specified value. Possible values: Any `<number>` (percentage) or any other `[<value>]`.                                                                                                               |
+| [`zoom-<io>`][Docs_Zoom]       | Zooms the element in from or out to `scale3D(0,0,0)`.                                                                                                                                                                                         |
+| [`zoom-<io>-*`][Docs_Zoom]     | Zooms the element in from or out to the specified value. Possible values: Any `<number>` (percentage) or any other `[<value>]`.                                                                                                               |
+| [`spin-<io>`][Docs_Spin]       | Spins the element in from or out to `rotate(30deg)`.                                                                                                                                                                                          |
+| [`spin-<io>-*`][Docs_Spin]     | Spins the element in from or out to the specified value. Possible values: Any `<number>` (degrees) or any other `[<value>]`.                                                                                                                  |
+| [`slide-<dir>`][Docs_Slide]    | Slides the element in from or out to the specified direction (`100%`).                                                                                                                                                                        |
+| [`slide-<dir>-*`][Docs_Slide]  | Slides the element in from or out to the specified value. Possible values: a multiple of 5 from `0` to `100`, a fraction or `full` (percentage), any other whole number (spacing steps), or any other `[<value>]`.                            |
+| [`shadow-<io>`][Docs_Shadow]   | Animates the element's box shadow in from or out to none (`0 0 #0000`), and runs the enter or exit animation itself.                                                                                                                          |
 | [`shadow-<io>-*`][Docs_Shadow] | Animates the element's box shadow in from or out to the specified value, and runs the enter or exit animation itself. Possible values: a `--shadow-*` theme key (`2xs` to `2xl` by default), `(<custom-property>)`, or any other `[<value>]`. |
 
 ### Ready-to-Use Animations
@@ -164,7 +165,26 @@ To customize the animation parameters, use the following classes:
 | [`animate-collapsible-up`][Docs_Collapsible]   | Collapsible up animation. Requires `--radix-collapsible-content-height` or one of the [other collapsible content height variables][Docs_Collapsible_Content_Height] to be set to the content's height.   |
 | [`animate-caret-blink`][Docs_Caret]            | Blinking animation for caret/cursor.                                                                                                                                                                     |
 
-By the way, if you don't use some of the above animations, they will not be included in the final CSS file. This is because Tailwind CSS kind of does tree-shaking for you. So, if you don't use `animate-accordion-down`, it won't be included in the final CSS file.
+If you don't use some of the above animations, they are not included in your final CSS file. See [What Ends Up in Your CSS](#what-ends-up-in-your-css).
+
+## What Ends Up in Your CSS
+
+Tailwind CSS v4 writes a utility's CSS only when its class appears in the files it scans. Every `@utility` in tw-animate-css, `animation-delay-*`, `shadow-in-*` and `shadow-out-*` included, compiles to nothing until a class uses it, and an `@keyframes` rule is written only when a class that runs it is used.
+
+One part is written whatever classes you use: the 17 `@property` rules that stop the `--tw-animation-*`, `--tw-enter-*` and `--tw-exit-*` variables from inheriting, and the fallback block Tailwind CSS adds to set their initial values in browsers without `@property`. Together they add 1,789 bytes to a minified build (2,232 unminified).
+
+The package's own file grows with each utility, but Tailwind CSS reads it at build time, and only the compiled CSS reaches the browser.
+
+Measured with Tailwind CSS v4.3.5 and the default import:
+
+| What the page uses                                    | Minified CSS added                            |
+| ----------------------------------------------------- | --------------------------------------------- |
+| None of the package's classes                         | 1,789 B: the `@property` rules above          |
+| `animation-delay-500`, beside other animation classes | 66 B: its rule only                           |
+| `shadow-in`, beside other animation classes           | 555 B: its rule and `@keyframes enter-shadow` |
+| `shadow-out`, beside other animation classes          | 551 B: its rule and `@keyframes exit-shadow`  |
+
+A page that uses none of `animation-delay-*`, `shadow-in-*` and `shadow-out-*` compiles to the same bytes as before they were added, with the default or the prefixed import, minified or not.
 
 ## Examples
 
