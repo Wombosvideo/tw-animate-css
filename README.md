@@ -42,6 +42,7 @@
 - [🔁 Migrating From `tailwindcss-animate`](#-migrating-from-tailwindcss-animate)
 - [📚 Documentation](#-documentation)
 - [🤝 Contributing](#-contributing)
+- [🔮 Version 2](#-version-2)
 - [❤️ Contributors](#️-contributors)
 - [📄 License](#-license)
 
@@ -406,6 +407,10 @@ Replace the `@plugin "tailwindcss-animate";` line with `@import "tw-animate-css"
 ## 🤝 Contributing
 
 Contributions are welcome. Please read the [contributing guide](CONTRIBUTING.md) first, and [open an issue][Issues] for a bug or a class that behaves differently.
+
+## 🔮 Version 2
+
+Version 2 is coming soon. One change it brings is what a bare slide number means: `slide-in-from-top-10` will slide by 10 spacing steps instead of 10%. [Migrating](docs/guides/migrating.md) shows how to write slide values that work the same in both.
 
 ## ❤️ Contributors
 

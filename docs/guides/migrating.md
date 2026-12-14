@@ -23,7 +23,7 @@ The same class names keep working: `animate-in`, `animate-out`, `fade-*`, `zoom-
 
 Two things differ:
 
-1. A [`slide-*`](../reference/transforms/slide.md) value of `5`, `10`, `20`, `40`, `60` or `80` moves by that percentage of the element, not by that spacing step. `slide-in-from-top-5` moves by `5%` here and by `1.25rem` in tailwindcss-animate. To keep the old distance, write it as a value: `slide-in-from-top-[1.25rem]`.
+1. A [`slide-*`](../reference/transforms/slide.md) value of `5`, `10`, `20`, `40`, `60` or `80` moves by that percentage of the element, not by that spacing step. `slide-in-from-top-5` moves by `5%` here and by `1.25rem` in tailwindcss-animate. To keep the old distance, write it as a value: `slide-in-from-top-[1.25rem]`. Version 2 reads a bare number as spacing steps, so to keep a percentage in both versions, write a fraction or a value: `slide-in-from-top-1/10` or `slide-in-from-top-[10%]`.
 2. `duration-*` and `ease-*` set only this package's animations, so they no longer change one such as `animate-spin`. For another animation, use [`animation-duration-*`](../reference/animation/duration.md), as in `animate-spin animation-duration-300`, or an arbitrary property, as in `animate-spin [animation-timing-function:var(--ease-in)]`.
 
 `px` and quarter spacing steps work the same: `slide-in-from-top-px` moves by `1px`, and `slide-in-from-top-0.5` by `0.125rem` with the default spacing.
