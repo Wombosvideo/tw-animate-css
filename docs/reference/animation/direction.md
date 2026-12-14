@@ -127,6 +127,8 @@ animation-direction: <value>;
 <div class="animate-in zoom-in-95 repeat-infinite direction-alternate">...</div>
 ```
 
+<img src="../../assets/direction.svg" alt="animate-in fade-in slide-in-from-left-8 repeat-2 duration-500 with direction-reverse, direction-alternate and direction-alternate-reverse: the boxes slide out twice, in then out, and out then in" width="600" />
+
 Previous: [Animation Iteration Count](./repeat.md) · Next: [Animation Fill Mode](./fill-mode.md) · [Reference](../README.md)
 
 <!-- Links -->

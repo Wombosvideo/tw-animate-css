@@ -136,6 +136,8 @@ transition-timing-function: <value>;
 <div class="animate-in spin-in ease-linear">...</div>
 ```
 
+<img src="../../assets/ease.svg" alt="animate-in fade-in slide-in-from-left-8 duration-1000 with ease-linear, ease-in, ease-out and ease-in-out: each box slides in at its own pace" width="600" />
+
 Previous: [Animation Duration](./duration.md) · Next: [Animation Delay](./delay.md) · [Reference](../README.md)
 
 <!-- Links -->

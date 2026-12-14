@@ -100,6 +100,8 @@ animation-iteration-count: <value>;
 <div class="animate-in zoom-in-95 repeat-infinite direction-alternate">...</div>
 ```
 
+<img src="../../assets/repeat.svg" alt="animate-in fade-in zoom-in duration-500 with repeat-1, repeat-2 and repeat-3: the boxes grow in once, twice and three times" width="600" />
+
 Previous: [Animation Delay](./delay.md) · Next: [Animation Direction](./direction.md) · [Reference](../README.md)
 
 <!-- Links -->
