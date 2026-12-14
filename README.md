@@ -7,9 +7,7 @@
 [![GitHub stars](https://img.shields.io/github/stars/Wombosvideo/tw-animate-css?color=blue)](https://github.com/Wombosvideo/tw-animate-css)
 [![MIT license](https://img.shields.io/github/license/Wombosvideo/tw-animate-css)]()
 
-<p align="center">
-  <img src="docs/assets/hero.gif" alt="animate-in fade-in with zoom-in, spin-in, slide-in-from-top and blur-in: four boxes animate in at once" width="600" />
-</p>
+<img src="docs/assets/hero.svg" alt="animate-in fade-in with zoom-in, spin-in, slide-in-from-top and blur-in: four boxes animate in at once" width="600" />
 
 > [!WARNING]
 > The upcoming release v2.0.0 will include breaking changes. A migration script and a guide will be provided to help you transition smoothly.
@@ -164,7 +162,7 @@ Use the `animate-out` utility to give an element an exit animation, together wit
 <div class="animate-out fade-out slide-out-to-bottom-8">...</div>
 ```
 
-<img src="docs/assets/enter-exit.gif" alt="animate-in fade-in zoom-in-95, then animate-out fade-out zoom-out-95: the box fades and zooms in, then out" width="600" />
+<img src="docs/assets/enter-exit.svg" alt="animate-in fade-in zoom-in-95, then animate-out fade-out zoom-out-95: the box fades and zooms in, then out" width="600" />
 
 Learn more in the [enter and exit animations](docs/reference/animation/animate-in-out.md) documentation.
 
@@ -178,7 +176,7 @@ Use the `fade-in-{amount}` and `fade-out-{amount}` utilities to set the opacity 
 <div class="animate-out fade-out-25">...</div>
 ```
 
-<img src="docs/assets/fade.gif" alt="animate-in with fade-in, fade-in-25 and fade-in-50: each box fades in from 0, 25% and 50% opacity" width="600" />
+<img src="docs/assets/fade.svg" alt="animate-in with fade-in, fade-in-25 and fade-in-50: each box fades in from 0, 25% and 50% opacity" width="600" />
 
 Learn more in the [opacity](docs/reference/effects/fade.md) documentation.
 
@@ -192,7 +190,7 @@ Use the `zoom-in-{amount}` and `zoom-out-{amount}` utilities to set the scale an
 <div class="animate-out zoom-out-75">...</div>
 ```
 
-<img src="docs/assets/zoom.gif" alt="animate-in with zoom-in, zoom-in-50 and zoom-in-95: each box grows from 0, 50% and 95% scale" width="600" />
+<img src="docs/assets/zoom.svg" alt="animate-in with zoom-in, zoom-in-50 and zoom-in-95: each box grows from 0, 50% and 95% scale" width="600" />
 
 Learn more in the [scale](docs/reference/transforms/zoom.md) documentation.
 
@@ -206,7 +204,7 @@ Use the `spin-in-{amount}` and `spin-out-{amount}` utilities to set the rotation
 <div class="animate-out -spin-out-45">...</div>
 ```
 
-<img src="docs/assets/spin.gif" alt="animate-in with spin-in, spin-in-90 and -spin-in-90: each box turns into place, the last one the other way" width="600" />
+<img src="docs/assets/spin.svg" alt="animate-in with spin-in, spin-in-90 and -spin-in-90: each box turns into place, the last one the other way" width="600" />
 
 Learn more in the [rotate](docs/reference/transforms/spin.md) documentation.
 
@@ -220,7 +218,7 @@ Use the `slide-in-from-{side}-{amount}` and `slide-out-to-{side}-{amount}` utili
 <div class="animate-out slide-out-to-end-1/2">...</div>
 ```
 
-<img src="docs/assets/slide.gif" alt="animate-in with slide-in-from-top, slide-in-from-left-8 and slide-in-from-bottom-4: each box slides in from that side" width="600" />
+<img src="docs/assets/slide.svg" alt="animate-in with slide-in-from-top, slide-in-from-left-8 and slide-in-from-bottom-4: each box slides in from that side" width="600" />
 
 Learn more in the [translate](docs/reference/transforms/slide.md) documentation.
 
@@ -233,7 +231,7 @@ Use the `blur-in-{amount}` and `blur-out-{amount}` utilities to set the blur an 
 <div class="animate-out blur-out-8">...</div>
 ```
 
-<img src="docs/assets/blur.gif" alt="animate-in with blur-in, blur-in-8 and blur-in-2: each box sharpens from a 20px, 8px and 2px blur" width="600" />
+<img src="docs/assets/blur.svg" alt="animate-in with blur-in, blur-in-8 and blur-in-2: each box sharpens from a 20px, 8px and 2px blur" width="600" />
 
 Learn more in the [blur](docs/reference/filters/blur.md) documentation.
 
@@ -245,7 +243,7 @@ Use the `shadow-in-{size}` and `shadow-out-{size}` utilities to animate an eleme
 <div class="data-[state=open]:shadow-in data-[state=closed]:shadow-out shadow-lg">...</div>
 ```
 
-<img src="docs/assets/shadow.gif" alt="shadow-in, then shadow-out, on a shadow-xl box: the shadow grows in, then fades out" width="600" />
+<img src="docs/assets/shadow.svg" alt="shadow-in, then shadow-out, on a shadow-xl shadow-indigo-500/50 box: the shadow grows in, then fades out" width="600" />
 
 Learn more in the [shadow](docs/reference/effects/shadow.md) documentation.
 
@@ -287,7 +285,7 @@ Use the `animation-delay-{amount}` utilities to control an element's [`animation
 <div class="animate-in fade-in fill-mode-both animation-delay-700">...</div>
 ```
 
-<img src="docs/assets/timing.gif" alt="animate-in fade-in slide-in-from-bottom-4 with animation-duration-300, animation-duration-1000 and animation-delay-500: the boxes enter fast, slow and late" width="600" />
+<img src="docs/assets/timing.svg" alt="animate-in fade-in slide-in-from-bottom-4 with animation-duration-300, animation-duration-1000 and animation-delay-500: the boxes enter fast, slow and late" width="600" />
 
 Learn more in the [animation delay](docs/reference/animation/delay.md) documentation.
 
@@ -363,7 +361,7 @@ Use the `animate-collapsible-down` and `animate-collapsible-up` utilities to ope
 </div>
 ```
 
-<img src="docs/assets/accordion-collapsible.gif" alt="animate-accordion-down and animate-collapsible-down, then animate-accordion-up and animate-collapsible-up: each panel opens, then closes" width="600" />
+<img src="docs/assets/accordion-collapsible.svg" alt="animate-accordion-down and animate-collapsible-down, then animate-accordion-up and animate-collapsible-up: each panel opens, then closes" width="600" />
 
 Learn more in the [collapsible animations](docs/reference/animation/collapsible.md) documentation.
 
