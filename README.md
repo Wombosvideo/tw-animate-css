@@ -171,7 +171,7 @@ If you don't use some of the above animations, they are not included in your fin
 
 Tailwind CSS v4 writes a utility's CSS only when its class appears in the files it scans. Every `@utility` in tw-animate-css, `animation-delay-*`, `shadow-in-*` and `shadow-out-*` included, compiles to nothing until a class uses it, and an `@keyframes` rule is written only when a class that runs it is used.
 
-One part is written whatever classes you use: the 17 `@property` rules that stop the `--tw-animation-*`, `--tw-enter-*` and `--tw-exit-*` variables from inheriting, and the fallback block Tailwind CSS adds to set their initial values in browsers without `@property`. Together they add 1,789 bytes to a minified build (2,232 unminified).
+One part is written whatever classes you use: the 17 `@property` rules that stop the `--tw-animation-*`, `--tw-enter-*` and `--tw-exit-*` variables from inheriting, and the fallback block Tailwind CSS adds to set their initial values in browsers without `@property`. Together they add 1,925 bytes to a minified build (2,368 unminified).
 
 The package's own file grows with each utility, but Tailwind CSS reads it at build time, and only the compiled CSS reaches the browser.
 
@@ -179,12 +179,12 @@ Measured with Tailwind CSS v4.3.5 and the default import:
 
 | What the page uses                                    | Minified CSS added                            |
 | ----------------------------------------------------- | --------------------------------------------- |
-| None of the package's classes                         | 1,789 B: the `@property` rules above          |
+| None of the package's classes                         | 1,925 B: the `@property` rules above          |
 | `animation-delay-500`, beside other animation classes | 66 B: its rule only                           |
 | `shadow-in`, beside other animation classes           | 555 B: its rule and `@keyframes enter-shadow` |
 | `shadow-out`, beside other animation classes          | 551 B: its rule and `@keyframes exit-shadow`  |
 
-A page that uses none of `animation-delay-*`, `shadow-in-*` and `shadow-out-*` compiles to the same bytes as before they were added, with the default or the prefixed import, minified or not.
+Adding `animation-delay-*`, `shadow-in-*` and `shadow-out-*` changed no byte of the compiled CSS of a page that uses none of them, with the default or the prefixed import, minified or not.
 
 ## Examples
 
