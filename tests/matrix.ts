@@ -3,9 +3,10 @@
  * Runs the tests once per Tailwind CSS version: the newest patch of every 4.x minor, read from npm.
  * Each version is installed into its own folder under `.cache/tailwind`, so no version is pinned here.
  *
- * Usage: node tests/matrix.ts [--list] [version...]
- *   --list     print the versions as a JSON array and exit
- *   version    run only these versions, by minor (4.2) or exact version (4.2.4)
+ * Usage: node tests/matrix.ts [--list] [--update-snapshots] [version...]
+ *   --list               print the versions as a JSON array and exit
+ *   --update-snapshots   write the snapshots again instead of comparing them
+ *   version              run only these versions, by minor (4.2) or exact version (4.2.4)
  */
 
 import { spawnSync } from "node:child_process";
@@ -45,6 +46,8 @@ function install(version: string) {
 
 const args = process.argv.slice(2);
 const versions = await latestPatches();
+
+if (args.includes("--update-snapshots")) process.env.UPDATE_SNAPSHOTS = "1";
 
 if (args.includes("--list")) {
   console.log(JSON.stringify(versions));

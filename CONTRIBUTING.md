@@ -83,10 +83,10 @@ Then write its snapshots, as below. The first run downloads the repo's tarball a
 
 ### Updating snapshots
 
-Snapshots live in `tests/snapshots/<minor>/`. When a change to the output is intended, write them again and commit the result:
+Snapshots live in `tests/snapshots/<minor>/`, as plain CSS and text with one rule or one class per line, so their diff shows which output moved. When a change to the output is intended, write them again and commit the result with the change:
 
 ```sh
-UPDATE_SNAPSHOTS=1 pnpm test
+pnpm test --update-snapshots
 ```
 
 A minor without its own snapshots yet is compared with the newest older minor's.

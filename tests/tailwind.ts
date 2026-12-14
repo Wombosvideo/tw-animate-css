@@ -113,7 +113,7 @@ const snapshots = join(root, "tests", "snapshots");
 const minorNumber = (name: string) => Number(name.split(".")[1]);
 
 /**
- * Compares text with `tests/snapshots/<minor>/<name>`, or writes it there when UPDATE_SNAPSHOTS is set.
+ * Compares text with `tests/snapshots/<minor>/<name>`, or writes it there under `pnpm test --update-snapshots`.
  * A minor with no snapshot yet is compared with the newest older minor's, so a new minor joins on its own.
  */
 export function matchSnapshot(name: string, actual: string) {
@@ -130,10 +130,10 @@ export function matchSnapshot(name: string, actual: string) {
         .map((dir) => join(snapshots, dir, name))
     : [];
   const source = [file, ...older].find((path) => existsSync(path));
-  assert.ok(source, `No snapshot ${relative(root, file)}: run \`UPDATE_SNAPSHOTS=1 pnpm test\``);
+  assert.ok(source, `No snapshot ${relative(root, file)}: run \`pnpm test --update-snapshots\``);
   const expected = readFileSync(source, "utf8");
   if (expected === actual) return;
-  const message = `${relative(root, source)} differs; run \`UPDATE_SNAPSHOTS=1 pnpm test\` if the change is intended`;
+  const message = `${relative(root, source)} differs; run \`pnpm test --update-snapshots\` if the change is intended`;
   // The first changed line with 3 lines around it, so a failure reads short
   const want = expected.split("\n");
   const got = actual.split("\n");
