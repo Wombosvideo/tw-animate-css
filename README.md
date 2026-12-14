@@ -373,6 +373,8 @@ Use the `animate-caret-blink` utility to make a caret or cursor blink.
 <span class="animate-caret-blink">|</span>
 ```
 
+<img src="docs/assets/caret-blink.svg" alt="animate-caret-blink on a caret after npm i tw-animate-css: the caret fades out and back in every 1.25 s" width="600" />
+
 Learn more in the [caret blink animation](docs/reference/animation/caret-blink.md) documentation.
 
 ## 📦 Bundle Size

@@ -1,5 +1,7 @@
 # Caret Blink Animation
 
+Use the `animate-caret-blink` utility to make a caret or cursor blink.
+
 ## `animate-caret-blink`
 
 Animation for a blinking caret/cursor effect. This animation is typically used in text input fields to indicate where the user can type.
@@ -19,3 +21,15 @@ animation: caret-blink 1.25s ease-out infinite;
   }
 }
 ```
+
+## Usage
+
+```html
+<span class="animate-caret-blink">|</span>
+```
+
+<img src="../../assets/caret-blink.svg" alt="animate-caret-blink on a caret after npm i tw-animate-css: the caret fades out and back in every 1.25 s" width="600" />
+
+## Related Pages
+
+- Previous: [Collapsible Animations](./collapsible.md)
