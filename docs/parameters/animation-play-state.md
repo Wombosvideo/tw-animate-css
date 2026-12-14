@@ -4,23 +4,112 @@ The animation play state can be controlled using the following utility classes.
 
 ## `running`
 
-| Class     | Properties                       |
-| --------- | -------------------------------- |
-| `running` | `animation-play-state: running;` |
+<table>
+<thead>
+<tr>
+<th>Class</th>
+<th>Properties</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+
+`running`
+
+</td>
+<td>
+
+```css
+animation-play-state: running;
+```
+
+</td>
+</tr>
+</tbody>
+</table>
 
 ## `paused`
 
-| Class    | Properties                      |
-| -------- | ------------------------------- |
-| `paused` | `animation-play-state: paused;` |
+<table>
+<thead>
+<tr>
+<th>Class</th>
+<th>Properties</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+
+`paused`
+
+</td>
+<td>
+
+```css
+animation-play-state: paused;
+```
+
+</td>
+</tr>
+</tbody>
+</table>
 
 ## `play-state-*`
 
-| Class                            | Properties                                      |
-| -------------------------------- | ----------------------------------------------- |
-| `play-state-initial`             | `animation-play-state: initial;`                |
-| `play-state-(<custom-property>)` | `animation-play-state: var(<custom-property>);` |
-| `play-state-[<value>]`           | `animation-play-state: <value>;`                |
+<table>
+<thead>
+<tr>
+<th>Class</th>
+<th>Properties</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+
+`play-state-initial`
+
+</td>
+<td>
+
+```css
+animation-play-state: initial;
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`play-state-(<custom-property>)`
+
+</td>
+<td>
+
+```css
+animation-play-state: var(<custom-property>);
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`play-state-[<value>]`
+
+</td>
+<td>
+
+```css
+animation-play-state: <value>;
+```
+
+</td>
+</tr>
+</tbody>
+</table>
 
 ## Usage
 

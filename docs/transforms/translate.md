@@ -16,123 +16,1259 @@ Translate transforms can be used to slide elements in and out from different dir
 
 ## `slide-in-from-top-*`
 
-| Class                                   | Properties                                                                                                |
-| --------------------------------------- | --------------------------------------------------------------------------------------------------------- |
-| `slide-in-from-top`                     | `--tw-enter-translate-y: -100%;`                                                                          |
-| `slide-in-from-top-<number>`            | `--tw-enter-translate-y: calc(<number> * var(--spacing) * -1);`                                           |
-| `slide-in-from-top-50`                  | `--tw-enter-translate-y: calc(50 * var(--spacing) * -1);`<br>`--tw-enter-translate-y: calc(0.5 * -100%);` |
-| `slide-in-from-top-(<custom-property>)` | `--tw-enter-translate-y: calc(var(<custom-property>) * -1);`                                              |
-| `slide-in-from-top-[<value>]`           | `--tw-enter-translate-y: calc(<value> * -1);`                                                             |
+<table>
+<thead>
+<tr>
+<th>Class</th>
+<th>Properties</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+
+`slide-in-from-top`
+
+</td>
+<td>
+
+```css
+--tw-enter-translate-y: -100%;
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`slide-in-from-top-<number>`
+
+</td>
+<td>
+
+```css
+--tw-enter-translate-y: calc(<number> * var(--spacing) * -1);
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`slide-in-from-top-50`
+
+</td>
+<td>
+
+```css
+--tw-enter-translate-y: calc(50 * var(--spacing) * -1);
+--tw-enter-translate-y: calc(0.5 * -100%);
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`slide-in-from-top-(<custom-property>)`
+
+</td>
+<td>
+
+```css
+--tw-enter-translate-y: calc(var(<custom-property>) * -1);
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`slide-in-from-top-[<value>]`
+
+</td>
+<td>
+
+```css
+--tw-enter-translate-y: calc(<value> * -1);
+```
+
+</td>
+</tr>
+</tbody>
+</table>
 
 ## `slide-in-from-bottom-*`
 
-| Class                                      | Properties                                                                                          |
-| ------------------------------------------ | --------------------------------------------------------------------------------------------------- |
-| `slide-in-from-bottom`                     | `--tw-enter-translate-y: 100%;`                                                                     |
-| `slide-in-from-bottom-<number>`            | `--tw-enter-translate-y: calc(<number> * var(--spacing));`                                          |
-| `slide-in-from-bottom-50`                  | `--tw-enter-translate-y: calc(50 * var(--spacing));`<br>`--tw-enter-translate-y: calc(0.5 * 100%);` |
-| `slide-in-from-bottom-(<custom-property>)` | `--tw-enter-translate-y: var(<custom-property>);`                                                   |
-| `slide-in-from-bottom-[<value>]`           | `--tw-enter-translate-y: <value>;`                                                                  |
+<table>
+<thead>
+<tr>
+<th>Class</th>
+<th>Properties</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+
+`slide-in-from-bottom`
+
+</td>
+<td>
+
+```css
+--tw-enter-translate-y: 100%;
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`slide-in-from-bottom-<number>`
+
+</td>
+<td>
+
+```css
+--tw-enter-translate-y: calc(<number> * var(--spacing));
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`slide-in-from-bottom-50`
+
+</td>
+<td>
+
+```css
+--tw-enter-translate-y: calc(50 * var(--spacing));
+--tw-enter-translate-y: calc(0.5 * 100%);
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`slide-in-from-bottom-(<custom-property>)`
+
+</td>
+<td>
+
+```css
+--tw-enter-translate-y: var(<custom-property>);
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`slide-in-from-bottom-[<value>]`
+
+</td>
+<td>
+
+```css
+--tw-enter-translate-y: <value>;
+```
+
+</td>
+</tr>
+</tbody>
+</table>
 
 ## `slide-in-from-left-*`
 
-| Class                                    | Properties                                                                                                |
-| ---------------------------------------- | --------------------------------------------------------------------------------------------------------- |
-| `slide-in-from-left`                     | `--tw-enter-translate-x: -100%;`                                                                          |
-| `slide-in-from-left-<number>`            | `--tw-enter-translate-x: calc(<number> * var(--spacing) * -1);`                                           |
-| `slide-in-from-left-50`                  | `--tw-enter-translate-x: calc(50 * var(--spacing) * -1);`<br>`--tw-enter-translate-x: calc(0.5 * -100%);` |
-| `slide-in-from-left-(<custom-property>)` | `--tw-enter-translate-x: calc(var(<custom-property>) * -1);`                                              |
-| `slide-in-from-left-[<value>]`           | `--tw-enter-translate-x: calc(<value> * -1);`                                                             |
+<table>
+<thead>
+<tr>
+<th>Class</th>
+<th>Properties</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+
+`slide-in-from-left`
+
+</td>
+<td>
+
+```css
+--tw-enter-translate-x: -100%;
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`slide-in-from-left-<number>`
+
+</td>
+<td>
+
+```css
+--tw-enter-translate-x: calc(<number> * var(--spacing) * -1);
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`slide-in-from-left-50`
+
+</td>
+<td>
+
+```css
+--tw-enter-translate-x: calc(50 * var(--spacing) * -1);
+--tw-enter-translate-x: calc(0.5 * -100%);
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`slide-in-from-left-(<custom-property>)`
+
+</td>
+<td>
+
+```css
+--tw-enter-translate-x: calc(var(<custom-property>) * -1);
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`slide-in-from-left-[<value>]`
+
+</td>
+<td>
+
+```css
+--tw-enter-translate-x: calc(<value> * -1);
+```
+
+</td>
+</tr>
+</tbody>
+</table>
 
 ## `slide-in-from-right-*`
 
-| Class                                     | Properties                                                                                          |
-| ----------------------------------------- | --------------------------------------------------------------------------------------------------- |
-| `slide-in-from-right`                     | `--tw-enter-translate-x: 100%;`                                                                     |
-| `slide-in-from-right-<number>`            | `--tw-enter-translate-x: calc(<number> * var(--spacing));`                                          |
-| `slide-in-from-right-50`                  | `--tw-enter-translate-x: calc(50 * var(--spacing));`<br>`--tw-enter-translate-x: calc(0.5 * 100%);` |
-| `slide-in-from-right-(<custom-property>)` | `--tw-enter-translate-x: var(<custom-property>);`                                                   |
-| `slide-in-from-right-[<value>]`           | `--tw-enter-translate-x: <value>;`                                                                  |
+<table>
+<thead>
+<tr>
+<th>Class</th>
+<th>Properties</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+
+`slide-in-from-right`
+
+</td>
+<td>
+
+```css
+--tw-enter-translate-x: 100%;
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`slide-in-from-right-<number>`
+
+</td>
+<td>
+
+```css
+--tw-enter-translate-x: calc(<number> * var(--spacing));
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`slide-in-from-right-50`
+
+</td>
+<td>
+
+```css
+--tw-enter-translate-x: calc(50 * var(--spacing));
+--tw-enter-translate-x: calc(0.5 * 100%);
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`slide-in-from-right-(<custom-property>)`
+
+</td>
+<td>
+
+```css
+--tw-enter-translate-x: var(<custom-property>);
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`slide-in-from-right-[<value>]`
+
+</td>
+<td>
+
+```css
+--tw-enter-translate-x: <value>;
+```
+
+</td>
+</tr>
+</tbody>
+</table>
 
 ## `slide-in-from-start-*`
 
-| Class                                     | Properties                                                                                                                                                                                                                                                                                                   |
-| ----------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| `slide-in-from-start`                     | `&:dir(ltr) { --tw-enter-translate-x: -100%; }`<br>`&:dir(rtl) { --tw-enter-translate-x: 100%; }`                                                                                                                                                                                                            |
-| `slide-in-from-start-<number>`            | `&:where(:dir(ltr), [dir="ltr"], [dir="ltr"] *) { --tw-enter-translate-x: calc(<number> * var(--spacing) * -1); }`<br>`&:where(:dir(rtl), [dir="rtl"], [dir="rtl"] *) { --tw-enter-translate-x: calc(<number> * var(--spacing)); }`                                                                          |
-| `slide-in-from-start-50`                  | `&:where(:dir(ltr), [dir="ltr"], [dir="ltr"] *) { --tw-enter-translate-x: calc(50 * var(--spacing) * -1); --tw-enter-translate-x: calc(0.5 * -100%); }`<br>`&:where(:dir(rtl), [dir="rtl"], [dir="rtl"] *) { --tw-enter-translate-x: calc(50 * var(--spacing)); --tw-enter-translate-x: calc(0.5 * 100%); }` |
-| `slide-in-from-start-(<custom-property>)` | `&:where(:dir(ltr), [dir="ltr"], [dir="ltr"] *) { --tw-enter-translate-x: calc(var(<custom-property>) * -1); }`<br>`&:where(:dir(rtl), [dir="rtl"], [dir="rtl"] *) { --tw-enter-translate-x: var(<custom-property>); }`                                                                                      |
-| `slide-in-from-start-[<value>]`           | `&:where(:dir(ltr), [dir="ltr"], [dir="ltr"] *) { --tw-enter-translate-x: calc(<value> * -1); }`<br>`&:where(:dir(rtl), [dir="rtl"], [dir="rtl"] *) { --tw-enter-translate-x: <value>; }`                                                                                                                    |
+<table>
+<thead>
+<tr>
+<th>Class</th>
+<th>Properties</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+
+`slide-in-from-start`
+
+</td>
+<td>
+
+```css
+&:dir(ltr) {
+  --tw-enter-translate-x: -100%;
+}
+&:dir(rtl) {
+  --tw-enter-translate-x: 100%;
+}
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`slide-in-from-start-<number>`
+
+</td>
+<td>
+
+<!-- prettier-ignore -->
+```css
+&:where(
+  :dir(ltr),
+  [dir="ltr"],
+  [dir="ltr"] *
+) {
+  --tw-enter-translate-x: calc(<number> * var(--spacing) * -1);
+}
+&:where(
+  :dir(rtl),
+  [dir="rtl"],
+  [dir="rtl"] *
+) {
+  --tw-enter-translate-x: calc(<number> * var(--spacing));
+}
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`slide-in-from-start-50`
+
+</td>
+<td>
+
+<!-- prettier-ignore -->
+```css
+&:where(
+  :dir(ltr),
+  [dir="ltr"],
+  [dir="ltr"] *
+) {
+  --tw-enter-translate-x: calc(50 * var(--spacing) * -1);
+  --tw-enter-translate-x: calc(0.5 * -100%);
+}
+&:where(
+  :dir(rtl),
+  [dir="rtl"],
+  [dir="rtl"] *
+) {
+  --tw-enter-translate-x: calc(50 * var(--spacing));
+  --tw-enter-translate-x: calc(0.5 * 100%);
+}
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`slide-in-from-start-(<custom-property>)`
+
+</td>
+<td>
+
+<!-- prettier-ignore -->
+```css
+&:where(
+  :dir(ltr),
+  [dir="ltr"],
+  [dir="ltr"] *
+) {
+  --tw-enter-translate-x: calc(var(<custom-property>) * -1);
+}
+&:where(
+  :dir(rtl),
+  [dir="rtl"],
+  [dir="rtl"] *
+) {
+  --tw-enter-translate-x: var(<custom-property>);
+}
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`slide-in-from-start-[<value>]`
+
+</td>
+<td>
+
+<!-- prettier-ignore -->
+```css
+&:where(
+  :dir(ltr),
+  [dir="ltr"],
+  [dir="ltr"] *
+) {
+  --tw-enter-translate-x: calc(<value> * -1);
+}
+&:where(
+  :dir(rtl),
+  [dir="rtl"],
+  [dir="rtl"] *
+) {
+  --tw-enter-translate-x: <value>;
+}
+```
+
+</td>
+</tr>
+</tbody>
+</table>
 
 ## `slide-in-from-end-*`
 
-| Class                                   | Properties                                                                                                                                                                                                                                                                                                   |
-| --------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| `slide-in-from-end`                     | `&:dir(ltr) { --tw-enter-translate-x: 100%; }`<br>`&:dir(rtl) { --tw-enter-translate-x: -100%; }`                                                                                                                                                                                                            |
-| `slide-in-from-end-<number>`            | `&:where(:dir(ltr), [dir="ltr"], [dir="ltr"] *) { --tw-enter-translate-x: calc(<number> * var(--spacing)); }`<br>`&:where(:dir(rtl), [dir="rtl"], [dir="rtl"] *) { --tw-enter-translate-x: calc(<number> * var(--spacing) * -1); }`                                                                          |
-| `slide-in-from-end-50`                  | `&:where(:dir(ltr), [dir="ltr"], [dir="ltr"] *) { --tw-enter-translate-x: calc(50 * var(--spacing)); --tw-enter-translate-x: calc(0.5 * 100%); }`<br>`&:where(:dir(rtl), [dir="rtl"], [dir="rtl"] *) { --tw-enter-translate-x: calc(50 * var(--spacing) * -1); --tw-enter-translate-x: calc(0.5 * -100%); }` |
-| `slide-in-from-end-(<custom-property>)` | `&:where(:dir(ltr), [dir="ltr"], [dir="ltr"] *) { --tw-enter-translate-x: var(<custom-property>); }`<br>`&:where(:dir(rtl), [dir="rtl"], [dir="rtl"] *) { --tw-enter-translate-x: calc(var(<custom-property>) * -1); }`                                                                                      |
-| `slide-in-from-end-[<value>]`           | `&:where(:dir(ltr), [dir="ltr"], [dir="ltr"] *) { --tw-enter-translate-x: <value>; }`<br>`&:where(:dir(rtl), [dir="rtl"], [dir="rtl"] *) { --tw-enter-translate-x: calc(<value> * -1); }`                                                                                                                    |
+<table>
+<thead>
+<tr>
+<th>Class</th>
+<th>Properties</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+
+`slide-in-from-end`
+
+</td>
+<td>
+
+```css
+&:dir(ltr) {
+  --tw-enter-translate-x: 100%;
+}
+&:dir(rtl) {
+  --tw-enter-translate-x: -100%;
+}
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`slide-in-from-end-<number>`
+
+</td>
+<td>
+
+<!-- prettier-ignore -->
+```css
+&:where(
+  :dir(ltr),
+  [dir="ltr"],
+  [dir="ltr"] *
+) {
+  --tw-enter-translate-x: calc(<number> * var(--spacing));
+}
+&:where(
+  :dir(rtl),
+  [dir="rtl"],
+  [dir="rtl"] *
+) {
+  --tw-enter-translate-x: calc(<number> * var(--spacing) * -1);
+}
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`slide-in-from-end-50`
+
+</td>
+<td>
+
+<!-- prettier-ignore -->
+```css
+&:where(
+  :dir(ltr),
+  [dir="ltr"],
+  [dir="ltr"] *
+) {
+  --tw-enter-translate-x: calc(50 * var(--spacing));
+  --tw-enter-translate-x: calc(0.5 * 100%);
+}
+&:where(
+  :dir(rtl),
+  [dir="rtl"],
+  [dir="rtl"] *
+) {
+  --tw-enter-translate-x: calc(50 * var(--spacing) * -1);
+  --tw-enter-translate-x: calc(0.5 * -100%);
+}
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`slide-in-from-end-(<custom-property>)`
+
+</td>
+<td>
+
+<!-- prettier-ignore -->
+```css
+&:where(
+  :dir(ltr),
+  [dir="ltr"],
+  [dir="ltr"] *
+) {
+  --tw-enter-translate-x: var(<custom-property>);
+}
+&:where(
+  :dir(rtl),
+  [dir="rtl"],
+  [dir="rtl"] *
+) {
+  --tw-enter-translate-x: calc(var(<custom-property>) * -1);
+}
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`slide-in-from-end-[<value>]`
+
+</td>
+<td>
+
+<!-- prettier-ignore -->
+```css
+&:where(
+  :dir(ltr),
+  [dir="ltr"],
+  [dir="ltr"] *
+) {
+  --tw-enter-translate-x: <value>;
+}
+&:where(
+  :dir(rtl),
+  [dir="rtl"],
+  [dir="rtl"] *
+) {
+  --tw-enter-translate-x: calc(<value> * -1);
+}
+```
+
+</td>
+</tr>
+</tbody>
+</table>
 
 ## `slide-out-to-top-*`
 
-| Class                                  | Properties                                                                                              |
-| -------------------------------------- | ------------------------------------------------------------------------------------------------------- |
-| `slide-out-to-top`                     | `--tw-exit-translate-y: -100%;`                                                                         |
-| `slide-out-to-top-<number>`            | `--tw-exit-translate-y: calc(<number> * var(--spacing) * -1);`                                          |
-| `slide-out-to-top-50`                  | `--tw-exit-translate-y: calc(50 * var(--spacing) * -1);`<br>`--tw-exit-translate-y: calc(0.5 * -100%);` |
-| `slide-out-to-top-(<custom-property>)` | `--tw-exit-translate-y: calc(var(<custom-property>) * -1);`                                             |
-| `slide-out-to-top-[<value>]`           | `--tw-exit-translate-y: calc(<value> * -1);`                                                            |
+<table>
+<thead>
+<tr>
+<th>Class</th>
+<th>Properties</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+
+`slide-out-to-top`
+
+</td>
+<td>
+
+```css
+--tw-exit-translate-y: -100%;
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`slide-out-to-top-<number>`
+
+</td>
+<td>
+
+```css
+--tw-exit-translate-y: calc(<number> * var(--spacing) * -1);
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`slide-out-to-top-50`
+
+</td>
+<td>
+
+```css
+--tw-exit-translate-y: calc(50 * var(--spacing) * -1);
+--tw-exit-translate-y: calc(0.5 * -100%);
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`slide-out-to-top-(<custom-property>)`
+
+</td>
+<td>
+
+```css
+--tw-exit-translate-y: calc(var(<custom-property>) * -1);
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`slide-out-to-top-[<value>]`
+
+</td>
+<td>
+
+```css
+--tw-exit-translate-y: calc(<value> * -1);
+```
+
+</td>
+</tr>
+</tbody>
+</table>
 
 ## `slide-out-to-bottom-*`
 
-| Class                                     | Properties                                                                                        |
-| ----------------------------------------- | ------------------------------------------------------------------------------------------------- |
-| `slide-out-to-bottom`                     | `--tw-exit-translate-y: 100%;`                                                                    |
-| `slide-out-to-bottom-<number>`            | `--tw-exit-translate-y: calc(<number> * var(--spacing));`                                         |
-| `slide-out-to-bottom-50`                  | `--tw-exit-translate-y: calc(50 * var(--spacing));`<br>`--tw-exit-translate-y: calc(0.5 * 100%);` |
-| `slide-out-to-bottom-(<custom-property>)` | `--tw-exit-translate-y: var(<custom-property>);`                                                  |
-| `slide-out-to-bottom-[<value>]`           | `--tw-exit-translate-y: <value>;`                                                                 |
+<table>
+<thead>
+<tr>
+<th>Class</th>
+<th>Properties</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+
+`slide-out-to-bottom`
+
+</td>
+<td>
+
+```css
+--tw-exit-translate-y: 100%;
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`slide-out-to-bottom-<number>`
+
+</td>
+<td>
+
+```css
+--tw-exit-translate-y: calc(<number> * var(--spacing));
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`slide-out-to-bottom-50`
+
+</td>
+<td>
+
+```css
+--tw-exit-translate-y: calc(50 * var(--spacing));
+--tw-exit-translate-y: calc(0.5 * 100%);
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`slide-out-to-bottom-(<custom-property>)`
+
+</td>
+<td>
+
+```css
+--tw-exit-translate-y: var(<custom-property>);
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`slide-out-to-bottom-[<value>]`
+
+</td>
+<td>
+
+```css
+--tw-exit-translate-y: <value>;
+```
+
+</td>
+</tr>
+</tbody>
+</table>
 
 ## `slide-out-to-left-*`
 
-| Class                                   | Properties                                                                                              |
-| --------------------------------------- | ------------------------------------------------------------------------------------------------------- |
-| `slide-out-to-left`                     | `--tw-exit-translate-x: -100%;`                                                                         |
-| `slide-out-to-left-<number>`            | `--tw-exit-translate-x: calc(<number> * var(--spacing) * -1);`                                          |
-| `slide-out-to-left-50`                  | `--tw-exit-translate-x: calc(50 * var(--spacing) * -1);`<br>`--tw-exit-translate-x: calc(0.5 * -100%);` |
-| `slide-out-to-left-(<custom-property>)` | `--tw-exit-translate-x: calc(var(<custom-property>) * -1);`                                             |
-| `slide-out-to-left-[<value>]`           | `--tw-exit-translate-x: calc(<value> * -1);`                                                            |
+<table>
+<thead>
+<tr>
+<th>Class</th>
+<th>Properties</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+
+`slide-out-to-left`
+
+</td>
+<td>
+
+```css
+--tw-exit-translate-x: -100%;
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`slide-out-to-left-<number>`
+
+</td>
+<td>
+
+```css
+--tw-exit-translate-x: calc(<number> * var(--spacing) * -1);
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`slide-out-to-left-50`
+
+</td>
+<td>
+
+```css
+--tw-exit-translate-x: calc(50 * var(--spacing) * -1);
+--tw-exit-translate-x: calc(0.5 * -100%);
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`slide-out-to-left-(<custom-property>)`
+
+</td>
+<td>
+
+```css
+--tw-exit-translate-x: calc(var(<custom-property>) * -1);
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`slide-out-to-left-[<value>]`
+
+</td>
+<td>
+
+```css
+--tw-exit-translate-x: calc(<value> * -1);
+```
+
+</td>
+</tr>
+</tbody>
+</table>
 
 ## `slide-out-to-right-*`
 
-| Class                                    | Properties                                                                                        |
-| ---------------------------------------- | ------------------------------------------------------------------------------------------------- |
-| `slide-out-to-right`                     | `--tw-exit-translate-x: 100%;`                                                                    |
-| `slide-out-to-right-<number>`            | `--tw-exit-translate-x: calc(<number> * var(--spacing));`                                         |
-| `slide-out-to-right-50`                  | `--tw-exit-translate-x: calc(50 * var(--spacing));`<br>`--tw-exit-translate-x: calc(0.5 * 100%);` |
-| `slide-out-to-right-(<custom-property>)` | `--tw-exit-translate-x: var(<custom-property>);`                                                  |
-| `slide-out-to-right-[<value>]`           | `--tw-exit-translate-x: <value>;`                                                                 |
+<table>
+<thead>
+<tr>
+<th>Class</th>
+<th>Properties</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+
+`slide-out-to-right`
+
+</td>
+<td>
+
+```css
+--tw-exit-translate-x: 100%;
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`slide-out-to-right-<number>`
+
+</td>
+<td>
+
+```css
+--tw-exit-translate-x: calc(<number> * var(--spacing));
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`slide-out-to-right-50`
+
+</td>
+<td>
+
+```css
+--tw-exit-translate-x: calc(50 * var(--spacing));
+--tw-exit-translate-x: calc(0.5 * 100%);
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`slide-out-to-right-(<custom-property>)`
+
+</td>
+<td>
+
+```css
+--tw-exit-translate-x: var(<custom-property>);
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`slide-out-to-right-[<value>]`
+
+</td>
+<td>
+
+```css
+--tw-exit-translate-x: <value>;
+```
+
+</td>
+</tr>
+</tbody>
+</table>
 
 ## `slide-out-to-start-*`
 
-| Class                                    | Properties                                                                                                                                                                                                                                                                                               |
-| ---------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `slide-out-to-start`                     | `&:dir(ltr) { --tw-exit-translate-x: -100%; }`<br>`&:dir(rtl) { --tw-exit-translate-x: 100%; }`                                                                                                                                                                                                          |
-| `slide-out-to-start-<number>`            | `&:where(:dir(ltr), [dir="ltr"], [dir="ltr"] *) { --tw-exit-translate-x: calc(<number> * var(--spacing) * -1); }`<br>`&:where(:dir(rtl), [dir="rtl"], [dir="rtl"] *) { --tw-exit-translate-x: calc(<number> * var(--spacing)); }`                                                                        |
-| `slide-out-to-start-50`                  | `&:where(:dir(ltr), [dir="ltr"], [dir="ltr"] *) { --tw-exit-translate-x: calc(50 * var(--spacing) * -1); --tw-exit-translate-x: calc(0.5 * -100%); }`<br>`&:where(:dir(rtl), [dir="rtl"], [dir="rtl"] *) { --tw-exit-translate-x: calc(50 * var(--spacing)); --tw-exit-translate-x: calc(0.5 * 100%); }` |
-| `slide-out-to-start-(<custom-property>)` | `&:where(:dir(ltr), [dir="ltr"], [dir="ltr"] *) { --tw-exit-translate-x: calc(var(<custom-property>) * -1); }`<br>`&:where(:dir(rtl), [dir="rtl"], [dir="rtl"] *) { --tw-exit-translate-x: var(<custom-property>); }`                                                                                    |
-| `slide-out-to-start-[<value>]`           | `&:where(:dir(ltr), [dir="ltr"], [dir="ltr"] *) { --tw-exit-translate-x: calc(<value> * -1); }`<br>`&:where(:dir(rtl), [dir="rtl"], [dir="rtl"] *) { --tw-exit-translate-x: <value>; }`                                                                                                                  |
+<table>
+<thead>
+<tr>
+<th>Class</th>
+<th>Properties</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+
+`slide-out-to-start`
+
+</td>
+<td>
+
+```css
+&:dir(ltr) {
+  --tw-exit-translate-x: -100%;
+}
+&:dir(rtl) {
+  --tw-exit-translate-x: 100%;
+}
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`slide-out-to-start-<number>`
+
+</td>
+<td>
+
+<!-- prettier-ignore -->
+```css
+&:where(
+  :dir(ltr),
+  [dir="ltr"],
+  [dir="ltr"] *
+) {
+  --tw-exit-translate-x: calc(<number> * var(--spacing) * -1);
+}
+&:where(
+  :dir(rtl),
+  [dir="rtl"],
+  [dir="rtl"] *
+) {
+  --tw-exit-translate-x: calc(<number> * var(--spacing));
+}
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`slide-out-to-start-50`
+
+</td>
+<td>
+
+<!-- prettier-ignore -->
+```css
+&:where(
+  :dir(ltr),
+  [dir="ltr"],
+  [dir="ltr"] *
+) {
+  --tw-exit-translate-x: calc(50 * var(--spacing) * -1);
+  --tw-exit-translate-x: calc(0.5 * -100%);
+}
+&:where(
+  :dir(rtl),
+  [dir="rtl"],
+  [dir="rtl"] *
+) {
+  --tw-exit-translate-x: calc(50 * var(--spacing));
+  --tw-exit-translate-x: calc(0.5 * 100%);
+}
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`slide-out-to-start-(<custom-property>)`
+
+</td>
+<td>
+
+<!-- prettier-ignore -->
+```css
+&:where(
+  :dir(ltr),
+  [dir="ltr"],
+  [dir="ltr"] *
+) {
+  --tw-exit-translate-x: calc(var(<custom-property>) * -1);
+}
+&:where(
+  :dir(rtl),
+  [dir="rtl"],
+  [dir="rtl"] *
+) {
+  --tw-exit-translate-x: var(<custom-property>);
+}
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`slide-out-to-start-[<value>]`
+
+</td>
+<td>
+
+<!-- prettier-ignore -->
+```css
+&:where(
+  :dir(ltr),
+  [dir="ltr"],
+  [dir="ltr"] *
+) {
+  --tw-exit-translate-x: calc(<value> * -1);
+}
+&:where(
+  :dir(rtl),
+  [dir="rtl"],
+  [dir="rtl"] *
+) {
+  --tw-exit-translate-x: <value>;
+}
+```
+
+</td>
+</tr>
+</tbody>
+</table>
 
 ## `slide-out-to-end-*`
 
-| Class                                  | Properties                                                                                                                                                                                                                                                                                               |
-| -------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `slide-out-to-end`                     | `&:dir(ltr) { --tw-exit-translate-x: 100%; }`<br>`&:dir(rtl) { --tw-exit-translate-x: -100%; }`                                                                                                                                                                                                          |
-| `slide-out-to-end-<number>`            | `&:where(:dir(ltr), [dir="ltr"], [dir="ltr"] *) { --tw-exit-translate-x: calc(<number> * var(--spacing)); }`<br>`&:where(:dir(rtl), [dir="rtl"], [dir="rtl"] *) { --tw-exit-translate-x: calc(<number> * var(--spacing) * -1); }`                                                                        |
-| `slide-out-to-end-50`                  | `&:where(:dir(ltr), [dir="ltr"], [dir="ltr"] *) { --tw-exit-translate-x: calc(50 * var(--spacing)); --tw-exit-translate-x: calc(0.5 * 100%); }`<br>`&:where(:dir(rtl), [dir="rtl"], [dir="rtl"] *) { --tw-exit-translate-x: calc(50 * var(--spacing) * -1); --tw-exit-translate-x: calc(0.5 * -100%); }` |
-| `slide-out-to-end-(<custom-property>)` | `&:where(:dir(ltr), [dir="ltr"], [dir="ltr"] *) { --tw-exit-translate-x: var(<custom-property>); }`<br>`&:where(:dir(rtl), [dir="rtl"], [dir="rtl"] *) { --tw-exit-translate-x: calc(var(<custom-property>) * -1); }`                                                                                    |
-| `slide-out-to-end-[<value>]`           | `&:where(:dir(ltr), [dir="ltr"], [dir="ltr"] *) { --tw-exit-translate-x: <value>; }`<br>`&:where(:dir(rtl), [dir="rtl"], [dir="rtl"] *) { --tw-exit-translate-x: calc(<value> * -1); }`                                                                                                                  |
+<table>
+<thead>
+<tr>
+<th>Class</th>
+<th>Properties</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+
+`slide-out-to-end`
+
+</td>
+<td>
+
+```css
+&:dir(ltr) {
+  --tw-exit-translate-x: 100%;
+}
+&:dir(rtl) {
+  --tw-exit-translate-x: -100%;
+}
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`slide-out-to-end-<number>`
+
+</td>
+<td>
+
+<!-- prettier-ignore -->
+```css
+&:where(
+  :dir(ltr),
+  [dir="ltr"],
+  [dir="ltr"] *
+) {
+  --tw-exit-translate-x: calc(<number> * var(--spacing));
+}
+&:where(
+  :dir(rtl),
+  [dir="rtl"],
+  [dir="rtl"] *
+) {
+  --tw-exit-translate-x: calc(<number> * var(--spacing) * -1);
+}
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`slide-out-to-end-50`
+
+</td>
+<td>
+
+<!-- prettier-ignore -->
+```css
+&:where(
+  :dir(ltr),
+  [dir="ltr"],
+  [dir="ltr"] *
+) {
+  --tw-exit-translate-x: calc(50 * var(--spacing));
+  --tw-exit-translate-x: calc(0.5 * 100%);
+}
+&:where(
+  :dir(rtl),
+  [dir="rtl"],
+  [dir="rtl"] *
+) {
+  --tw-exit-translate-x: calc(50 * var(--spacing) * -1);
+  --tw-exit-translate-x: calc(0.5 * -100%);
+}
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`slide-out-to-end-(<custom-property>)`
+
+</td>
+<td>
+
+<!-- prettier-ignore -->
+```css
+&:where(
+  :dir(ltr),
+  [dir="ltr"],
+  [dir="ltr"] *
+) {
+  --tw-exit-translate-x: var(<custom-property>);
+}
+&:where(
+  :dir(rtl),
+  [dir="rtl"],
+  [dir="rtl"] *
+) {
+  --tw-exit-translate-x: calc(var(<custom-property>) * -1);
+}
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`slide-out-to-end-[<value>]`
+
+</td>
+<td>
+
+<!-- prettier-ignore -->
+```css
+&:where(
+  :dir(ltr),
+  [dir="ltr"],
+  [dir="ltr"] *
+) {
+  --tw-exit-translate-x: <value>;
+}
+&:where(
+  :dir(rtl),
+  [dir="rtl"],
+  [dir="rtl"] *
+) {
+  --tw-exit-translate-x: calc(<value> * -1);
+}
+```
+
+</td>
+</tr>
+</tbody>
+</table>
 
 ## Usage
 

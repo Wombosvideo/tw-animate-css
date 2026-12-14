@@ -6,15 +6,120 @@ With the default theme, `--ease-in` is `cubic-bezier(0.4, 0, 1, 1)`, `--ease-out
 
 ## `ease-*`
 
-| Class                      | Properties                                                                                    |
-| -------------------------- | --------------------------------------------------------------------------------------------- |
-| `ease-linear`              | `--tw-ease: linear;`<br>`transition-timing-function: linear;`                                 |
-| `ease-in`                  | `--tw-ease: var(--ease-in);`<br>`transition-timing-function: var(--ease-in);`                 |
-| `ease-out`                 | `--tw-ease: var(--ease-out);`<br>`transition-timing-function: var(--ease-out);`               |
-| `ease-in-out`              | `--tw-ease: var(--ease-in-out);`<br>`transition-timing-function: var(--ease-in-out);`         |
-| `ease-initial`             | `--tw-ease: initial;`                                                                         |
-| `ease-(<custom-property>)` | `--tw-ease: var(<custom-property>);`<br>`transition-timing-function: var(<custom-property>);` |
-| `ease-[<value>]`           | `--tw-ease: <value>;`<br>`transition-timing-function: <value>;`                               |
+<table>
+<thead>
+<tr>
+<th>Class</th>
+<th>Properties</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+
+`ease-linear`
+
+</td>
+<td>
+
+```css
+--tw-ease: linear;
+transition-timing-function: linear;
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`ease-in`
+
+</td>
+<td>
+
+```css
+--tw-ease: var(--ease-in);
+transition-timing-function: var(--ease-in);
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`ease-out`
+
+</td>
+<td>
+
+```css
+--tw-ease: var(--ease-out);
+transition-timing-function: var(--ease-out);
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`ease-in-out`
+
+</td>
+<td>
+
+```css
+--tw-ease: var(--ease-in-out);
+transition-timing-function: var(--ease-in-out);
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`ease-initial`
+
+</td>
+<td>
+
+```css
+--tw-ease: initial;
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`ease-(<custom-property>)`
+
+</td>
+<td>
+
+```css
+--tw-ease: var(<custom-property>);
+transition-timing-function: var(<custom-property>);
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`ease-[<value>]`
+
+</td>
+<td>
+
+```css
+--tw-ease: <value>;
+transition-timing-function: <value>;
+```
+
+</td>
+</tr>
+</tbody>
+</table>
 
 > [!NOTE]
 > This utility is not defined in `tw-animate-css` and is included only for completeness. Check out the [Tailwind CSS documentation][TailwindCSS_Easing] to see the actual implementation.

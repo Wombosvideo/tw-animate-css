@@ -18,21 +18,165 @@ Every class below sets the animation's timing from the same parameters as `anima
 
 ## `shadow-in-*`
 
-| Class                           | Properties                                                                                          |
-| ------------------------------- | --------------------------------------------------------------------------------------------------- |
-| `shadow-in`                     | `--tw-enter-shadow: 0 0 #0000;`<br>`animation: enter <timing>, enter-shadow <timing>;`              |
-| `shadow-in-<size>`              | `--tw-enter-shadow: var(--shadow-<size>);`<br>`animation: enter <timing>, enter-shadow <timing>;`   |
-| `shadow-in-(<custom-property>)` | `--tw-enter-shadow: var(<custom-property>);`<br>`animation: enter <timing>, enter-shadow <timing>;` |
-| `shadow-in-[<value>]`           | `--tw-enter-shadow: <value>;`<br>`animation: enter <timing>, enter-shadow <timing>;`                |
+<table>
+<thead>
+<tr>
+<th>Class</th>
+<th>Properties</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+
+`shadow-in`
+
+</td>
+<td>
+
+```css
+--tw-enter-shadow: 0 0 #0000;
+animation:
+  enter <timing>,
+  enter-shadow <timing>;
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`shadow-in-<size>`
+
+</td>
+<td>
+
+```css
+--tw-enter-shadow: var(--shadow-<size>);
+animation:
+  enter <timing>,
+  enter-shadow <timing>;
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`shadow-in-(<custom-property>)`
+
+</td>
+<td>
+
+```css
+--tw-enter-shadow: var(<custom-property>);
+animation:
+  enter <timing>,
+  enter-shadow <timing>;
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`shadow-in-[<value>]`
+
+</td>
+<td>
+
+```css
+--tw-enter-shadow: <value>;
+animation:
+  enter <timing>,
+  enter-shadow <timing>;
+```
+
+</td>
+</tr>
+</tbody>
+</table>
 
 ## `shadow-out-*`
 
-| Class                            | Properties                                                                                       |
-| -------------------------------- | ------------------------------------------------------------------------------------------------ |
-| `shadow-out`                     | `--tw-exit-shadow: 0 0 #0000;`<br>`animation: exit <timing>, exit-shadow <timing>;`              |
-| `shadow-out-<size>`              | `--tw-exit-shadow: var(--shadow-<size>);`<br>`animation: exit <timing>, exit-shadow <timing>;`   |
-| `shadow-out-(<custom-property>)` | `--tw-exit-shadow: var(<custom-property>);`<br>`animation: exit <timing>, exit-shadow <timing>;` |
-| `shadow-out-[<value>]`           | `--tw-exit-shadow: <value>;`<br>`animation: exit <timing>, exit-shadow <timing>;`                |
+<table>
+<thead>
+<tr>
+<th>Class</th>
+<th>Properties</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+
+`shadow-out`
+
+</td>
+<td>
+
+```css
+--tw-exit-shadow: 0 0 #0000;
+animation:
+  exit <timing>,
+  exit-shadow <timing>;
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`shadow-out-<size>`
+
+</td>
+<td>
+
+```css
+--tw-exit-shadow: var(--shadow-<size>);
+animation:
+  exit <timing>,
+  exit-shadow <timing>;
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`shadow-out-(<custom-property>)`
+
+</td>
+<td>
+
+```css
+--tw-exit-shadow: var(<custom-property>);
+animation:
+  exit <timing>,
+  exit-shadow <timing>;
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`shadow-out-[<value>]`
+
+</td>
+<td>
+
+```css
+--tw-exit-shadow: <value>;
+animation:
+  exit <timing>,
+  exit-shadow <timing>;
+```
+
+</td>
+</tr>
+</tbody>
+</table>
 
 `<size>` is any key of Tailwind CSS's [`--shadow-*` theme][TailwindCSS_Shadow]: `2xs`, `xs`, `sm`, `md`, `lg`, `xl` or `2xl` by default. `inner` also compiles, from Tailwind CSS's deprecated `--shadow-inner`, and writes its value inline in place of `var(--shadow-inner)`.
 

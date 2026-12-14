@@ -4,15 +4,121 @@ Utilities for setting whether an animation plays forwards, backwards or alternat
 
 ## `direction-*`
 
-| Class                           | Properties                                                                                            |
-| ------------------------------- | ----------------------------------------------------------------------------------------------------- |
-| `direction-normal`              | `animation-direction: normal;`<br>`--tw-animation-direction: normal;`                                 |
-| `direction-reverse`             | `animation-direction: reverse;`<br>`--tw-animation-direction: reverse;`                               |
-| `direction-alternate`           | `animation-direction: alternate;`<br>`--tw-animation-direction: alternate;`                           |
-| `direction-alternate-reverse`   | `animation-direction: alternate-reverse;`<br>`--tw-animation-direction: alternate-reverse;`           |
-| `direction-initial`             | `animation-direction: initial;`<br>`--tw-animation-direction: initial;`                               |
-| `direction-(<custom-property>)` | `animation-direction: var(<custom-property>);`<br>`--tw-animation-direction: var(<custom-property>);` |
-| `direction-[<value>]`           | `animation-direction: <value>;`<br>`--tw-animation-direction: <value>;`                               |
+<table>
+<thead>
+<tr>
+<th>Class</th>
+<th>Properties</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+
+`direction-normal`
+
+</td>
+<td>
+
+```css
+animation-direction: normal;
+--tw-animation-direction: normal;
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`direction-reverse`
+
+</td>
+<td>
+
+```css
+animation-direction: reverse;
+--tw-animation-direction: reverse;
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`direction-alternate`
+
+</td>
+<td>
+
+```css
+animation-direction: alternate;
+--tw-animation-direction: alternate;
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`direction-alternate-reverse`
+
+</td>
+<td>
+
+```css
+animation-direction: alternate-reverse;
+--tw-animation-direction: alternate-reverse;
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`direction-initial`
+
+</td>
+<td>
+
+```css
+animation-direction: initial;
+--tw-animation-direction: initial;
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`direction-(<custom-property>)`
+
+</td>
+<td>
+
+```css
+animation-direction: var(<custom-property>);
+--tw-animation-direction: var(<custom-property>);
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`direction-[<value>]`
+
+</td>
+<td>
+
+```css
+animation-direction: <value>;
+--tw-animation-direction: <value>;
+```
+
+</td>
+</tr>
+</tbody>
+</table>
 
 ## Usage
 

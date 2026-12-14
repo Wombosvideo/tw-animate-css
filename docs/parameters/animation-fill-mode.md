@@ -4,15 +4,121 @@ Utilities for setting which styles an animation applies before it starts and aft
 
 ## `fill-mode-*`
 
-| Class                           | Properties                                                                                            |
-| ------------------------------- | ----------------------------------------------------------------------------------------------------- |
-| `fill-mode-none`                | `animation-fill-mode: none;`<br>`--tw-animation-fill-mode: none;`                                     |
-| `fill-mode-forwards`            | `animation-fill-mode: forwards;`<br>`--tw-animation-fill-mode: forwards;`                             |
-| `fill-mode-backwards`           | `animation-fill-mode: backwards;`<br>`--tw-animation-fill-mode: backwards;`                           |
-| `fill-mode-both`                | `animation-fill-mode: both;`<br>`--tw-animation-fill-mode: both;`                                     |
-| `fill-mode-initial`             | `animation-fill-mode: initial;`<br>`--tw-animation-fill-mode: initial;`                               |
-| `fill-mode-(<custom-property>)` | `animation-fill-mode: var(<custom-property>);`<br>`--tw-animation-fill-mode: var(<custom-property>);` |
-| `fill-mode-[<value>]`           | `animation-fill-mode: <value>;`<br>`--tw-animation-fill-mode: <value>;`                               |
+<table>
+<thead>
+<tr>
+<th>Class</th>
+<th>Properties</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+
+`fill-mode-none`
+
+</td>
+<td>
+
+```css
+animation-fill-mode: none;
+--tw-animation-fill-mode: none;
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`fill-mode-forwards`
+
+</td>
+<td>
+
+```css
+animation-fill-mode: forwards;
+--tw-animation-fill-mode: forwards;
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`fill-mode-backwards`
+
+</td>
+<td>
+
+```css
+animation-fill-mode: backwards;
+--tw-animation-fill-mode: backwards;
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`fill-mode-both`
+
+</td>
+<td>
+
+```css
+animation-fill-mode: both;
+--tw-animation-fill-mode: both;
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`fill-mode-initial`
+
+</td>
+<td>
+
+```css
+animation-fill-mode: initial;
+--tw-animation-fill-mode: initial;
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`fill-mode-(<custom-property>)`
+
+</td>
+<td>
+
+```css
+animation-fill-mode: var(<custom-property>);
+--tw-animation-fill-mode: var(<custom-property>);
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`fill-mode-[<value>]`
+
+</td>
+<td>
+
+```css
+animation-fill-mode: <value>;
+--tw-animation-fill-mode: <value>;
+```
+
+</td>
+</tr>
+</tbody>
+</table>
 
 ## Usage
 
