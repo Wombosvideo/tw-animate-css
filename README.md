@@ -9,9 +9,6 @@
 
 <img src="docs/assets/hero.svg" alt="animate-in fade-in with zoom-in, spin-in, slide-in-from-top and blur-in: four boxes animate in at once" width="600" />
 
-> [!WARNING]
-> The upcoming release v2.0.0 will include breaking changes. A migration script and a guide will be provided to help you transition smoothly.
-
 ## Table of Contents
 
 - [💫 Features](#-features)
