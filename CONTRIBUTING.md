@@ -53,6 +53,44 @@ In general:
 > [!TIP]
 > You can run `pnpm format` to format your code during development. The code will also be formatted before committing.
 
+## Testing
+
+The tests run on the newest patch of every Tailwind CSS 4 minor, which they read from npm at the start of each run, so a new minor joins on its own. Each version is installed into `.cache/tailwind`, apart from the project's own dependencies.
+
+```sh
+pnpm build        # the tests read the built files in dist/
+pnpm test         # every version
+pnpm test 4.2     # one minor, or one exact version such as 4.2.4
+```
+
+There are three test files, each run with `node:test`:
+
+- `tests/utilities.test.ts` holds a table of classes and the declarations each one compiles to, with at least one row for every `@utility` and animation in `src/tw-animate.css`. Add a row when you add a utility, or the coverage test fails.
+- `tests/slide.test.ts` records what every slide utility compiles to for each kind of value: bare numbers, fractions, theme keys, CSS variables and arbitrary values.
+- `tests/fixtures.test.ts` scans real repos that use this package with Tailwind's own scanner, checks that every class from this package it finds compiles, and records the CSS per repo.
+
+### Adding a fixture
+
+Add an entry to `tests/fixtures.jsonc`:
+
+- `repo`: the GitHub repo, as `owner/name`.
+- `sha`: the full commit to pin.
+- `paths`: the folders to scan, such as the component folder and any CSS files that use `@apply`.
+- `library`: the headless library those components use, such as Radix UI.
+- `stars`: the repo's stars on the day you add it.
+
+Then write its snapshots, as below. The first run downloads the repo's tarball and extracts the listed paths into `.cache/fixtures`.
+
+### Updating snapshots
+
+Snapshots live in `tests/snapshots/<minor>/`, as plain CSS and text with one rule or one class per line, so their diff shows which output moved. When a change to the output is intended, write them again and commit the result with the change:
+
+```sh
+pnpm test --update-snapshots
+```
+
+A minor without its own snapshots yet is compared with the newest older minor's.
+
 ## Commit Guidelines
 
 - Use clear, descriptive commit messages

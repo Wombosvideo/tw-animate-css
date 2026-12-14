@@ -1,0 +1,72 @@
+.data-\[closed\]\:animate-accordion-up[data-closed] {
+  animation: accordion-up var(--tw-animation-duration,var(--tw-duration,.2s)) var(--tw-ease,ease-out) var(--tw-animation-delay,0s) var(--tw-animation-iteration-count,1) var(--tw-animation-direction,normal) var(--tw-animation-fill-mode,none);
+}
+.data-\[closed\]\:fill-mode-forwards[data-closed] {
+  animation-fill-mode: forwards;
+  --tw-animation-fill-mode: forwards;
+}
+.data-\[enter\]\:animate-in[data-enter] {
+  animation: enter var(--tw-animation-duration,var(--tw-duration,.15s)) var(--tw-ease,ease) var(--tw-animation-delay,0s) var(--tw-animation-iteration-count,1) var(--tw-animation-direction,normal) var(--tw-animation-fill-mode,none);
+}
+.data-\[enter\]\:fade-in-0[data-enter] {
+  --tw-enter-opacity: calc(0 / 100);
+  --tw-enter-opacity: 0;
+}
+.data-\[enter\]\:slide-in-from-bottom[data-enter] {
+  --tw-enter-translate-y: 100%;
+}
+.data-\[enter\]\:slide-in-from-left[data-enter] {
+  --tw-enter-translate-x: -100%;
+}
+.data-\[enter\]\:slide-in-from-right[data-enter] {
+  --tw-enter-translate-x: 100%;
+}
+.data-\[enter\]\:slide-in-from-top[data-enter] {
+  --tw-enter-translate-y: -100%;
+}
+.data-\[enter\]\:zoom-in-95[data-enter] {
+  --tw-enter-scale: calc(95 * 1%);
+  --tw-enter-scale: .95;
+}
+.data-\[exit\]\:animate-out[data-exit] {
+  animation: exit var(--tw-animation-duration,var(--tw-duration,.15s)) var(--tw-ease,ease) var(--tw-animation-delay,0s) var(--tw-animation-iteration-count,1) var(--tw-animation-direction,normal) var(--tw-animation-fill-mode,none);
+}
+.data-\[exit\]\:fade-out-0[data-exit] {
+  --tw-exit-opacity: calc(0 / 100);
+  --tw-exit-opacity: 0;
+}
+.data-\[exit\]\:slide-out-to-bottom[data-exit] {
+  --tw-exit-translate-y: 100%;
+}
+.data-\[exit\]\:slide-out-to-left[data-exit] {
+  --tw-exit-translate-x: -100%;
+}
+.data-\[exit\]\:slide-out-to-right[data-exit] {
+  --tw-exit-translate-x: 100%;
+}
+.data-\[exit\]\:slide-out-to-top[data-exit] {
+  --tw-exit-translate-y: -100%;
+}
+.data-\[exit\]\:zoom-out-95[data-exit] {
+  --tw-exit-scale: calc(95 * 1%);
+  --tw-exit-scale: .95;
+}
+.data-\[open\]\:animate-accordion-down[data-open] {
+  animation: accordion-down var(--tw-animation-duration,var(--tw-duration,.2s)) var(--tw-ease,ease-out) var(--tw-animation-delay,0s) var(--tw-animation-iteration-count,1) var(--tw-animation-direction,normal) var(--tw-animation-fill-mode,none);
+}
+.data-\[open\]\:fill-mode-forwards[data-open] {
+  animation-fill-mode: forwards;
+  --tw-animation-fill-mode: forwards;
+}
+.data-\[side\=bottom\]\:slide-in-from-top-2[data-side="bottom"] {
+  --tw-enter-translate-y: calc(2 * var(--spacing) * -1);
+}
+.data-\[side\=left\]\:slide-in-from-right-2[data-side="left"] {
+  --tw-enter-translate-x: calc(2 * var(--spacing));
+}
+.data-\[side\=right\]\:slide-in-from-left-2[data-side="right"] {
+  --tw-enter-translate-x: calc(2 * var(--spacing) * -1);
+}
+.data-\[side\=top\]\:slide-in-from-bottom-2[data-side="top"] {
+  --tw-enter-translate-y: calc(2 * var(--spacing));
+}
