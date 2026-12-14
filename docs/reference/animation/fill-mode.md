@@ -1,6 +1,6 @@
 # Animation Fill Mode
 
-Use the `fill-mode-{keyword}` utilities to control an element's [`animation-fill-mode`](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-fill-mode).
+Utilities for setting which styles an animation applies before it starts and after it ends.
 
 ## `fill-mode-*`
 
@@ -130,10 +130,7 @@ animation-fill-mode: <value>;
 <div class="animate-in fade-in fill-mode-both animation-delay-500">...</div>
 ```
 
-## Related Pages
-
-- Previous: [Animation Direction](./direction.md)
-- Next: [Animation Play State](./play-state.md)
+Previous: [Animation Direction](./direction.md) · Next: [Animation Play State](./play-state.md) · [Reference](../README.md)
 
 <!-- Links -->
 

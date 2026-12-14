@@ -1,6 +1,6 @@
 # Caret Blink Animation
 
-Use the `animate-caret-blink` utility to make a caret or cursor blink.
+Utilities for making a caret or cursor blink.
 
 ## `animate-caret-blink`
 
@@ -30,6 +30,4 @@ animation: caret-blink 1.25s ease-out infinite;
 
 <img src="../../assets/caret-blink.svg" alt="animate-caret-blink on a caret after npm i tw-animate-css: the caret fades out and back in every 1.25 s" width="600" />
 
-## Related Pages
-
-- Previous: [Collapsible Animations](./collapsible.md)
+Previous: [Collapsible Animations](./collapsible.md) · Next: [Animation Duration](./duration.md) · [Reference](../README.md)

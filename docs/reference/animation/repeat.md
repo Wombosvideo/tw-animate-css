@@ -1,6 +1,6 @@
 # Animation Iteration Count
 
-Use the `repeat-{amount}` utilities to control an element's [`animation-iteration-count`](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-iteration-count).
+Utilities for setting how many times an animation runs.
 
 ## `repeat-*`
 
@@ -100,10 +100,7 @@ animation-iteration-count: <value>;
 <div class="animate-in zoom-in-95 repeat-infinite direction-alternate">...</div>
 ```
 
-## Related Pages
-
-- Previous: [Animation Delay](./delay.md)
-- Next: [Animation Direction](./direction.md)
+Previous: [Animation Delay](./delay.md) · Next: [Animation Direction](./direction.md) · [Reference](../README.md)
 
 <!-- Links -->
 

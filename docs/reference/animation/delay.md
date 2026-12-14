@@ -1,6 +1,6 @@
 # Animation Delay
 
-Use the `animation-delay-{amount}` utilities to control an element's [`animation-delay`](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-delay).
+Utilities for setting how long an animation waits before it starts.
 
 A theme key, such as `75`, `500` or `1000`, also writes its theme form, with the same value: `animation-delay-500` writes `calc(500 * 1ms)`, then `.5s`. The `<number>` rows below show the first form.
 
@@ -169,10 +169,7 @@ With a whole number, `delay-*` also sets Tailwind's `transition-delay`; a decima
 
 <img src="../../assets/timing.svg" alt="animate-in fade-in slide-in-from-bottom-4 with animation-duration-300, animation-duration-1000 and animation-delay-500: the boxes enter fast, slow and late" width="600" />
 
-## Related Pages
-
-- Previous: [Animation Timing Function](./ease.md)
-- Next: [Animation Iteration Count](./repeat.md)
+Previous: [Animation Timing Function](./ease.md) · Next: [Animation Iteration Count](./repeat.md) · [Reference](../README.md)
 
 <!-- Links -->
 

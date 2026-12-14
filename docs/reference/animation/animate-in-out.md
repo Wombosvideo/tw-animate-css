@@ -1,6 +1,6 @@
 # Enter/Exit Animations
 
-Use the `animate-in` and `animate-out` utilities to give an element an enter or exit animation, together with one or more of the [fade](../effects/fade.md), [zoom](../transforms/zoom.md), [spin](../transforms/spin.md), [slide](../transforms/slide.md), [blur](../filters/blur.md) and [shadow](../effects/shadow.md) utilities. The [parameter classes](../README.md#animation) change its duration, timing function and delay.
+Utilities for giving an element an enter or exit animation, built from the [fade](../effects/fade.md), [zoom](../transforms/zoom.md), [spin](../transforms/spin.md), [slide](../transforms/slide.md), [blur](../filters/blur.md) and [shadow](../effects/shadow.md) utilities.
 
 ## `animate-in`
 
@@ -56,7 +56,4 @@ animation: exit var(--tw-animation-duration, var(--tw-duration, 150ms)) var(--tw
 
 <img src="../../assets/enter-exit.svg" alt="animate-in fade-in zoom-in-95, then animate-out fade-out zoom-out-95: the box fades and zooms in, then out" width="600" />
 
-## Related Pages
-
-- Previous: [Reference](../README.md)
-- Next: [Opacity](../effects/fade.md)
+Previous: [Reference](../README.md) · Next: [Accordion Animations](./accordion.md)

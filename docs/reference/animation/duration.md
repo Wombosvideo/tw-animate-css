@@ -1,6 +1,6 @@
 # Animation Duration
 
-Use the `animation-duration-{amount}` utilities to control an element's [`animation-duration`](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-duration).
+Utilities for setting how long one cycle of an animation takes.
 
 ## `animation-duration-*`
 
@@ -163,10 +163,7 @@ transition-duration: <value>;
 
 <img src="../../assets/timing.svg" alt="animate-in fade-in slide-in-from-bottom-4 with animation-duration-300, animation-duration-1000 and animation-delay-500: the boxes enter fast, slow and late" width="600" />
 
-## Related Pages
-
-- Previous: [Shadow](../effects/shadow.md)
-- Next: [Animation Timing Function](./ease.md)
+Previous: [Caret Blink Animation](./caret-blink.md) · Next: [Animation Timing Function](./ease.md) · [Reference](../README.md)
 
 <!-- Links -->
 
