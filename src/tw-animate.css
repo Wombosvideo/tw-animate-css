@@ -579,6 +579,8 @@
   --tw-enter-translate-y: calc(--value(--percentage-*, --percentage-translate-*) * 100%);
   --tw-enter-translate-y: calc(--value(ratio) * 100%);
   --tw-enter-translate-y: --value(--translate-*, [*]);
+  @variant tw-animate-props-enter {
+  }
 }
 @utility slide-in-from-bottom {
   --tw-enter-translate-y: 100%;
@@ -598,6 +600,8 @@
   --tw-enter-translate-y: calc(--value(--percentage-*, --percentage-translate-*) * -100%);
   --tw-enter-translate-y: calc(--value(ratio) * -100%);
   --tw-enter-translate-y: calc(--value(--translate-*, [*]) * -1);
+  @variant tw-animate-props-enter {
+  }
 }
 @utility slide-in-from-left {
   --tw-enter-translate-x: -100%;
@@ -617,6 +621,8 @@
   --tw-enter-translate-x: calc(--value(--percentage-*, --percentage-translate-*) * 100%);
   --tw-enter-translate-x: calc(--value(ratio) * 100%);
   --tw-enter-translate-x: --value(--translate-*, [*]);
+  @variant tw-animate-props-enter {
+  }
 }
 @utility slide-in-from-right {
   --tw-enter-translate-x: 100%;
@@ -636,6 +642,8 @@
   --tw-enter-translate-x: calc(--value(--percentage-*, --percentage-translate-*) * -100%);
   --tw-enter-translate-x: calc(--value(ratio) * -100%);
   --tw-enter-translate-x: calc(--value(--translate-*, [*]) * -1);
+  @variant tw-animate-props-enter {
+  }
 }
 @utility slide-in-from-start {
   &:dir(ltr) {
@@ -675,6 +683,8 @@
     --tw-enter-translate-x: calc(--value(--percentage-*, --percentage-translate-*) * -100%);
     --tw-enter-translate-x: calc(--value(ratio) * -100%);
     --tw-enter-translate-x: calc(--value(--translate-*, [*]) * -1);
+  }
+  @variant tw-animate-props-enter {
   }
 }
 @utility slide-in-from-end {
@@ -716,6 +726,8 @@
     --tw-enter-translate-x: calc(--value(ratio) * 100%);
     --tw-enter-translate-x: --value(--translate-*, [*]);
   }
+  @variant tw-animate-props-enter {
+  }
 }
 
 @utility slide-out-to-top {
@@ -736,6 +748,8 @@
   --tw-exit-translate-y: calc(--value(--percentage-*, --percentage-translate-*) * 100%);
   --tw-exit-translate-y: calc(--value(ratio) * 100%);
   --tw-exit-translate-y: --value(--translate-*, [*]);
+  @variant tw-animate-props-exit {
+  }
 }
 @utility slide-out-to-bottom {
   --tw-exit-translate-y: 100%;
@@ -755,6 +769,8 @@
   --tw-exit-translate-y: calc(--value(--percentage-*, --percentage-translate-*) * -100%);
   --tw-exit-translate-y: calc(--value(ratio) * -100%);
   --tw-exit-translate-y: calc(--value(--translate-*, [*]) * -1);
+  @variant tw-animate-props-exit {
+  }
 }
 @utility slide-out-to-left {
   --tw-exit-translate-x: -100%;
@@ -774,6 +790,8 @@
   --tw-exit-translate-x: calc(--value(--percentage-*, --percentage-translate-*) * 100%);
   --tw-exit-translate-x: calc(--value(ratio) * 100%);
   --tw-exit-translate-x: --value(--translate-*, [*]);
+  @variant tw-animate-props-exit {
+  }
 }
 @utility slide-out-to-right {
   --tw-exit-translate-x: 100%;
@@ -793,6 +811,8 @@
   --tw-exit-translate-x: calc(--value(--percentage-*, --percentage-translate-*) * -100%);
   --tw-exit-translate-x: calc(--value(ratio) * -100%);
   --tw-exit-translate-x: calc(--value(--translate-*, [*]) * -1);
+  @variant tw-animate-props-exit {
+  }
 }
 @utility slide-out-to-start {
   &:dir(ltr) {
@@ -833,6 +853,8 @@
     --tw-exit-translate-x: calc(--value(ratio) * -100%);
     --tw-exit-translate-x: calc(--value(--translate-*, [*]) * -1);
   }
+  @variant tw-animate-props-exit {
+  }
 }
 @utility slide-out-to-end {
   &:dir(ltr) {
@@ -872,5 +894,7 @@
     --tw-exit-translate-x: calc(--value(--percentage-*, --percentage-translate-*) * 100%);
     --tw-exit-translate-x: calc(--value(ratio) * 100%);
     --tw-exit-translate-x: --value(--translate-*, [*]);
+  }
+  @variant tw-animate-props-exit {
   }
 }
