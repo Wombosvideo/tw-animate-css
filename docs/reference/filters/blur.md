@@ -1,6 +1,6 @@
 # Blur
 
-Use the `blur-in-{amount}` and `blur-out-{amount}` utilities to set the blur an element enters from or exits to.
+Utilities for setting the blur an element enters from or exits to.
 
 > [!NOTE]
 > You also need to apply [`animate-in`][Animate_in] or [`animate-out`][Animate_out] classes respectively.
@@ -155,10 +155,7 @@ Use the `blur-in-{amount}` and `blur-out-{amount}` utilities to set the blur an 
 
 <img src="../../assets/blur.svg" alt="animate-in with blur-in, blur-in-8 and blur-in-2: each box sharpens from a 20px, 8px and 2px blur" width="600" />
 
-## Related Pages
-
-- Previous: [Translate](../transforms/slide.md)
-- Next: [Shadow](../effects/shadow.md)
+Previous: [Shadow](../effects/shadow.md) · [Reference](../README.md)
 
 <!-- Links -->
 

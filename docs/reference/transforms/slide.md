@@ -1,6 +1,6 @@
 # Translate
 
-Use the `slide-in-from-{side}-{amount}` and `slide-out-to-{side}-{amount}` utilities to set where an element enters from or exits to, where `{side}` is `top`, `bottom`, `left`, `right`, `start` or `end`.
+Utilities for setting the offset an element slides in from or out to.
 
 > [!NOTE]
 > You also need to apply [`animate-in`][Animate_in] or [`animate-out`][Animate_out] classes respectively.
@@ -1282,10 +1282,7 @@ Use the `slide-in-from-{side}-{amount}` and `slide-out-to-{side}-{amount}` utili
 
 <img src="../../assets/slide.svg" alt="animate-in with slide-in-from-top, slide-in-from-left-8 and slide-in-from-bottom-4: each box slides in from that side" width="600" />
 
-## Related Pages
-
-- Previous: [Rotate](./spin.md)
-- Next: [Blur](../filters/blur.md)
+Previous: [Rotate](./spin.md) · Next: [Opacity](../effects/fade.md) · [Reference](../README.md)
 
 <!-- Links -->
 

@@ -103,10 +103,7 @@ These mirror Tailwind CSS's Filters group: `blur-*` is [`blur`](https://tailwind
 | [`blur-out`][Docs_Blur_Out]   | Blurs the element out to `20px`.                                                                                  |
 | [`blur-out-*`][Docs_Blur_Out] | Blurs the element out to the specified value. Possible values: Any `<number>` (pixels) or any other `[<value>]`.  |
 
-## Related Pages
-
-- Next: [Enter/Exit Animations](./animation/animate-in-out.md)
-- Guides: [Guides](../guides/README.md)
+Next: [Enter/Exit Animations](./animation/animate-in-out.md) · [Guides](../guides/README.md)
 
 <!-- Links -->
 

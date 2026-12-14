@@ -1,6 +1,6 @@
 # Rotate
 
-Use the `spin-in-{amount}` and `spin-out-{amount}` utilities to set the rotation an element enters from or exits to.
+Utilities for setting the rotation an element spins in from or out to.
 
 > [!NOTE]
 > You also need to apply [`animate-in`][Animate_in] or [`animate-out`][Animate_out] classes respectively.
@@ -161,10 +161,7 @@ Use the `spin-in-{amount}` and `spin-out-{amount}` utilities to set the rotation
 
 <img src="../../assets/spin.svg" alt="animate-in with spin-in, spin-in-90 and -spin-in-90: each box turns into place, the last one the other way" width="600" />
 
-## Related Pages
-
-- Previous: [Scale](./zoom.md)
-- Next: [Translate](./slide.md)
+Previous: [Scale](./zoom.md) · Next: [Translate](./slide.md) · [Reference](../README.md)
 
 <!-- Links -->
 

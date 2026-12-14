@@ -6,7 +6,4 @@
 - [Migrating From `tailwindcss-animate`](./migrating.md) swaps the plugin for the import and names the three cases that differ.
 - [Bundle Size](./bundle-size.md) measures what the package adds to the CSS your page ships.
 
-## Related Pages
-
-- Next: [Start and End State](./start-end-state.md)
-- Reference: [Reference](../reference/README.md)
+Next: [Start and End State](./start-end-state.md) · [Reference](../reference/README.md)

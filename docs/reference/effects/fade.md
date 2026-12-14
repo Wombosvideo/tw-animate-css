@@ -1,6 +1,6 @@
 # Opacity
 
-Use the `fade-in-{amount}` and `fade-out-{amount}` utilities to set the opacity an element enters from or exits to.
+Utilities for setting the opacity an element fades in from or out to.
 
 > [!NOTE]
 > You also need to apply [`animate-in`][Animate_in] or [`animate-out`][Animate_out] classes respectively.
@@ -158,10 +158,7 @@ Use the `fade-in-{amount}` and `fade-out-{amount}` utilities to set the opacity 
 
 <img src="../../assets/fade.svg" alt="animate-in with fade-in, fade-in-25 and fade-in-50: each box fades in from 0, 25% and 50% opacity" width="600" />
 
-## Related Pages
-
-- Previous: [Enter/Exit Animations](../animation/animate-in-out.md)
-- Next: [Scale](../transforms/zoom.md)
+Previous: [Translate](../transforms/slide.md) · Next: [Shadow](./shadow.md) · [Reference](../README.md)
 
 <!-- Links -->
 
