@@ -1,6 +1,6 @@
 # Scale
 
-Scale transforms can be used to zoom elements in and out.
+Use the `zoom-in-{amount}` and `zoom-out-{amount}` utilities to set the scale an element enters from or exits to.
 
 > [!NOTE]
 > You also need to apply [`animate-in`][Animate_in] or [`animate-out`][Animate_out] classes respectively.
@@ -161,6 +161,13 @@ Scale transforms can be used to zoom elements in and out.
 <!-- Zoom out to 75% -->
 <div class="animate-out zoom-out-75">...</div>
 ```
+
+<img src="../../assets/zoom.svg" alt="animate-in with zoom-in, zoom-in-50 and zoom-in-95: each box grows from 0, 50% and 95% scale" width="600" />
+
+## Related Pages
+
+- Previous: [Opacity](../effects/fade.md)
+- Next: [Rotate](./spin.md)
 
 <!-- Links -->
 

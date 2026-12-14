@@ -1,6 +1,6 @@
 # Translate
 
-Translate transforms can be used to slide elements in and out from different directions.
+Use the `slide-in-from-{side}-{amount}` and `slide-out-to-{side}-{amount}` utilities to set where an element enters from or exits to, where `{side}` is `top`, `bottom`, `left`, `right`, `start` or `end`.
 
 > [!NOTE]
 > You also need to apply [`animate-in`][Animate_in] or [`animate-out`][Animate_out] classes respectively.
@@ -1279,6 +1279,13 @@ Translate transforms can be used to slide elements in and out from different dir
 <!-- Slide out by half the element's width to the reading start -->
 <div class="animate-out slide-out-to-start-50">...</div>
 ```
+
+<img src="../../assets/slide.svg" alt="animate-in with slide-in-from-top, slide-in-from-left-8 and slide-in-from-bottom-4: each box slides in from that side" width="600" />
+
+## Related Pages
+
+- Previous: [Rotate](./spin.md)
+- Next: [Blur](../filters/blur.md)
 
 <!-- Links -->
 

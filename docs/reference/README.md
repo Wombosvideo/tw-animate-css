@@ -1,6 +1,6 @@
 # Reference
 
-> One page per class family, named after its class, in the groups Tailwind CSS uses for its own docs.
+> Each page covers one class family and is named after its class, in the groups Tailwind CSS uses for its own docs.
 
 Each page's rows show the CSS Tailwind CSS v4.3.5 compiles for the class with the default import, the `--tw-animation-*` variable the animations read included, where `<number>`, `<custom-property>` and `<value>` stand for the value in the class name: `animation-delay-7` compiles to `calc(7 * 1ms)`. A theme value also writes its theme form, with the same value: `animation-delay-500` writes `calc(500 * 1ms)`, then `0.5s`.
 
@@ -102,6 +102,11 @@ These mirror Tailwind CSS's Filters group: `blur-*` is [`blur`](https://tailwind
 | [`blur-in-*`][Docs_Blur_In]   | Blurs the element in from the specified value. Possible values: Any `<number>` (pixels) or any other `[<value>]`. |
 | [`blur-out`][Docs_Blur_Out]   | Blurs the element out to `20px`.                                                                                  |
 | [`blur-out-*`][Docs_Blur_Out] | Blurs the element out to the specified value. Possible values: Any `<number>` (pixels) or any other `[<value>]`.  |
+
+## Related Pages
+
+- Next: [Enter/Exit Animations](./animation/animate-in-out.md)
+- Guides: [Guides](../guides/README.md)
 
 <!-- Links -->
 

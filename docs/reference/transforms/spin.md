@@ -1,6 +1,6 @@
 # Rotate
 
-Rotate transforms can be used to spin elements in and out with a rotation animation.
+Use the `spin-in-{amount}` and `spin-out-{amount}` utilities to set the rotation an element enters from or exits to.
 
 > [!NOTE]
 > You also need to apply [`animate-in`][Animate_in] or [`animate-out`][Animate_out] classes respectively.
@@ -158,6 +158,13 @@ Rotate transforms can be used to spin elements in and out with a rotation animat
 <!-- Spin out to -90deg -->
 <div class="animate-out -spin-out-90">...</div>
 ```
+
+<img src="../../assets/spin.svg" alt="animate-in with spin-in, spin-in-90 and -spin-in-90: each box turns into place, the last one the other way" width="600" />
+
+## Related Pages
+
+- Previous: [Scale](./zoom.md)
+- Next: [Translate](./slide.md)
 
 <!-- Links -->
 
