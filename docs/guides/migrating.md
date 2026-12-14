@@ -14,6 +14,11 @@ Replace the `@plugin "tailwindcss-animate";` line with `@import "tw-animate-css"
 
 The same class names keep working: `animate-in`, `animate-out`, `fade-*`, `zoom-*`, `spin-*`, `slide-*`, `duration-*`, `delay-*`, `ease-*`, `repeat-*`, `direction-*`, `fill-mode-*`, `running` and `paused`.
 
+```html
+<!-- the same markup works before and after the swap -->
+<div class="animate-in fade-in slide-in-from-top-8 duration-300">...</div>
+```
+
 ## What Differs
 
 Three things differ:
@@ -25,3 +30,8 @@ Three things differ:
 These come from compiling the class list of tailwindcss-animate 1.0.7 on Tailwind CSS v3.4.19, and the same classes against tw-animate-css on Tailwind CSS v4.3.5, and comparing each element's animation in a browser: its name, duration, delay, timing function, iteration count, direction, fill mode, play state, and its opacity and transform at the start of an enter and the end of an exit. Of the 467 classes the v3 theme gives, 379 match, 48 are the slide steps in the first item, and 40 are the steps in the second.
 
 Found a class that behaves differently? [Open an issue](https://github.com/Wombosvideo/tw-animate-css/issues).
+
+## Related Pages
+
+- Previous: [Start and End State](./start-end-state.md)
+- Next: [Bundle Size](./bundle-size.md)

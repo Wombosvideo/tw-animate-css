@@ -1,5 +1,7 @@
 # Start and End State
 
+> Keep an element hidden before or after its animation, or remove it from the layout once it has faded out.
+
 An animation only styles the element while it runs. Once `animate-out` ends, the element goes back to its own styles, so it shows again at full opacity in its first place. During a delay, before `animate-in` starts, the element shows at full opacity too. The recipes below keep the state you want before and after the animation.
 
 ## Stay Hidden After an Exit
@@ -50,3 +52,8 @@ With a [delay](../reference/animation/delay.md), an enter animation starts only 
 ```
 
 Use it on any enter animation that has a delay.
+
+## Related Pages
+
+- Previous: [Guides](./README.md)
+- Next: [Migrating From `tailwindcss-animate`](./migrating.md)
