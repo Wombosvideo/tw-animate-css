@@ -210,7 +210,7 @@ Learn more in the [rotate](docs/reference/transforms/spin.md) documentation.
 
 #### Changing the starting or ending position
 
-Use the `slide-in-from-{side}-{amount}` and `slide-out-to-{side}-{amount}` utilities to set where an element enters from or exits to, where `{side}` is `top`, `bottom`, `left`, `right`, `start` or `end`.
+Use the `slide-in-from-{side}-{amount}` and `slide-out-to-{side}-{amount}` utilities to set where an element enters from or exits to, where `{side}` is `top`, `bottom`, `left`, `right`, `start` or `end`. A `-` prefix negates the amount, such as `-slide-in-from-top-4`.
 
 ```html
 <div class="animate-in slide-in-from-top">...</div>
