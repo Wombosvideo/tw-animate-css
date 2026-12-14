@@ -410,7 +410,7 @@ Contributions are welcome. Please read the [contributing guide](CONTRIBUTING.md)
 
 ## 🔮 Version 2
 
-Version 2 is coming soon. One change it brings is what a bare slide number means: `slide-in-from-top-10` will slide by 10 spacing steps instead of 10%. [Migrating](docs/guides/migrating.md) shows how to write slide values that work the same in both.
+Version 2 is coming soon, with much more in store. [Migrating](docs/guides/migrating.md) shows how to get ready.
 
 ## ❤️ Contributors
 
