@@ -73,4 +73,12 @@
     "library": "Radix UI",
     "stars": 9309,
   },
+  // A starter template that ships with tw-animate-css
+  {
+    "repo": "nrjdalal/zerostarter",
+    "sha": "0de6e9406a30c3b88859fca7c7b9b18d46ba17c9",
+    "paths": ["web/next"],
+    "library": "Base UI",
+    "stars": 65,
+  },
 ]
