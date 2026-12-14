@@ -48,13 +48,13 @@
 }
 
 @property --tw-enter-rotate {
-  syntax: "*";
+  syntax: "<angle>";
   inherits: false;
-  initial-value: 0;
+  initial-value: 0deg;
 }
 
 @property --tw-enter-scale {
-  syntax: "*";
+  syntax: "<number> | <percentage>";
   inherits: false;
   initial-value: 1;
 }
@@ -83,13 +83,13 @@
 }
 
 @property --tw-exit-rotate {
-  syntax: "*";
+  syntax: "<angle>";
   inherits: false;
-  initial-value: 0;
+  initial-value: 0deg;
 }
 
 @property --tw-exit-scale {
-  syntax: "*";
+  syntax: "<number> | <percentage>";
   inherits: false;
   initial-value: 1;
 }

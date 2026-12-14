@@ -5,6 +5,9 @@ Scale transforms can be used to zoom elements in and out.
 > [!NOTE]
 > You also need to apply [`animate-in`][Animate_in] or [`animate-out`][Animate_out] classes respectively.
 
+> [!WARNING]
+> In older browsers (Safari before 16.4, Firefox before 128), a zoom class with a value that is not a number or a percentage, such as `zoom-in-[45deg]` or the v3 shorthand `zoom-in-[--x]`, can drop a slide or spin on the same element.
+
 ## `zoom-in-*`
 
 <table>
