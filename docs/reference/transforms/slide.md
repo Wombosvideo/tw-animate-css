@@ -76,6 +76,20 @@ Utilities for setting the offset an element slides in from or out to.
 <tr>
 <td>
 
+`slide-in-from-top-px`
+
+</td>
+<td>
+
+```css
+--tw-enter-translate-y: calc(1px * -1);
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
 `slide-in-from-top-(<custom-property>)`
 
 </td>
@@ -126,6 +140,20 @@ Utilities for setting the offset an element slides in from or out to.
 ```css
 --tw-enter-translate-y: calc(50 * var(--spacing));
 --tw-enter-translate-y: calc(0.5 * 100%);
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`-slide-in-from-top-px`
+
+</td>
+<td>
+
+```css
+--tw-enter-translate-y: 1px;
 ```
 
 </td>
@@ -217,6 +245,20 @@ Utilities for setting the offset an element slides in from or out to.
 <tr>
 <td>
 
+`slide-in-from-bottom-px`
+
+</td>
+<td>
+
+```css
+--tw-enter-translate-y: 1px;
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
 `slide-in-from-bottom-(<custom-property>)`
 
 </td>
@@ -267,6 +309,20 @@ Utilities for setting the offset an element slides in from or out to.
 ```css
 --tw-enter-translate-y: calc(50 * var(--spacing) * -1);
 --tw-enter-translate-y: calc(0.5 * -100%);
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`-slide-in-from-bottom-px`
+
+</td>
+<td>
+
+```css
+--tw-enter-translate-y: calc(1px * -1);
 ```
 
 </td>
@@ -358,6 +414,20 @@ Utilities for setting the offset an element slides in from or out to.
 <tr>
 <td>
 
+`slide-in-from-left-px`
+
+</td>
+<td>
+
+```css
+--tw-enter-translate-x: calc(1px * -1);
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
 `slide-in-from-left-(<custom-property>)`
 
 </td>
@@ -408,6 +478,20 @@ Utilities for setting the offset an element slides in from or out to.
 ```css
 --tw-enter-translate-x: calc(50 * var(--spacing));
 --tw-enter-translate-x: calc(0.5 * 100%);
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`-slide-in-from-left-px`
+
+</td>
+<td>
+
+```css
+--tw-enter-translate-x: 1px;
 ```
 
 </td>
@@ -499,6 +583,20 @@ Utilities for setting the offset an element slides in from or out to.
 <tr>
 <td>
 
+`slide-in-from-right-px`
+
+</td>
+<td>
+
+```css
+--tw-enter-translate-x: 1px;
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
 `slide-in-from-right-(<custom-property>)`
 
 </td>
@@ -549,6 +647,20 @@ Utilities for setting the offset an element slides in from or out to.
 ```css
 --tw-enter-translate-x: calc(50 * var(--spacing) * -1);
 --tw-enter-translate-x: calc(0.5 * -100%);
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`-slide-in-from-right-px`
+
+</td>
+<td>
+
+```css
+--tw-enter-translate-x: calc(1px * -1);
 ```
 
 </td>
@@ -674,6 +786,34 @@ Utilities for setting the offset an element slides in from or out to.
 <tr>
 <td>
 
+`slide-in-from-start-px`
+
+</td>
+<td>
+
+<!-- prettier-ignore -->
+```css
+&:where(
+  :dir(ltr),
+  [dir="ltr"],
+  [dir="ltr"] *
+) {
+  --tw-enter-translate-x: calc(1px * -1);
+}
+&:where(
+  :dir(rtl),
+  [dir="rtl"],
+  [dir="rtl"] *
+) {
+  --tw-enter-translate-x: 1px;
+}
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
 `slide-in-from-start-(<custom-property>)`
 
 </td>
@@ -780,6 +920,34 @@ Utilities for setting the offset an element slides in from or out to.
 ) {
   --tw-enter-translate-x: calc(50 * var(--spacing) * -1);
   --tw-enter-translate-x: calc(0.5 * -100%);
+}
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`-slide-in-from-start-px`
+
+</td>
+<td>
+
+<!-- prettier-ignore -->
+```css
+&:where(
+  :dir(ltr),
+  [dir="ltr"],
+  [dir="ltr"] *
+) {
+  --tw-enter-translate-x: 1px;
+}
+&:where(
+  :dir(rtl),
+  [dir="rtl"],
+  [dir="rtl"] *
+) {
+  --tw-enter-translate-x: calc(1px * -1);
 }
 ```
 
@@ -934,6 +1102,34 @@ Utilities for setting the offset an element slides in from or out to.
 <tr>
 <td>
 
+`slide-in-from-end-px`
+
+</td>
+<td>
+
+<!-- prettier-ignore -->
+```css
+&:where(
+  :dir(ltr),
+  [dir="ltr"],
+  [dir="ltr"] *
+) {
+  --tw-enter-translate-x: 1px;
+}
+&:where(
+  :dir(rtl),
+  [dir="rtl"],
+  [dir="rtl"] *
+) {
+  --tw-enter-translate-x: calc(1px * -1);
+}
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
 `slide-in-from-end-(<custom-property>)`
 
 </td>
@@ -1040,6 +1236,34 @@ Utilities for setting the offset an element slides in from or out to.
 ) {
   --tw-enter-translate-x: calc(50 * var(--spacing));
   --tw-enter-translate-x: calc(0.5 * 100%);
+}
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`-slide-in-from-end-px`
+
+</td>
+<td>
+
+<!-- prettier-ignore -->
+```css
+&:where(
+  :dir(ltr),
+  [dir="ltr"],
+  [dir="ltr"] *
+) {
+  --tw-enter-translate-x: calc(1px * -1);
+}
+&:where(
+  :dir(rtl),
+  [dir="rtl"],
+  [dir="rtl"] *
+) {
+  --tw-enter-translate-x: 1px;
 }
 ```
 
@@ -1160,6 +1384,20 @@ Utilities for setting the offset an element slides in from or out to.
 <tr>
 <td>
 
+`slide-out-to-top-px`
+
+</td>
+<td>
+
+```css
+--tw-exit-translate-y: calc(1px * -1);
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
 `slide-out-to-top-(<custom-property>)`
 
 </td>
@@ -1210,6 +1448,20 @@ Utilities for setting the offset an element slides in from or out to.
 ```css
 --tw-exit-translate-y: calc(50 * var(--spacing));
 --tw-exit-translate-y: calc(0.5 * 100%);
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`-slide-out-to-top-px`
+
+</td>
+<td>
+
+```css
+--tw-exit-translate-y: 1px;
 ```
 
 </td>
@@ -1301,6 +1553,20 @@ Utilities for setting the offset an element slides in from or out to.
 <tr>
 <td>
 
+`slide-out-to-bottom-px`
+
+</td>
+<td>
+
+```css
+--tw-exit-translate-y: 1px;
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
 `slide-out-to-bottom-(<custom-property>)`
 
 </td>
@@ -1351,6 +1617,20 @@ Utilities for setting the offset an element slides in from or out to.
 ```css
 --tw-exit-translate-y: calc(50 * var(--spacing) * -1);
 --tw-exit-translate-y: calc(0.5 * -100%);
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`-slide-out-to-bottom-px`
+
+</td>
+<td>
+
+```css
+--tw-exit-translate-y: calc(1px * -1);
 ```
 
 </td>
@@ -1442,6 +1722,20 @@ Utilities for setting the offset an element slides in from or out to.
 <tr>
 <td>
 
+`slide-out-to-left-px`
+
+</td>
+<td>
+
+```css
+--tw-exit-translate-x: calc(1px * -1);
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
 `slide-out-to-left-(<custom-property>)`
 
 </td>
@@ -1492,6 +1786,20 @@ Utilities for setting the offset an element slides in from or out to.
 ```css
 --tw-exit-translate-x: calc(50 * var(--spacing));
 --tw-exit-translate-x: calc(0.5 * 100%);
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`-slide-out-to-left-px`
+
+</td>
+<td>
+
+```css
+--tw-exit-translate-x: 1px;
 ```
 
 </td>
@@ -1583,6 +1891,20 @@ Utilities for setting the offset an element slides in from or out to.
 <tr>
 <td>
 
+`slide-out-to-right-px`
+
+</td>
+<td>
+
+```css
+--tw-exit-translate-x: 1px;
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
 `slide-out-to-right-(<custom-property>)`
 
 </td>
@@ -1633,6 +1955,20 @@ Utilities for setting the offset an element slides in from or out to.
 ```css
 --tw-exit-translate-x: calc(50 * var(--spacing) * -1);
 --tw-exit-translate-x: calc(0.5 * -100%);
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`-slide-out-to-right-px`
+
+</td>
+<td>
+
+```css
+--tw-exit-translate-x: calc(1px * -1);
 ```
 
 </td>
@@ -1758,6 +2094,34 @@ Utilities for setting the offset an element slides in from or out to.
 <tr>
 <td>
 
+`slide-out-to-start-px`
+
+</td>
+<td>
+
+<!-- prettier-ignore -->
+```css
+&:where(
+  :dir(ltr),
+  [dir="ltr"],
+  [dir="ltr"] *
+) {
+  --tw-exit-translate-x: calc(1px * -1);
+}
+&:where(
+  :dir(rtl),
+  [dir="rtl"],
+  [dir="rtl"] *
+) {
+  --tw-exit-translate-x: 1px;
+}
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
 `slide-out-to-start-(<custom-property>)`
 
 </td>
@@ -1864,6 +2228,34 @@ Utilities for setting the offset an element slides in from or out to.
 ) {
   --tw-exit-translate-x: calc(50 * var(--spacing) * -1);
   --tw-exit-translate-x: calc(0.5 * -100%);
+}
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`-slide-out-to-start-px`
+
+</td>
+<td>
+
+<!-- prettier-ignore -->
+```css
+&:where(
+  :dir(ltr),
+  [dir="ltr"],
+  [dir="ltr"] *
+) {
+  --tw-exit-translate-x: 1px;
+}
+&:where(
+  :dir(rtl),
+  [dir="rtl"],
+  [dir="rtl"] *
+) {
+  --tw-exit-translate-x: calc(1px * -1);
 }
 ```
 
@@ -2018,6 +2410,34 @@ Utilities for setting the offset an element slides in from or out to.
 <tr>
 <td>
 
+`slide-out-to-end-px`
+
+</td>
+<td>
+
+<!-- prettier-ignore -->
+```css
+&:where(
+  :dir(ltr),
+  [dir="ltr"],
+  [dir="ltr"] *
+) {
+  --tw-exit-translate-x: 1px;
+}
+&:where(
+  :dir(rtl),
+  [dir="rtl"],
+  [dir="rtl"] *
+) {
+  --tw-exit-translate-x: calc(1px * -1);
+}
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
 `slide-out-to-end-(<custom-property>)`
 
 </td>
@@ -2124,6 +2544,34 @@ Utilities for setting the offset an element slides in from or out to.
 ) {
   --tw-exit-translate-x: calc(50 * var(--spacing));
   --tw-exit-translate-x: calc(0.5 * 100%);
+}
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`-slide-out-to-end-px`
+
+</td>
+<td>
+
+<!-- prettier-ignore -->
+```css
+&:where(
+  :dir(ltr),
+  [dir="ltr"],
+  [dir="ltr"] *
+) {
+  --tw-exit-translate-x: calc(1px * -1);
+}
+&:where(
+  :dir(rtl),
+  [dir="rtl"],
+  [dir="rtl"] *
+) {
+  --tw-exit-translate-x: 1px;
 }
 ```
 
