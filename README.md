@@ -55,7 +55,7 @@
 - Ready-to-use `animate-accordion-down`, `animate-accordion-up`, `animate-collapsible-down`, `animate-collapsible-up` and `animate-caret-blink`
 - Pure CSS on Tailwind CSS v4's [CSS-first architecture][TailwindCSS_Custom_Utilities], without the legacy JavaScript plugin system or defining every keyword yourself
 - An animation you don't use adds nothing to your CSS
-- A replacement for [`tailwindcss-animate`][Original_Plugin_GitHub], with the same class names and [three differences](#-migrating-from-tailwindcss-animate)
+- A replacement for [`tailwindcss-animate`][Original_Plugin_GitHub], with the same class names and [two differences](#-migrating-from-tailwindcss-animate)
 - A prefixed build for a Tailwind CSS prefix
 
 ## 🚀 Quick Start
@@ -389,10 +389,10 @@ Tailwind CSS only writes the CSS for classes you use, so unused animations add n
 
 ## 🔁 Migrating From `tailwindcss-animate`
 
-Replace the `@plugin "tailwindcss-animate";` line with `@import "tw-animate-css";`, and the same class names keep working. Three cases differ: some `slide-*` steps, and `duration-*` and `ease-*` beside an animation from outside this package.
+Replace the `@plugin "tailwindcss-animate";` line with `@import "tw-animate-css";`, and the same class names keep working. Two cases differ: some `slide-*` steps, and `duration-*` and `ease-*` beside an animation from outside this package.
 
 > [!NOTE]
-> For the three differences and how to keep the old behavior, see [migrating from tailwindcss-animate](docs/guides/migrating.md).
+> For the two differences and how to keep the old behavior, see [migrating from tailwindcss-animate](docs/guides/migrating.md).
 
 ## 📚 Documentation
 
