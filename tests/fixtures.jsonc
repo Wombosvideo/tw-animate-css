@@ -39,8 +39,8 @@
   },
   {
     "repo": "stefan-karger/solid-ui",
-    "sha": "bf5182d011f965f3896933847c39bbd8d76f6207",
-    "paths": ["apps/docs/src/registry/ui", "apps/docs/src/registry/styles"],
+    "sha": "21ba4fa59b775a8bf9ee8249883de34aba1cf807",
+    "paths": ["apps/docs/src/registry/ui"],
     "library": "Kobalte",
     "stars": 1610,
   },
