@@ -4,14 +4,13 @@ Utilities for setting how many times an animation runs.
 
 ## `repeat-*`
 
-| Class                        | Styles                                               |
-| ---------------------------- | ---------------------------------------------------- |
-| `repeat-<number>`            | `animation-iteration-count: <number>;`               |
-| `repeat-infinite`            | `animation-iteration-count: infinite;`               |
-| `repeat-initial`             | `animation-iteration-count: initial;`                |
-| `repeat-(<custom-property>)` | `animation-iteration-count: var(<custom-property>);` |
-| `repeat-[<value>]`           | `animation-iteration-count: <value>;`                |
-
+| Class                        | Properties                                                                                                        |
+| ---------------------------- | ----------------------------------------------------------------------------------------------------------------- |
+| `repeat-<number>`            | `animation-iteration-count: <number>;`<br>`--tw-animation-iteration-count: <number>;`                             |
+| `repeat-infinite`            | `animation-iteration-count: infinite;`<br>`--tw-animation-iteration-count: infinite;`                             |
+| `repeat-initial`             | `animation-iteration-count: initial;`<br>`--tw-animation-iteration-count: initial;`                               |
+| `repeat-(<custom-property>)` | `animation-iteration-count: var(<custom-property>);`<br>`--tw-animation-iteration-count: var(<custom-property>);` |
+| `repeat-[<value>]`           | `animation-iteration-count: <value>;`<br>`--tw-animation-iteration-count: <value>;`                               |
 ## Usage
 
 ```html

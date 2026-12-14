@@ -4,25 +4,23 @@ Utilities for setting how long one cycle of an animation takes.
 
 ## `animation-duration-*`
 
-| Class                                    | Styles                                        |
-| ---------------------------------------- | --------------------------------------------- |
-| `animation-duration-<number>`            | `animation-duration: <number>ms;`             |
-| `animation-duration-initial`             | `animation-duration: initial;`                |
-| `animation-duration-(<custom-property>)` | `animation-duration: var(<custom-property>);` |
-| `animation-duration-[<value>]`           | `animation-duration: <value>;`                |
-
+| Class                                    | Properties                                                                                          |
+| ---------------------------------------- | --------------------------------------------------------------------------------------------------- |
+| `animation-duration-<number>`            | `--tw-animation-duration: calc(<number> * 1ms);`<br>`animation-duration: calc(<number> * 1ms);`     |
+| `animation-duration-initial`             | `--tw-animation-duration: initial;`<br>`animation-duration: initial;`                               |
+| `animation-duration-(<custom-property>)` | `--tw-animation-duration: var(<custom-property>);`<br>`animation-duration: var(<custom-property>);` |
+| `animation-duration-[<value>]`           | `--tw-animation-duration: <value>;`<br>`animation-duration: <value>;`                               |
 ## `duration-*`
 
 > [!CAUTION]
 > Using this utility to set `animation-duration` is deprecated and support will be removed in a future version. This is because with the old approach it wasn't possible to set different durations for transitions and animations.
 
-| Class                          | Styles                                   |
-| ------------------------------ | ---------------------------------------- |
-| `duration-<number>`            | `--tw-duration: <number>ms;`             |
-| `duration-initial`             | `--tw-duration: initial;`                |
-| `duration-(<custom-property>)` | `--tw-duration: var(<custom-property>);` |
-| `duration-[<value>]`           | `--tw-duration: <value>;`                |
-
+| Class                          | Properties                                                                                 |
+| ------------------------------ | ------------------------------------------------------------------------------------------ |
+| `duration-<number>`            | `--tw-duration: <number>ms;`<br>`transition-duration: <number>ms;`                         |
+| `duration-initial`             | `--tw-duration: initial;`                                                                  |
+| `duration-(<custom-property>)` | `--tw-duration: var(<custom-property>);`<br>`transition-duration: var(<custom-property>);` |
+| `duration-[<value>]`           | `--tw-duration: <value>;`<br>`transition-duration: <value>;`                               |
 > [!NOTE]
 > The `duration-*` utility is not defined in `tw-animate-css` and is included only for completeness. It sets `--tw-duration`, which the animations read as their duration, and also Tailwind's own `transition-duration`. Use `animation-duration-*` to set the animation's duration alone. Check out the [Tailwind CSS documentation][TailwindCSS_Duration] to see the actual implementation.
 

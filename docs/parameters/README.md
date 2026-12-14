@@ -16,7 +16,7 @@ Parameter classes are used to modify the behavior of the animation classes. They
 | [`paused`][Docs_Paused]           | Sets [`animation-play-state`][MDN_Play_State] to `paused`.                                                                                               |
 | [`play-state-*`][Docs_Play_State] | Sets [`animation-play-state`][MDN_Play_State]. Possible values: `initial` or any other `[<value>]`.                                                      |
 
-Two conventions in these pages: a row shows the `animation-*` property alone and leaves out the `--tw-animation-*` variable the class also sets, which the animations read, and a `<number>` row shows the result, so `7ms` stands for the compiled `calc(7 * 1ms)`.
+Each page's rows show the CSS Tailwind CSS v4.3.5 compiles for the class with the default import, the `--tw-animation-*` variable the animations read included, where `<number>`, `<custom-property>` and `<value>` stand for the value in the class name: `animation-delay-7` compiles to `calc(7 * 1ms)`.
 
 <!-- Links -->
 

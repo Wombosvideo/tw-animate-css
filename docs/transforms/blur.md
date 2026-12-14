@@ -7,22 +7,20 @@ While technically not a transform, blur can be used to unblur elements when they
 
 ## `blur-in-*`
 
-| Class                         | Styles                                     |
+| Class                         | Properties                                 |
 | ----------------------------- | ------------------------------------------ |
 | `blur-in`                     | `--tw-enter-blur: 20px;`                   |
 | `blur-in-<number>`            | `--tw-enter-blur: calc(<number> * 1px);`   |
 | `blur-in-(<custom-property>)` | `--tw-enter-blur: var(<custom-property>);` |
 | `blur-in-[<value>]`           | `--tw-enter-blur: <value>;`                |
-
 ## `blur-out-*`
 
-| Class                          | Styles                                    |
+| Class                          | Properties                                |
 | ------------------------------ | ----------------------------------------- |
 | `blur-out`                     | `--tw-exit-blur: 20px;`                   |
 | `blur-out-<number>`            | `--tw-exit-blur: calc(<number> * 1px);`   |
 | `blur-out-(<custom-property>)` | `--tw-exit-blur: var(<custom-property>);` |
 | `blur-out-[<value>]`           | `--tw-exit-blur: <value>;`                |
-
 ## Usage
 
 ```html

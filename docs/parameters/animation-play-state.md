@@ -4,24 +4,21 @@ The animation play state can be controlled using the following utility classes.
 
 ## `running`
 
-| Class     | Styles                           |
+| Class     | Properties                       |
 | --------- | -------------------------------- |
 | `running` | `animation-play-state: running;` |
-
 ## `paused`
 
-| Class    | Styles                          |
+| Class    | Properties                      |
 | -------- | ------------------------------- |
 | `paused` | `animation-play-state: paused;` |
-
 ## `play-state-*`
 
-| Class                            | Styles                                          |
+| Class                            | Properties                                      |
 | -------------------------------- | ----------------------------------------------- |
 | `play-state-initial`             | `animation-play-state: initial;`                |
 | `play-state-(<custom-property>)` | `animation-play-state: var(<custom-property>);` |
 | `play-state-[<value>]`           | `animation-play-state: <value>;`                |
-
 ## Usage
 
 ```html

@@ -13,22 +13,20 @@ Scale transforms can be used to zoom elements in and out.
 
 ## `zoom-in-*`
 
-| Class                         | Styles                                      |
+| Class                         | Properties                                  |
 | ----------------------------- | ------------------------------------------- |
 | `zoom-in`                     | `--tw-enter-scale: 0;`                      |
-| `zoom-in-<number>`            | `--tw-enter-scale: <number>%;`              |
+| `zoom-in-<number>`            | `--tw-enter-scale: calc(<number> * 1%);`    |
 | `zoom-in-(<custom-property>)` | `--tw-enter-scale: var(<custom-property>);` |
 | `zoom-in-[<value>]`           | `--tw-enter-scale: <value>;`                |
-
 ## `zoom-out-*`
 
-| Class                          | Styles                                     |
+| Class                          | Properties                                 |
 | ------------------------------ | ------------------------------------------ |
 | `zoom-out`                     | `--tw-exit-scale: 0;`                      |
-| `zoom-out-<number>`            | `--tw-exit-scale: <number>%;`              |
+| `zoom-out-<number>`            | `--tw-exit-scale: calc(<number> * 1%);`    |
 | `zoom-out-(<custom-property>)` | `--tw-exit-scale: var(<custom-property>);` |
 | `zoom-out-[<value>]`           | `--tw-exit-scale: <value>;`                |
-
 ## Usage
 
 ```html

@@ -13,22 +13,20 @@ Rotate transforms can be used to spin elements in and out with a rotation animat
 
 ## `spin-in-*`
 
-| Class                         | Styles                                       |
+| Class                         | Properties                                   |
 | ----------------------------- | -------------------------------------------- |
 | `spin-in`                     | `--tw-enter-rotate: 30deg;`                  |
-| `spin-in-<number>`            | `--tw-enter-rotate: <number>deg;`            |
+| `spin-in-<number>`            | `--tw-enter-rotate: calc(<number> * 1deg);`  |
 | `spin-in-(<custom-property>)` | `--tw-enter-rotate: var(<custom-property>);` |
 | `spin-in-[<value>]`           | `--tw-enter-rotate: <value>;`                |
-
 ## `spin-out-*`
 
-| Class                          | Styles                                      |
+| Class                          | Properties                                  |
 | ------------------------------ | ------------------------------------------- |
 | `spin-out`                     | `--tw-exit-rotate: 30deg;`                  |
-| `spin-out-<number>`            | `--tw-exit-rotate: <number>deg;`            |
+| `spin-out-<number>`            | `--tw-exit-rotate: calc(<number> * 1deg);`  |
 | `spin-out-(<custom-property>)` | `--tw-exit-rotate: var(<custom-property>);` |
 | `spin-out-[<value>]`           | `--tw-exit-rotate: <value>;`                |
-
 ## Usage
 
 ```html

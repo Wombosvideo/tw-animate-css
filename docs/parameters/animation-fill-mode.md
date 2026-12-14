@@ -4,16 +4,15 @@ Utilities for setting which styles an animation applies before it starts and aft
 
 ## `fill-mode-*`
 
-| Class                           | Styles                                         |
-| ------------------------------- | ---------------------------------------------- |
-| `fill-mode-none`                | `animation-fill-mode: none;`                   |
-| `fill-mode-forwards`            | `animation-fill-mode: forwards;`               |
-| `fill-mode-backwards`           | `animation-fill-mode: backwards;`              |
-| `fill-mode-both`                | `animation-fill-mode: both;`                   |
-| `fill-mode-initial`             | `animation-fill-mode: initial;`                |
-| `fill-mode-(<custom-property>)` | `animation-fill-mode: var(<custom-property>);` |
-| `fill-mode-[<value>]`           | `animation-fill-mode: <value>;`                |
-
+| Class                           | Properties                                                                                            |
+| ------------------------------- | ----------------------------------------------------------------------------------------------------- |
+| `fill-mode-none`                | `animation-fill-mode: none;`<br>`--tw-animation-fill-mode: none;`                                     |
+| `fill-mode-forwards`            | `animation-fill-mode: forwards;`<br>`--tw-animation-fill-mode: forwards;`                             |
+| `fill-mode-backwards`           | `animation-fill-mode: backwards;`<br>`--tw-animation-fill-mode: backwards;`                           |
+| `fill-mode-both`                | `animation-fill-mode: both;`<br>`--tw-animation-fill-mode: both;`                                     |
+| `fill-mode-initial`             | `animation-fill-mode: initial;`<br>`--tw-animation-fill-mode: initial;`                               |
+| `fill-mode-(<custom-property>)` | `animation-fill-mode: var(<custom-property>);`<br>`--tw-animation-fill-mode: var(<custom-property>);` |
+| `fill-mode-[<value>]`           | `animation-fill-mode: <value>;`<br>`--tw-animation-fill-mode: <value>;`                               |
 ## Usage
 
 ```html
