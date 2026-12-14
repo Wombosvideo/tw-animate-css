@@ -28,6 +28,7 @@ const values = [
   ...new Set([
     ...Array.from({ length: 101 }, (_, i) => String(i)),
     ...["1/2", "1/3", "3/4", "1/10"],
+    ...["0.5", "2.5"],
     ...["full", "px"],
     ...themeKeys,
     ...["(--x)", "(length:--x)"],
