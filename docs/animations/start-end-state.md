@@ -6,9 +6,11 @@ An animation only styles the element while it runs. Once `animate-out` ends, the
 
 Add [`fill-mode-forwards`](../parameters/animation-fill-mode.md) to keep the last frame of the exit:
 
+<!-- prettier-ignore -->
 ```html
 <div
-  class="data-[state=show]:animate-in data-[state=hide]:animate-out fade-in slide-in-from-top-8 fade-out slide-out-to-top-8 fill-mode-forwards duration-500"
+  class="data-[state=show]:animate-in data-[state=hide]:animate-out fade-in slide-in-from-top-8
+    fade-out slide-out-to-top-8 fill-mode-forwards duration-500"
   data-state="show"
 >
   Fades out, slides up and stays that way when data-state is "hide".
@@ -21,9 +23,11 @@ Use it when the element stays mounted and should stay out of sight. It still tak
 
 To hide the element with `display: none` once it has faded out, use Tailwind's own transitions with [`transition-discrete`](https://tailwindcss.com/docs/transition-behavior) and the [`starting`](https://tailwindcss.com/docs/hover-focus-and-other-states#starting-style) variant in place of `animate-out`:
 
+<!-- prettier-ignore -->
 ```html
 <div
-  class="transition-all transition-discrete duration-500 data-[state=hide]:hidden data-[state=hide]:opacity-0 starting:opacity-0"
+  class="transition-all transition-discrete duration-500
+    data-[state=hide]:hidden data-[state=hide]:opacity-0 starting:opacity-0"
   data-state="show"
 >
   Fades out, then takes no space when data-state is "hide".

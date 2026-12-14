@@ -376,9 +376,11 @@ Adding `animation-delay-*`, `shadow-in-*` and `shadow-out-*` changed no byte of 
 
 **Advanced usage:**
 
+<!-- prettier-ignore -->
 ```html
 <div
-  class="data-[state=show]:animate-in data-[state=hide]:animate-out fade-in slide-in-from-top-8 fade-out slide-out-to-top-8 duration-500"
+  class="data-[state=show]:animate-in data-[state=hide]:animate-out fade-in slide-in-from-top-8
+    fade-out slide-out-to-top-8 duration-500"
   data-state="show"
 >
   <p>

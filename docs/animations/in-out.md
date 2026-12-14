@@ -8,22 +8,6 @@ Base class for enter animations. This needs to be applied in order for enter ani
 
 The [parameter classes](../parameters/README.md) (`animation-duration-*` or `duration-*`, `ease-*`, `animation-delay-*` or `delay-*`, `repeat-*`, `direction-*` and `fill-mode-*`) set the variables this `animation` reads. The `filter` line reads `--tw-enter-blur`, which only a [`blur-in-*`](../transforms/blur.md) class sets.
 
-<table>
-<thead>
-<tr>
-<th>Class</th>
-<th>Styles</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>
-
-`animate-in`
-
-</td>
-<td>
-
 ```css
 animation: enter var(--tw-animation-duration, var(--tw-duration, 150ms)) var(--tw-ease, ease)
   var(--tw-animation-delay, 0s) var(--tw-animation-iteration-count, 1)
@@ -40,32 +24,11 @@ animation: enter var(--tw-animation-duration, var(--tw-duration, 150ms)) var(--t
 }
 ```
 
-</td>
-</tr>
-</tbody>
-</table>
-
 ## `animate-out`
 
 Base class for exit animations. This needs to be applied in order for exit animations to work.
 
 The same parameter classes apply. The `filter` line reads `--tw-exit-blur`, which only a [`blur-out-*`](../transforms/blur.md) class sets.
-
-<table>
-<thead>
-<tr>
-<th>Class</th>
-<th>Styles</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>
-
-`animate-out`
-
-</td>
-<td>
 
 ```css
 animation: exit var(--tw-animation-duration, var(--tw-duration, 150ms)) var(--tw-ease, ease)
@@ -82,9 +45,3 @@ animation: exit var(--tw-animation-duration, var(--tw-duration, 150ms)) var(--tw
   }
 }
 ```
-
-</td>
-</tr>
-
-</tbody>
-</table>

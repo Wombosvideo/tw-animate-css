@@ -23,6 +23,8 @@ Utilities for setting how long an animation waits before it starts.
 | `delay-(<custom-property>)` | `transition-delay: var(<custom-property>);`<br>`animation-delay: var(<custom-property>);`<br>`--tw-animation-delay: var(<custom-property>);` |
 | `delay-[<value>]`           | `transition-delay: <value>;`<br>`animation-delay: <value>;`<br>`--tw-animation-delay: <value>;`                                              |
 
+With a whole number, `delay-*` also sets Tailwind's `transition-delay`; a decimal such as `delay-2.5` sets only the animation delay.
+
 ## Usage
 
 ```html

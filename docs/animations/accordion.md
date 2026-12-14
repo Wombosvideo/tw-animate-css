@@ -9,22 +9,6 @@ Animation for opening an accordion. This animation slides the accordion content 
 > [!NOTE]
 > You need to [specify the content height](#setting-content-height) for this animation to work.
 
-<table>
-<thead>
-<tr>
-<th>Class</th>
-<th>Styles</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>
-
-`animate-accordion-down`
-
-</td>
-<td>
-
 ```css
 animation: accordion-down var(--tw-animation-duration, var(--tw-duration, 200ms))
   var(--tw-ease, ease-out) var(--tw-animation-delay, 0s) var(--tw-animation-iteration-count, 1)
@@ -52,33 +36,12 @@ animation: accordion-down var(--tw-animation-duration, var(--tw-duration, 200ms)
 }
 ```
 
-</td>
-</tr>
-</tbody>
-</table>
-
 ## `animate-accordion-up`
 
 Animation for closing an accordion. This animation slides the accordion content up until it reaches a height of `0`.
 
 > [!NOTE]
 > You need to [specify the content height](#setting-content-height) for this animation to work.
-
-<table>
-<thead>
-<tr>
-<th>Class</th>
-<th>Styles</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>
-
-`animate-accordion-up`
-
-</td>
-<td>
 
 ```css
 animation: accordion-up var(--tw-animation-duration, var(--tw-duration, 200ms))
@@ -106,11 +69,6 @@ animation: accordion-up var(--tw-animation-duration, var(--tw-duration, 200ms))
   }
 }
 ```
-
-</td>
-</tr>
-</tbody>
-</table>
 
 ## Setting content height
 

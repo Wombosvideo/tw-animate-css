@@ -9,22 +9,6 @@ Animation for opening a collapsible. This animation slides the collapsible conte
 > [!NOTE]
 > You need to [specify the content height](#setting-content-height) for this animation to work.
 
-<table>
-<thead>
-<tr>
-<th>Class</th>
-<th>Styles</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>
-
-`animate-collapsible-down`
-
-</td>
-<td>
-
 ```css
 animation: collapsible-down var(--tw-animation-duration, var(--tw-duration, 200ms))
   var(--tw-ease, ease-out) var(--tw-animation-delay, 0s) var(--tw-animation-iteration-count, 1)
@@ -49,33 +33,12 @@ animation: collapsible-down var(--tw-animation-duration, var(--tw-duration, 200m
 }
 ```
 
-</td>
-</tr>
-</tbody>
-</table>
-
 ## `animate-collapsible-up`
 
 Animation for closing a collapsible. This animation slides the collapsible content up until it reaches a height of `0`.
 
 > [!NOTE]
 > You need to [specify the content height](#setting-content-height) for this animation to work.
-
-<table>
-<thead>
-<tr>
-<th>Class</th>
-<th>Styles</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>
-
-`animate-collapsible-up`
-
-</td>
-<td>
 
 ```css
 animation: collapsible-up var(--tw-animation-duration, var(--tw-duration, 200ms))
@@ -100,11 +63,6 @@ animation: collapsible-up var(--tw-animation-duration, var(--tw-duration, 200ms)
   }
 }
 ```
-
-</td>
-</tr>
-</tbody>
-</table>
 
 ## Setting content height
 

@@ -24,7 +24,7 @@ Utilities for setting how long one cycle of an animation takes.
 | `duration-[<value>]`           | `--tw-duration: <value>;`<br>`transition-duration: <value>;`                               |
 
 > [!NOTE]
-> The `duration-*` utility is not defined in `tw-animate-css` and is included only for completeness. It sets `--tw-duration`, which the enter, exit, accordion, collapsible and shadow animations read as their duration, and also Tailwind's own `transition-duration`. With neither set, the duration is 150ms, or 200ms for accordion and collapsible. Use `animation-duration-*` to set the animation's duration alone. Check out the [Tailwind CSS documentation][TailwindCSS_Duration] to see the actual implementation.
+> The `duration-*` utility is not defined in `tw-animate-css` and is included only for completeness. It sets `--tw-duration`, which the enter, exit, accordion, collapsible and shadow animations read as their duration, and also Tailwind's own `transition-duration`. With neither set, the duration is 150ms, or 200ms for accordion and collapsible. Use `animation-duration-*` to set the animation's duration alone. `duration-<number>` takes a whole number: `duration-2.5` writes no rule. Check out the [Tailwind CSS documentation][TailwindCSS_Duration] to see the actual implementation.
 
 ## Usage
 

@@ -25,8 +25,6 @@ Every class below sets the animation's timing from the same parameters as `anima
 | `shadow-in-(<custom-property>)` | `--tw-enter-shadow: var(<custom-property>);`<br>`animation: enter <timing>, enter-shadow <timing>;` |
 | `shadow-in-[<value>]`           | `--tw-enter-shadow: <value>;`<br>`animation: enter <timing>, enter-shadow <timing>;`                |
 
-`<size>` is any key of Tailwind CSS's [`--shadow-*` theme][TailwindCSS_Shadow]: `2xs`, `xs`, `sm`, `md`, `lg`, `xl` or `2xl` by default.
-
 ## `shadow-out-*`
 
 | Class                            | Properties                                                                                       |
@@ -36,13 +34,15 @@ Every class below sets the animation's timing from the same parameters as `anima
 | `shadow-out-(<custom-property>)` | `--tw-exit-shadow: var(<custom-property>);`<br>`animation: exit <timing>, exit-shadow <timing>;` |
 | `shadow-out-[<value>]`           | `--tw-exit-shadow: <value>;`<br>`animation: exit <timing>, exit-shadow <timing>;`                |
 
-`<size>` is any key of Tailwind CSS's [`--shadow-*` theme][TailwindCSS_Shadow]: `2xs`, `xs`, `sm`, `md`, `lg`, `xl` or `2xl` by default.
+`<size>` is any key of Tailwind CSS's [`--shadow-*` theme][TailwindCSS_Shadow]: `2xs`, `xs`, `sm`, `md`, `lg`, `xl` or `2xl` by default. `inner` also compiles, from Tailwind CSS's deprecated `--shadow-inner`, and writes its value inline in place of `var(--shadow-inner)`.
 
 ## Example
 
+<!-- prettier-ignore -->
 ```html
 <div
-  class="data-[state=open]:shadow-in data-[state=open]:fade-in-0 data-[state=closed]:shadow-out data-[state=closed]:fade-out-0 shadow-lg"
+  class="data-[state=open]:shadow-in data-[state=open]:fade-in-0 data-[state=closed]:shadow-out
+    data-[state=closed]:fade-out-0 shadow-lg"
 >
   <!-- enters from no shadow to shadow-lg, and exits back to none -->
 </div>
