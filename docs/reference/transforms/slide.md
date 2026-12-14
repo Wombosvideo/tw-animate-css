@@ -14,6 +14,9 @@ Utilities for setting the offset an element slides in from or out to.
 > [!NOTE]
 > The `start` and `end` classes slide by the reading direction. The bare class (`slide-in-from-start`) uses `:dir(ltr)` and `:dir(rtl)`. A class with a value (`slide-in-from-start-4`) uses `:where(:dir(ltr), [dir="ltr"], [dir="ltr"] *)` and the same for `rtl`, so it also follows a `dir` attribute in browsers without `:dir()`.
 
+> [!NOTE]
+> A `-` in front of a class with a value negates it, for every side: `-slide-in-from-top-4` sets `--tw-enter-translate-y: calc(4 * var(--spacing))`, `-slide-out-to-left-1/2` sets `--tw-exit-translate-x: calc(1 / 2 * 100%)`, and `-slide-in-from-bottom-[2rem]` sets `--tw-enter-translate-y: calc(2rem * -1)`. A negated class gives the same value as the opposite side, so `-slide-in-from-top-4` matches `slide-in-from-bottom-4`, and a negated `start` or `end` class flips both reading directions. The bare `slide-in-from-top` and the other bare slide classes have no negative form.
+
 ## `slide-in-from-top-*`
 
 <table>
@@ -91,6 +94,63 @@ Utilities for setting the offset an element slides in from or out to.
 
 ```css
 --tw-enter-translate-y: calc(<value> * -1);
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`-slide-in-from-top-<number>`
+
+</td>
+<td>
+
+```css
+--tw-enter-translate-y: calc(<number> * var(--spacing));
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`-slide-in-from-top-50`
+
+</td>
+<td>
+
+```css
+--tw-enter-translate-y: calc(50 * var(--spacing));
+--tw-enter-translate-y: calc(0.5 * 100%);
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`-slide-in-from-top-(<custom-property>)`
+
+</td>
+<td>
+
+```css
+--tw-enter-translate-y: var(<custom-property>);
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`-slide-in-from-top-[<value>]`
+
+</td>
+<td>
+
+```css
+--tw-enter-translate-y: <value>;
 ```
 
 </td>
@@ -179,6 +239,63 @@ Utilities for setting the offset an element slides in from or out to.
 
 </td>
 </tr>
+<tr>
+<td>
+
+`-slide-in-from-bottom-<number>`
+
+</td>
+<td>
+
+```css
+--tw-enter-translate-y: calc(<number> * var(--spacing) * -1);
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`-slide-in-from-bottom-50`
+
+</td>
+<td>
+
+```css
+--tw-enter-translate-y: calc(50 * var(--spacing) * -1);
+--tw-enter-translate-y: calc(0.5 * -100%);
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`-slide-in-from-bottom-(<custom-property>)`
+
+</td>
+<td>
+
+```css
+--tw-enter-translate-y: calc(var(<custom-property>) * -1);
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`-slide-in-from-bottom-[<value>]`
+
+</td>
+<td>
+
+```css
+--tw-enter-translate-y: calc(<value> * -1);
+```
+
+</td>
+</tr>
 </tbody>
 </table>
 
@@ -263,6 +380,63 @@ Utilities for setting the offset an element slides in from or out to.
 
 </td>
 </tr>
+<tr>
+<td>
+
+`-slide-in-from-left-<number>`
+
+</td>
+<td>
+
+```css
+--tw-enter-translate-x: calc(<number> * var(--spacing));
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`-slide-in-from-left-50`
+
+</td>
+<td>
+
+```css
+--tw-enter-translate-x: calc(50 * var(--spacing));
+--tw-enter-translate-x: calc(0.5 * 100%);
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`-slide-in-from-left-(<custom-property>)`
+
+</td>
+<td>
+
+```css
+--tw-enter-translate-x: var(<custom-property>);
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`-slide-in-from-left-[<value>]`
+
+</td>
+<td>
+
+```css
+--tw-enter-translate-x: <value>;
+```
+
+</td>
+</tr>
 </tbody>
 </table>
 
@@ -343,6 +517,63 @@ Utilities for setting the offset an element slides in from or out to.
 
 ```css
 --tw-enter-translate-x: <value>;
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`-slide-in-from-right-<number>`
+
+</td>
+<td>
+
+```css
+--tw-enter-translate-x: calc(<number> * var(--spacing) * -1);
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`-slide-in-from-right-50`
+
+</td>
+<td>
+
+```css
+--tw-enter-translate-x: calc(50 * var(--spacing) * -1);
+--tw-enter-translate-x: calc(0.5 * -100%);
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`-slide-in-from-right-(<custom-property>)`
+
+</td>
+<td>
+
+```css
+--tw-enter-translate-x: calc(var(<custom-property>) * -1);
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`-slide-in-from-right-[<value>]`
+
+</td>
+<td>
+
+```css
+--tw-enter-translate-x: calc(<value> * -1);
 ```
 
 </td>
@@ -488,6 +719,120 @@ Utilities for setting the offset an element slides in from or out to.
   [dir="rtl"] *
 ) {
   --tw-enter-translate-x: <value>;
+}
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`-slide-in-from-start-<number>`
+
+</td>
+<td>
+
+<!-- prettier-ignore -->
+```css
+&:where(
+  :dir(ltr),
+  [dir="ltr"],
+  [dir="ltr"] *
+) {
+  --tw-enter-translate-x: calc(<number> * var(--spacing));
+}
+&:where(
+  :dir(rtl),
+  [dir="rtl"],
+  [dir="rtl"] *
+) {
+  --tw-enter-translate-x: calc(<number> * var(--spacing) * -1);
+}
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`-slide-in-from-start-50`
+
+</td>
+<td>
+
+<!-- prettier-ignore -->
+```css
+&:where(
+  :dir(ltr),
+  [dir="ltr"],
+  [dir="ltr"] *
+) {
+  --tw-enter-translate-x: calc(50 * var(--spacing));
+  --tw-enter-translate-x: calc(0.5 * 100%);
+}
+&:where(
+  :dir(rtl),
+  [dir="rtl"],
+  [dir="rtl"] *
+) {
+  --tw-enter-translate-x: calc(50 * var(--spacing) * -1);
+  --tw-enter-translate-x: calc(0.5 * -100%);
+}
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`-slide-in-from-start-(<custom-property>)`
+
+</td>
+<td>
+
+<!-- prettier-ignore -->
+```css
+&:where(
+  :dir(ltr),
+  [dir="ltr"],
+  [dir="ltr"] *
+) {
+  --tw-enter-translate-x: var(<custom-property>);
+}
+&:where(
+  :dir(rtl),
+  [dir="rtl"],
+  [dir="rtl"] *
+) {
+  --tw-enter-translate-x: calc(var(<custom-property>) * -1);
+}
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`-slide-in-from-start-[<value>]`
+
+</td>
+<td>
+
+<!-- prettier-ignore -->
+```css
+&:where(
+  :dir(ltr),
+  [dir="ltr"],
+  [dir="ltr"] *
+) {
+  --tw-enter-translate-x: <value>;
+}
+&:where(
+  :dir(rtl),
+  [dir="rtl"],
+  [dir="rtl"] *
+) {
+  --tw-enter-translate-x: calc(<value> * -1);
 }
 ```
 
@@ -639,6 +984,120 @@ Utilities for setting the offset an element slides in from or out to.
 
 </td>
 </tr>
+<tr>
+<td>
+
+`-slide-in-from-end-<number>`
+
+</td>
+<td>
+
+<!-- prettier-ignore -->
+```css
+&:where(
+  :dir(ltr),
+  [dir="ltr"],
+  [dir="ltr"] *
+) {
+  --tw-enter-translate-x: calc(<number> * var(--spacing) * -1);
+}
+&:where(
+  :dir(rtl),
+  [dir="rtl"],
+  [dir="rtl"] *
+) {
+  --tw-enter-translate-x: calc(<number> * var(--spacing));
+}
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`-slide-in-from-end-50`
+
+</td>
+<td>
+
+<!-- prettier-ignore -->
+```css
+&:where(
+  :dir(ltr),
+  [dir="ltr"],
+  [dir="ltr"] *
+) {
+  --tw-enter-translate-x: calc(50 * var(--spacing) * -1);
+  --tw-enter-translate-x: calc(0.5 * -100%);
+}
+&:where(
+  :dir(rtl),
+  [dir="rtl"],
+  [dir="rtl"] *
+) {
+  --tw-enter-translate-x: calc(50 * var(--spacing));
+  --tw-enter-translate-x: calc(0.5 * 100%);
+}
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`-slide-in-from-end-(<custom-property>)`
+
+</td>
+<td>
+
+<!-- prettier-ignore -->
+```css
+&:where(
+  :dir(ltr),
+  [dir="ltr"],
+  [dir="ltr"] *
+) {
+  --tw-enter-translate-x: calc(var(<custom-property>) * -1);
+}
+&:where(
+  :dir(rtl),
+  [dir="rtl"],
+  [dir="rtl"] *
+) {
+  --tw-enter-translate-x: var(<custom-property>);
+}
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`-slide-in-from-end-[<value>]`
+
+</td>
+<td>
+
+<!-- prettier-ignore -->
+```css
+&:where(
+  :dir(ltr),
+  [dir="ltr"],
+  [dir="ltr"] *
+) {
+  --tw-enter-translate-x: calc(<value> * -1);
+}
+&:where(
+  :dir(rtl),
+  [dir="rtl"],
+  [dir="rtl"] *
+) {
+  --tw-enter-translate-x: <value>;
+}
+```
+
+</td>
+</tr>
 </tbody>
 </table>
 
@@ -719,6 +1178,63 @@ Utilities for setting the offset an element slides in from or out to.
 
 ```css
 --tw-exit-translate-y: calc(<value> * -1);
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`-slide-out-to-top-<number>`
+
+</td>
+<td>
+
+```css
+--tw-exit-translate-y: calc(<number> * var(--spacing));
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`-slide-out-to-top-50`
+
+</td>
+<td>
+
+```css
+--tw-exit-translate-y: calc(50 * var(--spacing));
+--tw-exit-translate-y: calc(0.5 * 100%);
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`-slide-out-to-top-(<custom-property>)`
+
+</td>
+<td>
+
+```css
+--tw-exit-translate-y: var(<custom-property>);
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`-slide-out-to-top-[<value>]`
+
+</td>
+<td>
+
+```css
+--tw-exit-translate-y: <value>;
 ```
 
 </td>
@@ -807,6 +1323,63 @@ Utilities for setting the offset an element slides in from or out to.
 
 </td>
 </tr>
+<tr>
+<td>
+
+`-slide-out-to-bottom-<number>`
+
+</td>
+<td>
+
+```css
+--tw-exit-translate-y: calc(<number> * var(--spacing) * -1);
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`-slide-out-to-bottom-50`
+
+</td>
+<td>
+
+```css
+--tw-exit-translate-y: calc(50 * var(--spacing) * -1);
+--tw-exit-translate-y: calc(0.5 * -100%);
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`-slide-out-to-bottom-(<custom-property>)`
+
+</td>
+<td>
+
+```css
+--tw-exit-translate-y: calc(var(<custom-property>) * -1);
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`-slide-out-to-bottom-[<value>]`
+
+</td>
+<td>
+
+```css
+--tw-exit-translate-y: calc(<value> * -1);
+```
+
+</td>
+</tr>
 </tbody>
 </table>
 
@@ -891,6 +1464,63 @@ Utilities for setting the offset an element slides in from or out to.
 
 </td>
 </tr>
+<tr>
+<td>
+
+`-slide-out-to-left-<number>`
+
+</td>
+<td>
+
+```css
+--tw-exit-translate-x: calc(<number> * var(--spacing));
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`-slide-out-to-left-50`
+
+</td>
+<td>
+
+```css
+--tw-exit-translate-x: calc(50 * var(--spacing));
+--tw-exit-translate-x: calc(0.5 * 100%);
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`-slide-out-to-left-(<custom-property>)`
+
+</td>
+<td>
+
+```css
+--tw-exit-translate-x: var(<custom-property>);
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`-slide-out-to-left-[<value>]`
+
+</td>
+<td>
+
+```css
+--tw-exit-translate-x: <value>;
+```
+
+</td>
+</tr>
 </tbody>
 </table>
 
@@ -971,6 +1601,63 @@ Utilities for setting the offset an element slides in from or out to.
 
 ```css
 --tw-exit-translate-x: <value>;
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`-slide-out-to-right-<number>`
+
+</td>
+<td>
+
+```css
+--tw-exit-translate-x: calc(<number> * var(--spacing) * -1);
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`-slide-out-to-right-50`
+
+</td>
+<td>
+
+```css
+--tw-exit-translate-x: calc(50 * var(--spacing) * -1);
+--tw-exit-translate-x: calc(0.5 * -100%);
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`-slide-out-to-right-(<custom-property>)`
+
+</td>
+<td>
+
+```css
+--tw-exit-translate-x: calc(var(<custom-property>) * -1);
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`-slide-out-to-right-[<value>]`
+
+</td>
+<td>
+
+```css
+--tw-exit-translate-x: calc(<value> * -1);
 ```
 
 </td>
@@ -1121,6 +1808,120 @@ Utilities for setting the offset an element slides in from or out to.
 
 </td>
 </tr>
+<tr>
+<td>
+
+`-slide-out-to-start-<number>`
+
+</td>
+<td>
+
+<!-- prettier-ignore -->
+```css
+&:where(
+  :dir(ltr),
+  [dir="ltr"],
+  [dir="ltr"] *
+) {
+  --tw-exit-translate-x: calc(<number> * var(--spacing));
+}
+&:where(
+  :dir(rtl),
+  [dir="rtl"],
+  [dir="rtl"] *
+) {
+  --tw-exit-translate-x: calc(<number> * var(--spacing) * -1);
+}
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`-slide-out-to-start-50`
+
+</td>
+<td>
+
+<!-- prettier-ignore -->
+```css
+&:where(
+  :dir(ltr),
+  [dir="ltr"],
+  [dir="ltr"] *
+) {
+  --tw-exit-translate-x: calc(50 * var(--spacing));
+  --tw-exit-translate-x: calc(0.5 * 100%);
+}
+&:where(
+  :dir(rtl),
+  [dir="rtl"],
+  [dir="rtl"] *
+) {
+  --tw-exit-translate-x: calc(50 * var(--spacing) * -1);
+  --tw-exit-translate-x: calc(0.5 * -100%);
+}
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`-slide-out-to-start-(<custom-property>)`
+
+</td>
+<td>
+
+<!-- prettier-ignore -->
+```css
+&:where(
+  :dir(ltr),
+  [dir="ltr"],
+  [dir="ltr"] *
+) {
+  --tw-exit-translate-x: var(<custom-property>);
+}
+&:where(
+  :dir(rtl),
+  [dir="rtl"],
+  [dir="rtl"] *
+) {
+  --tw-exit-translate-x: calc(var(<custom-property>) * -1);
+}
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`-slide-out-to-start-[<value>]`
+
+</td>
+<td>
+
+<!-- prettier-ignore -->
+```css
+&:where(
+  :dir(ltr),
+  [dir="ltr"],
+  [dir="ltr"] *
+) {
+  --tw-exit-translate-x: <value>;
+}
+&:where(
+  :dir(rtl),
+  [dir="rtl"],
+  [dir="rtl"] *
+) {
+  --tw-exit-translate-x: calc(<value> * -1);
+}
+```
+
+</td>
+</tr>
 </tbody>
 </table>
 
@@ -1262,6 +2063,120 @@ Utilities for setting the offset an element slides in from or out to.
   [dir="rtl"] *
 ) {
   --tw-exit-translate-x: calc(<value> * -1);
+}
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`-slide-out-to-end-<number>`
+
+</td>
+<td>
+
+<!-- prettier-ignore -->
+```css
+&:where(
+  :dir(ltr),
+  [dir="ltr"],
+  [dir="ltr"] *
+) {
+  --tw-exit-translate-x: calc(<number> * var(--spacing) * -1);
+}
+&:where(
+  :dir(rtl),
+  [dir="rtl"],
+  [dir="rtl"] *
+) {
+  --tw-exit-translate-x: calc(<number> * var(--spacing));
+}
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`-slide-out-to-end-50`
+
+</td>
+<td>
+
+<!-- prettier-ignore -->
+```css
+&:where(
+  :dir(ltr),
+  [dir="ltr"],
+  [dir="ltr"] *
+) {
+  --tw-exit-translate-x: calc(50 * var(--spacing) * -1);
+  --tw-exit-translate-x: calc(0.5 * -100%);
+}
+&:where(
+  :dir(rtl),
+  [dir="rtl"],
+  [dir="rtl"] *
+) {
+  --tw-exit-translate-x: calc(50 * var(--spacing));
+  --tw-exit-translate-x: calc(0.5 * 100%);
+}
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`-slide-out-to-end-(<custom-property>)`
+
+</td>
+<td>
+
+<!-- prettier-ignore -->
+```css
+&:where(
+  :dir(ltr),
+  [dir="ltr"],
+  [dir="ltr"] *
+) {
+  --tw-exit-translate-x: calc(var(<custom-property>) * -1);
+}
+&:where(
+  :dir(rtl),
+  [dir="rtl"],
+  [dir="rtl"] *
+) {
+  --tw-exit-translate-x: var(<custom-property>);
+}
+```
+
+</td>
+</tr>
+<tr>
+<td>
+
+`-slide-out-to-end-[<value>]`
+
+</td>
+<td>
+
+<!-- prettier-ignore -->
+```css
+&:where(
+  :dir(ltr),
+  [dir="ltr"],
+  [dir="ltr"] *
+) {
+  --tw-exit-translate-x: calc(<value> * -1);
+}
+&:where(
+  :dir(rtl),
+  [dir="rtl"],
+  [dir="rtl"] *
+) {
+  --tw-exit-translate-x: <value>;
 }
 ```
 
