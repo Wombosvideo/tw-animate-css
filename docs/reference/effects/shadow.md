@@ -1,6 +1,6 @@
 # Shadow
 
-Use the `shadow-in-{size}` and `shadow-out-{size}` utilities to animate an element's box shadow as it enters or exits.
+Utilities for animating an element's box shadow as it enters or exits.
 
 > [!NOTE]
 > Unlike the other transforms, `shadow-in-*` and `shadow-out-*` already run the [`animate-in`][Animate_in] or [`animate-out`][Animate_out] animation, on the same timing, so `animate-in` next to them adds nothing. Put them under the same variant as the rest of the animation's classes: `data-[state=open]:animate-in data-[state=open]:shadow-in-lg`. A plain `shadow-in-lg` next to `data-[state=open]:animate-in` loses to the variant's rule and runs no shadow animation.
@@ -194,10 +194,7 @@ animation:
 
 <img src="../../assets/shadow.svg" alt="shadow-in, then shadow-out, on a shadow-xl shadow-indigo-500/50 box: the shadow grows in, then fades out" width="600" />
 
-## Related Pages
-
-- Previous: [Blur](../filters/blur.md)
-- Next: [Animation Duration](../animation/duration.md)
+Previous: [Opacity](./fade.md) · Next: [Blur](../filters/blur.md) · [Reference](../README.md)
 
 <!-- Links -->
 

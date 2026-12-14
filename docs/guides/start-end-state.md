@@ -53,7 +53,4 @@ With a [delay](../reference/animation/delay.md), an enter animation starts only 
 
 Use it on any enter animation that has a delay.
 
-## Related Pages
-
-- Previous: [Guides](./README.md)
-- Next: [Migrating From `tailwindcss-animate`](./migrating.md)
+Next: [Migrating From `tailwindcss-animate`](./migrating.md) · [Guides](./README.md)

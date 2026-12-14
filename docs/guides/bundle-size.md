@@ -26,7 +26,4 @@ Measured with Tailwind CSS v4.3.5 and the default import:
 
 Adding `animation-delay-*`, `shadow-in-*` and `shadow-out-*` changed no byte of the compiled CSS of a page that uses none of them, with the default or the prefixed import, minified or not.
 
-## Related Pages
-
-- Previous: [Migrating From `tailwindcss-animate`](./migrating.md)
-- Guides: [Guides](./README.md)
+Previous: [Migrating From `tailwindcss-animate`](./migrating.md) · [Guides](./README.md)

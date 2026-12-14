@@ -31,7 +31,4 @@ These come from compiling the class list of tailwindcss-animate 1.0.7 on Tailwin
 
 Found a class that behaves differently? [Open an issue](https://github.com/Wombosvideo/tw-animate-css/issues).
 
-## Related Pages
-
-- Previous: [Start and End State](./start-end-state.md)
-- Next: [Bundle Size](./bundle-size.md)
+Previous: [Start and End State](./start-end-state.md) · Next: [Bundle Size](./bundle-size.md) · [Guides](./README.md)
