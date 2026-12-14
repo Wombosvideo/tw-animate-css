@@ -5,7 +5,7 @@
  * @license MIT
  */
 
-/* @property declarations for animation variables, to prevent inheritance; each group emits only with a utility that sets one of its variables */
+/* @property declarations to prevent inheritance, each group emitted only with its setters */
 @custom-variant tw-animate-props-animation {
   @property --tw-animation-delay {
     syntax: "*";
