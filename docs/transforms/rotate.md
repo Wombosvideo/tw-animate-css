@@ -13,141 +13,31 @@ Rotate transforms can be used to spin elements in and out with a rotation animat
 
 ## `spin-in-*`
 
-<table>
-<thead>
-<tr>
-<th>Class</th>
-<th>Styles</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>
-
-`spin-in`
-
-</td>
-<td>
-
-```css
---tw-enter-rotate: 30deg;
-```
-
-</td>
-</tr>
-<tr>
-<td>
-
-`spin-in-<number>`
-
-</td>
-<td>
-
-```css
---tw-enter-rotate: <number>deg;
-```
-
-</td>
-</tr>
-<tr>
-<td>
-
-`spin-in-(<custom-property>)`
-
-</td>
-<td>
-
-```css
---tw-enter-rotate: var(<custom-property>);
-```
-
-</td>
-</tr>
-<tr>
-<td>
-
-`spin-in-[<value>]`
-
-</td>
-<td>
-
-```css
---tw-enter-rotate: <value>;
-```
-
-</td>
-</tr>
-</tbody>
-</table>
+| Class                         | Styles                                       |
+| ----------------------------- | -------------------------------------------- |
+| `spin-in`                     | `--tw-enter-rotate: 30deg;`                  |
+| `spin-in-<number>`            | `--tw-enter-rotate: <number>deg;`            |
+| `spin-in-(<custom-property>)` | `--tw-enter-rotate: var(<custom-property>);` |
+| `spin-in-[<value>]`           | `--tw-enter-rotate: <value>;`                |
 
 ## `spin-out-*`
 
-<table>
-<thead>
-<tr>
-<th>Class</th>
-<th>Styles</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>
+| Class                          | Styles                                      |
+| ------------------------------ | ------------------------------------------- |
+| `spin-out`                     | `--tw-exit-rotate: 30deg;`                  |
+| `spin-out-<number>`            | `--tw-exit-rotate: <number>deg;`            |
+| `spin-out-(<custom-property>)` | `--tw-exit-rotate: var(<custom-property>);` |
+| `spin-out-[<value>]`           | `--tw-exit-rotate: <value>;`                |
 
-`spin-out`
+## Usage
 
-</td>
-<td>
+```html
+<!-- Spin in from 30deg -->
+<div class="animate-in spin-in">...</div>
 
-```css
---tw-exit-rotate: 30deg;
+<!-- Spin out to -90deg -->
+<div class="animate-out -spin-out-90">...</div>
 ```
-
-</td>
-</tr>
-<tr>
-<td>
-
-`spin-out-<number>`
-
-</td>
-<td>
-
-```css
---tw-exit-rotate: <number>deg;
-```
-
-</td>
-</tr>
-<tr>
-<td>
-
-`spin-out-(<custom-property>)`
-
-</td>
-<td>
-
-```css
---tw-exit-rotate: var(<custom-property>);
-```
-
-</td>
-</tr>
-<tr>
-<td>
-
-`spin-out-[<value>]`
-
-</td>
-<td>
-
-```css
---tw-exit-rotate: <value>;
-```
-
-</td>
-</tr>
-</tbody>
-</table>
 
 <!-- Links -->
 

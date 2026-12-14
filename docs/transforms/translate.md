@@ -16,279 +16,39 @@ Translate transforms can be used to slide elements in and out from different dir
 
 ## `slide-in-from-top-*`
 
-<table>
-<thead>
-<tr>
-<th>Class</th>
-<th>Styles</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>
-
-`slide-in-from-top`
-
-</td>
-<td>
-
-```css
---tw-enter-translate-y: -100%;
-```
-
-</td>
-</tr>
-<tr>
-<td>
-
-`slide-in-from-top-<number>`
-
-</td>
-<td>
-
-```css
---tw-enter-translate-y: calc(<number> * var(--spacing) * -1);
-```
-
-</td>
-</tr>
-<tr>
-<td>
-
-`slide-in-from-top-(<custom-property>)`
-
-</td>
-<td>
-
-```css
---tw-enter-translate-y: calc(var(<custom-property>) * -1);
-```
-
-</td>
-</tr>
-<tr>
-<td>
-
-`slide-in-from-top-[<value>]`
-
-</td>
-<td>
-
-```css
---tw-enter-translate-y: calc(<value> * -1);
-```
-
-</td>
-</tr>
-</tbody>
-</table>
+| Class                                   | Styles                                                          |
+| --------------------------------------- | --------------------------------------------------------------- |
+| `slide-in-from-top`                     | `--tw-enter-translate-y: -100%;`                                |
+| `slide-in-from-top-<number>`            | `--tw-enter-translate-y: calc(<number> * var(--spacing) * -1);` |
+| `slide-in-from-top-(<custom-property>)` | `--tw-enter-translate-y: calc(var(<custom-property>) * -1);`    |
+| `slide-in-from-top-[<value>]`           | `--tw-enter-translate-y: calc(<value> * -1);`                   |
 
 ## `slide-in-from-bottom-*`
 
-<table>
-<thead>
-<tr>
-<th>Class</th>
-<th>Styles</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>
-
-`slide-in-from-bottom`
-
-</td>
-<td>
-
-```css
---tw-enter-translate-y: 100%;
-```
-
-</td>
-</tr>
-<tr>
-<td>
-
-`slide-in-from-bottom-<number>`
-
-</td>
-<td>
-
-```css
---tw-enter-translate-y: calc(<number> * var(--spacing));
-```
-
-</td>
-</tr>
-<tr>
-<td>
-
-`slide-in-from-bottom-(<custom-property>)`
-
-</td>
-<td>
-
-```css
---tw-enter-translate-y: var(<custom-property>);
-```
-
-</td>
-</tr>
-<tr>
-<td>
-
-`slide-in-from-bottom-[<value>]`
-
-</td>
-<td>
-
-```css
---tw-enter-translate-y: <value>;
-```
-
-</td>
-</tr>
-</tbody>
-</table>
+| Class                                      | Styles                                                     |
+| ------------------------------------------ | ---------------------------------------------------------- |
+| `slide-in-from-bottom`                     | `--tw-enter-translate-y: 100%;`                            |
+| `slide-in-from-bottom-<number>`            | `--tw-enter-translate-y: calc(<number> * var(--spacing));` |
+| `slide-in-from-bottom-(<custom-property>)` | `--tw-enter-translate-y: var(<custom-property>);`          |
+| `slide-in-from-bottom-[<value>]`           | `--tw-enter-translate-y: <value>;`                         |
 
 ## `slide-in-from-left-*`
 
-<table>
-<thead>
-<tr>
-<th>Class</th>
-<th>Styles</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>
-
-`slide-in-from-left`
-
-</td>
-<td>
-
-```css
---tw-enter-translate-x: -100%;
-```
-
-</td>
-</tr>
-<tr>
-<td>
-
-`slide-in-from-left-<number>`
-
-</td>
-<td>
-
-```css
---tw-enter-translate-x: calc(<number> * var(--spacing) * -1);
-```
-
-</td>
-</tr>
-<tr>
-<td>
-
-`slide-in-from-left-(<custom-property>)`
-
-</td>
-<td>
-
-```css
---tw-enter-translate-x: calc(var(<custom-property>) * -1);
-```
-
-</td>
-</tr>
-<tr>
-<td>
-
-`slide-in-from-left-[<value>]`
-
-</td>
-<td>
-
-```css
---tw-enter-translate-x: calc(<value> * -1);
-```
-
-</td>
-</tr>
-</tbody>
-</table>
+| Class                                    | Styles                                                          |
+| ---------------------------------------- | --------------------------------------------------------------- |
+| `slide-in-from-left`                     | `--tw-enter-translate-x: -100%;`                                |
+| `slide-in-from-left-<number>`            | `--tw-enter-translate-x: calc(<number> * var(--spacing) * -1);` |
+| `slide-in-from-left-(<custom-property>)` | `--tw-enter-translate-x: calc(var(<custom-property>) * -1);`    |
+| `slide-in-from-left-[<value>]`           | `--tw-enter-translate-x: calc(<value> * -1);`                   |
 
 ## `slide-in-from-right-*`
 
-<table>
-<thead>
-<tr>
-<th>Class</th>
-<th>Styles</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>
-
-`slide-in-from-right`
-
-</td>
-<td>
-
-```css
---tw-enter-translate-x: 100%;
-```
-
-</td>
-</tr>
-<tr>
-<td>
-
-`slide-in-from-right-<number>`
-
-</td>
-<td>
-
-```css
---tw-enter-translate-x: calc(<number> * var(--spacing));
-```
-
-</td>
-</tr>
-<tr>
-<td>
-
-`slide-in-from-right-(<custom-property>)`
-
-</td>
-<td>
-
-```css
---tw-enter-translate-x: var(<custom-property>);
-```
-
-</td>
-</tr>
-<tr>
-<td>
-
-`slide-in-from-right-[<value>]`
-
-</td>
-<td>
-
-```css
---tw-enter-translate-x: <value>;
-```
-
-</td>
-</tr>
-</tbody>
-</table>
+| Class                                     | Styles                                                     |
+| ----------------------------------------- | ---------------------------------------------------------- |
+| `slide-in-from-right`                     | `--tw-enter-translate-x: 100%;`                            |
+| `slide-in-from-right-<number>`            | `--tw-enter-translate-x: calc(<number> * var(--spacing));` |
+| `slide-in-from-right-(<custom-property>)` | `--tw-enter-translate-x: var(<custom-property>);`          |
+| `slide-in-from-right-[<value>]`           | `--tw-enter-translate-x: <value>;`                         |
 
 ## `slide-in-from-start-*`
 
@@ -470,279 +230,39 @@ Translate transforms can be used to slide elements in and out from different dir
 
 ## `slide-out-to-top-*`
 
-<table>
-<thead>
-<tr>
-<th>Class</th>
-<th>Styles</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>
-
-`slide-out-to-top`
-
-</td>
-<td>
-
-```css
---tw-exit-translate-y: -100%;
-```
-
-</td>
-</tr>
-<tr>
-<td>
-
-`slide-out-to-top-<number>`
-
-</td>
-<td>
-
-```css
---tw-exit-translate-y: calc(<number> * var(--spacing) * -1);
-```
-
-</td>
-</tr>
-<tr>
-<td>
-
-`slide-out-to-top-(<custom-property>)`
-
-</td>
-<td>
-
-```css
---tw-exit-translate-y: calc(var(<custom-property>) * -1);
-```
-
-</td>
-</tr>
-<tr>
-<td>
-
-`slide-out-to-top-[<value>]`
-
-</td>
-<td>
-
-```css
---tw-exit-translate-y: calc(<value> * -1);
-```
-
-</td>
-</tr>
-</tbody>
-</table>
+| Class                                  | Styles                                                         |
+| -------------------------------------- | -------------------------------------------------------------- |
+| `slide-out-to-top`                     | `--tw-exit-translate-y: -100%;`                                |
+| `slide-out-to-top-<number>`            | `--tw-exit-translate-y: calc(<number> * var(--spacing) * -1);` |
+| `slide-out-to-top-(<custom-property>)` | `--tw-exit-translate-y: calc(var(<custom-property>) * -1);`    |
+| `slide-out-to-top-[<value>]`           | `--tw-exit-translate-y: calc(<value> * -1);`                   |
 
 ## `slide-out-to-bottom-*`
 
-<table>
-<thead>
-<tr>
-<th>Class</th>
-<th>Styles</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>
-
-`slide-out-to-bottom`
-
-</td>
-<td>
-
-```css
---tw-exit-translate-y: 100%;
-```
-
-</td>
-</tr>
-<tr>
-<td>
-
-`slide-out-to-bottom-<number>`
-
-</td>
-<td>
-
-```css
---tw-exit-translate-y: calc(<number> * var(--spacing));
-```
-
-</td>
-</tr>
-<tr>
-<td>
-
-`slide-out-to-bottom-(<custom-property>)`
-
-</td>
-<td>
-
-```css
---tw-exit-translate-y: var(<custom-property>);
-```
-
-</td>
-</tr>
-<tr>
-<td>
-
-`slide-out-to-bottom-[<value>]`
-
-</td>
-<td>
-
-```css
---tw-exit-translate-y: <value>;
-```
-
-</td>
-</tr>
-</tbody>
-</table>
+| Class                                     | Styles                                                    |
+| ----------------------------------------- | --------------------------------------------------------- |
+| `slide-out-to-bottom`                     | `--tw-exit-translate-y: 100%;`                            |
+| `slide-out-to-bottom-<number>`            | `--tw-exit-translate-y: calc(<number> * var(--spacing));` |
+| `slide-out-to-bottom-(<custom-property>)` | `--tw-exit-translate-y: var(<custom-property>);`          |
+| `slide-out-to-bottom-[<value>]`           | `--tw-exit-translate-y: <value>;`                         |
 
 ## `slide-out-to-left-*`
 
-<table>
-<thead>
-<tr>
-<th>Class</th>
-<th>Styles</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>
-
-`slide-out-to-left`
-
-</td>
-<td>
-
-```css
---tw-exit-translate-x: -100%;
-```
-
-</td>
-</tr>
-<tr>
-<td>
-
-`slide-out-to-left-<number>`
-
-</td>
-<td>
-
-```css
---tw-exit-translate-x: calc(<number> * var(--spacing) * -1);
-```
-
-</td>
-</tr>
-<tr>
-<td>
-
-`slide-out-to-left-(<custom-property>)`
-
-</td>
-<td>
-
-```css
---tw-exit-translate-x: calc(var(<custom-property>) * -1);
-```
-
-</td>
-</tr>
-<tr>
-<td>
-
-`slide-out-to-left-[<value>]`
-
-</td>
-<td>
-
-```css
---tw-exit-translate-x: calc(<value> * -1);
-```
-
-</td>
-</tr>
-</tbody>
-</table>
+| Class                                   | Styles                                                         |
+| --------------------------------------- | -------------------------------------------------------------- |
+| `slide-out-to-left`                     | `--tw-exit-translate-x: -100%;`                                |
+| `slide-out-to-left-<number>`            | `--tw-exit-translate-x: calc(<number> * var(--spacing) * -1);` |
+| `slide-out-to-left-(<custom-property>)` | `--tw-exit-translate-x: calc(var(<custom-property>) * -1);`    |
+| `slide-out-to-left-[<value>]`           | `--tw-exit-translate-x: calc(<value> * -1);`                   |
 
 ## `slide-out-to-right-*`
 
-<table>
-<thead>
-<tr>
-<th>Class</th>
-<th>Styles</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>
-
-`slide-out-to-right`
-
-</td>
-<td>
-
-```css
---tw-exit-translate-x: 100%;
-```
-
-</td>
-</tr>
-<tr>
-<td>
-
-`slide-out-to-right-<number>`
-
-</td>
-<td>
-
-```css
---tw-exit-translate-x: calc(<number> * var(--spacing));
-```
-
-</td>
-</tr>
-<tr>
-<td>
-
-`slide-out-to-right-(<custom-property>)`
-
-</td>
-<td>
-
-```css
---tw-exit-translate-x: var(<custom-property>);
-```
-
-</td>
-</tr>
-<tr>
-<td>
-
-`slide-out-to-right-[<value>]`
-
-</td>
-<td>
-
-```css
---tw-exit-translate-x: <value>;
-```
-
-</td>
-</tr>
-</tbody>
-</table>
+| Class                                    | Styles                                                    |
+| ---------------------------------------- | --------------------------------------------------------- |
+| `slide-out-to-right`                     | `--tw-exit-translate-x: 100%;`                            |
+| `slide-out-to-right-<number>`            | `--tw-exit-translate-x: calc(<number> * var(--spacing));` |
+| `slide-out-to-right-(<custom-property>)` | `--tw-exit-translate-x: var(<custom-property>);`          |
+| `slide-out-to-right-[<value>]`           | `--tw-exit-translate-x: <value>;`                         |
 
 ## `slide-out-to-start-*`
 
@@ -921,6 +441,16 @@ Translate transforms can be used to slide elements in and out from different dir
 </tr>
 </tbody>
 </table>
+
+## Usage
+
+```html
+<!-- Slide in from 2rem above -->
+<div class="animate-in slide-in-from-top-8">...</div>
+
+<!-- Slide out by half the element's width to the reading start -->
+<div class="animate-out slide-out-to-start-50">...</div>
+```
 
 <!-- Links -->
 

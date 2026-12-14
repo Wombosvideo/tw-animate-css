@@ -1,115 +1,28 @@
 # Animation Fill Mode
 
+Utilities for setting which styles an animation applies before it starts and after it ends.
+
 ## `fill-mode-*`
 
-<table>
-<thead>
-<tr>
-<th>Class</th>
-<th>Styles</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>
+| Class                           | Styles                                         |
+| ------------------------------- | ---------------------------------------------- |
+| `fill-mode-none`                | `animation-fill-mode: none;`                   |
+| `fill-mode-forwards`            | `animation-fill-mode: forwards;`               |
+| `fill-mode-backwards`           | `animation-fill-mode: backwards;`              |
+| `fill-mode-both`                | `animation-fill-mode: both;`                   |
+| `fill-mode-initial`             | `animation-fill-mode: initial;`                |
+| `fill-mode-(<custom-property>)` | `animation-fill-mode: var(<custom-property>);` |
+| `fill-mode-[<value>]`           | `animation-fill-mode: <value>;`                |
 
-`fill-mode-none`
+## Usage
 
-</td>
-<td>
+```html
+<!-- Stay hidden after the exit -->
+<div class="animate-out fade-out fill-mode-forwards">...</div>
 
-```css
-animation-fill-mode: none;
+<!-- Stay hidden through the delay -->
+<div class="animate-in fade-in fill-mode-both animation-delay-500">...</div>
 ```
-
-</td>
-</tr>
-<tr>
-<td>
-
-`fill-mode-forwards`
-
-</td>
-<td>
-
-```css
-animation-fill-mode: forwards;
-```
-
-</td>
-</tr>
-<tr>
-<td>
-
-`fill-mode-backwards`
-
-</td>
-<td>
-
-```css
-animation-fill-mode: backwards;
-```
-
-</td>
-</tr>
-<tr>
-<td>
-
-`fill-mode-both`
-
-</td>
-<td>
-
-```css
-animation-fill-mode: both;
-```
-
-</td>
-</tr>
-<tr>
-<td>
-
-`fill-mode-initial`
-
-</td>
-<td>
-
-```css
-animation-fill-mode: initial;
-```
-
-</td>
-</tr>
-<tr>
-<td>
-
-`fill-mode-(<custom-property>)`
-
-</td>
-<td>
-
-```css
-animation-fill-mode: var(<custom-property>);
-```
-
-</td>
-</tr>
-<tr>
-<td>
-
-`fill-mode-[<value>]`
-
-</td>
-<td>
-
-```css
-animation-fill-mode: <value>;
-```
-
-</td>
-</tr>
-</tbody>
-</table>
 
 <!-- Links -->
 

@@ -1,87 +1,26 @@
 # Animation Iteration Count
 
+Utilities for setting how many times an animation runs.
+
 ## `repeat-*`
 
-<table>
-<thead>
-<tr>
-<th>Class</th>
-<th>Styles</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>
+| Class                        | Styles                                               |
+| ---------------------------- | ---------------------------------------------------- |
+| `repeat-<number>`            | `animation-iteration-count: <number>;`               |
+| `repeat-infinite`            | `animation-iteration-count: infinite;`               |
+| `repeat-initial`             | `animation-iteration-count: initial;`                |
+| `repeat-(<custom-property>)` | `animation-iteration-count: var(<custom-property>);` |
+| `repeat-[<value>]`           | `animation-iteration-count: <value>;`                |
 
-`repeat-<number>`
+## Usage
 
-</td>
-<td>
+```html
+<!-- Spin in three times -->
+<div class="animate-in spin-in repeat-3">...</div>
 
-```css
-animation-iteration-count: <number>;
+<!-- Zoom in and out forever -->
+<div class="animate-in zoom-in-95 repeat-infinite direction-alternate">...</div>
 ```
-
-</td>
-</tr>
-<tr>
-<td>
-
-`repeat-infinite`
-
-</td>
-<td>
-
-```css
-animation-iteration-count: infinite;
-```
-
-</td>
-</tr>
-<tr>
-<td>
-
-`repeat-initial`
-
-</td>
-<td>
-
-```css
-animation-iteration-count: initial;
-```
-
-</td>
-</tr>
-<tr>
-<td>
-
-`repeat-(<custom-property>)`
-
-</td>
-<td>
-
-```css
-animation-iteration-count: var(<custom-property>);
-```
-
-</td>
-</tr>
-<tr>
-<td>
-
-`repeat-[<value>]`
-
-</td>
-<td>
-
-```css
-animation-iteration-count: <value>;
-```
-
-</td>
-</tr>
-</tbody>
-</table>
 
 <!-- Links -->
 

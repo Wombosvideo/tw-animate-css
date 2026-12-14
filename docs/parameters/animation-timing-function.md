@@ -4,123 +4,28 @@
 
 ## `ease-*`
 
-<table>
-<thead>
-<tr>
-<th>Class</th>
-<th>Styles</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>
-
-`ease-linear`
-
-</td>
-<td>
-
-```css
---tw-ease: linear;
-transition-timing-function: linear;
-```
-
-</td>
-</tr>
-<tr>
-<td>
-
-`ease-in`
-
-</td>
-<td>
-
-```css
---tw-ease: var(--ease-in); /* cubic-bezier(0.4, 0, 1, 1) */
-transition-timing-function: var(--ease-in);
-```
-
-</td>
-</tr>
-<tr>
-<td>
-
-`ease-out`
-
-</td>
-<td>
-
-```css
---tw-ease: var(--ease-out); /* cubic-bezier(0, 0, 0.2, 1) */
-transition-timing-function: var(--ease-out);
-```
-
-</td>
-</tr>
-<tr>
-<td>
-
-`ease-in-out`
-
-</td>
-<td>
-
-```css
---tw-ease: var(--ease-in-out); /* cubic-bezier(0.4, 0, 0.2, 1) */
-transition-timing-function: var(--ease-in-out);
-```
-
-</td>
-</tr>
-<tr>
-<td>
-
-`ease-initial`
-
-</td>
-<td>
-
-```css
---tw-ease: initial;
-```
-
-</td>
-</tr>
-<tr>
-<td>
-
-`ease-(<custom-property>)`
-
-</td>
-<td>
-
-```css
---tw-ease: var(<custom-property>);
-transition-timing-function: var(<custom-property>);
-```
-
-</td>
-</tr>
-<tr>
-<td>
-
-`ease-[<value>]`
-
-</td>
-<td>
-
-```css
---tw-ease: <value>;
-transition-timing-function: <value>;
-```
-
-</td>
-</tr>
-</tbody>
-</table>
+| Class                      | Styles                                                                                                                   |
+| -------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
+| `ease-linear`              | `--tw-ease: linear;`<br>`transition-timing-function: linear;`                                                            |
+| `ease-in`                  | `--tw-ease: var(--ease-in); /* cubic-bezier(0.4, 0, 1, 1) */`<br>`transition-timing-function: var(--ease-in);`           |
+| `ease-out`                 | `--tw-ease: var(--ease-out); /* cubic-bezier(0, 0, 0.2, 1) */`<br>`transition-timing-function: var(--ease-out);`         |
+| `ease-in-out`              | `--tw-ease: var(--ease-in-out); /* cubic-bezier(0.4, 0, 0.2, 1) */`<br>`transition-timing-function: var(--ease-in-out);` |
+| `ease-initial`             | `--tw-ease: initial;`                                                                                                    |
+| `ease-(<custom-property>)` | `--tw-ease: var(<custom-property>);`<br>`transition-timing-function: var(<custom-property>);`                            |
+| `ease-[<value>]`           | `--tw-ease: <value>;`<br>`transition-timing-function: <value>;`                                                          |
 
 > [!NOTE]
 > This utility is not defined in `tw-animate-css` and is included only for completeness. Check out the [Tailwind CSS documentation][TailwindCSS_Easing] to see the actual implementation.
+
+## Usage
+
+```html
+<!-- Start fast and slow down at the end -->
+<div class="animate-in slide-in-from-top-8 ease-out">...</div>
+
+<!-- Keep one speed all the way -->
+<div class="animate-in spin-in ease-linear">...</div>
+```
 
 <!-- Links -->
 

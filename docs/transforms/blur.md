@@ -7,141 +7,31 @@ While technically not a transform, blur can be used to unblur elements when they
 
 ## `blur-in-*`
 
-<table>
-<thead>
-<tr>
-<th>Class</th>
-<th>Styles</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>
-
-`blur-in`
-
-</td>
-<td>
-
-```css
---tw-enter-blur: 20px;
-```
-
-</td>
-</tr>
-<tr>
-<td>
-
-`blur-in-<number>`
-
-</td>
-<td>
-
-```css
---tw-enter-blur: calc(<number> * 1px);
-```
-
-</td>
-</tr>
-<tr>
-<td>
-
-`blur-in-(<custom-property>)`
-
-</td>
-<td>
-
-```css
---tw-enter-blur: var(<custom-property>);
-```
-
-</td>
-</tr>
-<tr>
-<td>
-
-`blur-in-[<value>]`
-
-</td>
-<td>
-
-```css
---tw-enter-blur: <value>;
-```
-
-</td>
-</tr>
-</tbody>
-</table>
+| Class                         | Styles                                     |
+| ----------------------------- | ------------------------------------------ |
+| `blur-in`                     | `--tw-enter-blur: 20px;`                   |
+| `blur-in-<number>`            | `--tw-enter-blur: calc(<number> * 1px);`   |
+| `blur-in-(<custom-property>)` | `--tw-enter-blur: var(<custom-property>);` |
+| `blur-in-[<value>]`           | `--tw-enter-blur: <value>;`                |
 
 ## `blur-out-*`
 
-<table>
-<thead>
-<tr>
-<th>Class</th>
-<th>Styles</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>
+| Class                          | Styles                                    |
+| ------------------------------ | ----------------------------------------- |
+| `blur-out`                     | `--tw-exit-blur: 20px;`                   |
+| `blur-out-<number>`            | `--tw-exit-blur: calc(<number> * 1px);`   |
+| `blur-out-(<custom-property>)` | `--tw-exit-blur: var(<custom-property>);` |
+| `blur-out-[<value>]`           | `--tw-exit-blur: <value>;`                |
 
-`blur-out`
+## Usage
 
-</td>
-<td>
+```html
+<!-- Unblur on enter -->
+<div class="animate-in blur-in">...</div>
 
-```css
---tw-exit-blur: 20px;
+<!-- Blur by 8px on exit -->
+<div class="animate-out blur-out-8">...</div>
 ```
-
-</td>
-</tr>
-<tr>
-<td>
-
-`blur-out-<number>`
-
-</td>
-<td>
-
-```css
---tw-exit-blur: calc(<number> * 1px);
-```
-
-</td>
-</tr>
-<tr>
-<td>
-
-`blur-out-(<custom-property>)`
-
-</td>
-<td>
-
-```css
---tw-exit-blur: var(<custom-property>);
-```
-
-</td>
-</tr>
-<tr>
-<td>
-
-`blur-out-[<value>]`
-
-</td>
-<td>
-
-```css
---tw-exit-blur: <value>;
-```
-
-</td>
-</tr>
-</tbody>
-</table>
 
 <!-- Links -->
 

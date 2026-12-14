@@ -40,10 +40,12 @@ This package is a replacement for [`tailwindcss-animate`][Original_Plugin_GitHub
    npm install -D tw-animate-css
    ```
 
-2. Add the following line to your `app.css` or `globals.css` file:
+2. Add the following line to your `app.css` or `globals.css` file, and remove the `@plugin "tailwindcss-animate";` line if it exists:
 
-   ```css
-   @import "tw-animate-css";
+   ```diff
+     @import "tailwindcss";
+   + @import "tw-animate-css";
+   - @plugin "tailwindcss-animate";
    ```
 
 3. Start using the animations!

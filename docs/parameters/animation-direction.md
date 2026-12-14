@@ -1,115 +1,25 @@
 # Animation Direction
 
+Utilities for setting whether an animation plays forwards, backwards or alternates between the two.
+
 ## `direction-*`
 
-<table>
-<thead>
-<tr>
-<th>Class</th>
-<th>Styles</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>
+| Class                           | Styles                                         |
+| ------------------------------- | ---------------------------------------------- |
+| `direction-normal`              | `animation-direction: normal;`                 |
+| `direction-reverse`             | `animation-direction: reverse;`                |
+| `direction-alternate`           | `animation-direction: alternate;`              |
+| `direction-alternate-reverse`   | `animation-direction: alternate-reverse;`      |
+| `direction-initial`             | `animation-direction: initial;`                |
+| `direction-(<custom-property>)` | `animation-direction: var(<custom-property>);` |
+| `direction-[<value>]`           | `animation-direction: <value>;`                |
 
-`direction-normal`
+## Usage
 
-</td>
-<td>
-
-```css
-animation-direction: normal;
+```html
+<!-- Zoom in, then back out, forever -->
+<div class="animate-in zoom-in-95 repeat-infinite direction-alternate">...</div>
 ```
-
-</td>
-</tr>
-<tr>
-<td>
-
-`direction-reverse`
-
-</td>
-<td>
-
-```css
-animation-direction: reverse;
-```
-
-</td>
-</tr>
-<tr>
-<td>
-
-`direction-alternate`
-
-</td>
-<td>
-
-```css
-animation-direction: alternate;
-```
-
-</td>
-</tr>
-<tr>
-<td>
-
-`direction-alternate-reverse`
-
-</td>
-<td>
-
-```css
-animation-direction: alternate-reverse;
-```
-
-</td>
-</tr>
-<tr>
-<td>
-
-`direction-initial`
-
-</td>
-<td>
-
-```css
-animation-direction: initial;
-```
-
-</td>
-</tr>
-<tr>
-<td>
-
-`direction-(<custom-property>)`
-
-</td>
-<td>
-
-```css
-animation-direction: var(<custom-property>);
-```
-
-</td>
-</tr>
-<tr>
-<td>
-
-`direction-[<value>]`
-
-</td>
-<td>
-
-```css
-animation-direction: <value>;
-```
-
-</td>
-</tr>
-</tbody>
-</table>
 
 <!-- Links -->
 

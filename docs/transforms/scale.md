@@ -13,141 +13,31 @@ Scale transforms can be used to zoom elements in and out.
 
 ## `zoom-in-*`
 
-<table>
-<thead>
-<tr>
-<th>Class</th>
-<th>Styles</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>
-
-`zoom-in`
-
-</td>
-<td>
-
-```css
---tw-enter-scale: 0;
-```
-
-</td>
-</tr>
-<tr>
-<td>
-
-`zoom-in-<number>`
-
-</td>
-<td>
-
-```css
---tw-enter-scale: <number>%;
-```
-
-</td>
-</tr>
-<tr>
-<td>
-
-`zoom-in-(<custom-property>)`
-
-</td>
-<td>
-
-```css
---tw-enter-scale: var(<custom-property>);
-```
-
-</td>
-</tr>
-<tr>
-<td>
-
-`zoom-in-[<value>]`
-
-</td>
-<td>
-
-```css
---tw-enter-scale: <value>;
-```
-
-</td>
-</tr>
-</tbody>
-</table>
+| Class                         | Styles                                      |
+| ----------------------------- | ------------------------------------------- |
+| `zoom-in`                     | `--tw-enter-scale: 0;`                      |
+| `zoom-in-<number>`            | `--tw-enter-scale: <number>%;`              |
+| `zoom-in-(<custom-property>)` | `--tw-enter-scale: var(<custom-property>);` |
+| `zoom-in-[<value>]`           | `--tw-enter-scale: <value>;`                |
 
 ## `zoom-out-*`
 
-<table>
-<thead>
-<tr>
-<th>Class</th>
-<th>Styles</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>
+| Class                          | Styles                                     |
+| ------------------------------ | ------------------------------------------ |
+| `zoom-out`                     | `--tw-exit-scale: 0;`                      |
+| `zoom-out-<number>`            | `--tw-exit-scale: <number>%;`              |
+| `zoom-out-(<custom-property>)` | `--tw-exit-scale: var(<custom-property>);` |
+| `zoom-out-[<value>]`           | `--tw-exit-scale: <value>;`                |
 
-`zoom-out`
+## Usage
 
-</td>
-<td>
+```html
+<!-- Zoom in from 95% -->
+<div class="animate-in zoom-in-95">...</div>
 
-```css
---tw-exit-scale: 0;
+<!-- Zoom out to 75% -->
+<div class="animate-out zoom-out-75">...</div>
 ```
-
-</td>
-</tr>
-<tr>
-<td>
-
-`zoom-out-<number>`
-
-</td>
-<td>
-
-```css
---tw-exit-scale: <number>%;
-```
-
-</td>
-</tr>
-<tr>
-<td>
-
-`zoom-out-(<custom-property>)`
-
-</td>
-<td>
-
-```css
---tw-exit-scale: var(<custom-property>);
-```
-
-</td>
-</tr>
-<tr>
-<td>
-
-`zoom-out-[<value>]`
-
-</td>
-<td>
-
-```css
---tw-exit-scale: <value>;
-```
-
-</td>
-</tr>
-</tbody>
-</table>
 
 <!-- Links -->
 
