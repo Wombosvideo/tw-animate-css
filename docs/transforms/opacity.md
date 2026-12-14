@@ -57,7 +57,6 @@ While technically not a transform, opacity can be used to fade elements in and o
 
 </td>
 </tr>
-</tr>
 <tr>
 <td>
 
@@ -126,7 +125,6 @@ While technically not a transform, opacity can be used to fade elements in and o
 ```
 
 </td>
-</tr>
 </tr>
 <tr>
 <td>

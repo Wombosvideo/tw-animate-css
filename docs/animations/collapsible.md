@@ -1,5 +1,7 @@
 # Collapsible Animations
 
+Both animations read the same variables as [`animate-in` and `animate-out`](./in-out.md): `ease-*` changes their timing function (`ease-out` by default), and the [parameter classes](../parameters/README.md) set their duration (200ms by default), delay, iteration count, direction and fill mode.
+
 ## `animate-collapsible-down`
 
 Animation for opening a collapsible. This animation slides the collapsible content down until it reaches its full height.
@@ -24,7 +26,9 @@ Animation for opening a collapsible. This animation slides the collapsible conte
 <td>
 
 ```css
-animation: collapsible-down var(--tw-duration, 200ms) ease-out;
+animation: collapsible-down var(--tw-animation-duration, var(--tw-duration, 200ms))
+  var(--tw-ease, ease-out) var(--tw-animation-delay, 0s) var(--tw-animation-iteration-count, 1)
+  var(--tw-animation-direction, normal) var(--tw-animation-fill-mode, none);
 
 @keyframes collapsible-down {
   from {
@@ -74,7 +78,9 @@ Animation for closing a collapsible. This animation slides the collapsible conte
 <td>
 
 ```css
-animation: collapsible-up var(--tw-duration, 200ms) ease-out;
+animation: collapsible-up var(--tw-animation-duration, var(--tw-duration, 200ms))
+  var(--tw-ease, ease-out) var(--tw-animation-delay, 0s) var(--tw-animation-iteration-count, 1)
+  var(--tw-animation-direction, normal) var(--tw-animation-fill-mode, none);
 
 @keyframes collapsible-up {
   from {

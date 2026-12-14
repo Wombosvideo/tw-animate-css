@@ -8,7 +8,7 @@ While technically not a transform, a box shadow can be animated when an element 
 > [!NOTE]
 > Each class sets the element's whole `animation`, so it cannot be combined with another class that sets `animation`.
 
-Every class below sets the animation's timing from the same parameters as `animate-in` and `animate-out` ([`duration-*`][Docs_Duration], [`ease-*`][Docs_Ease], [`delay-*`][Docs_Delay], [`repeat-*`][Docs_Repeat], [`direction-*`][Docs_Direction] and [`fill-mode-*`][Docs_Fill_Mode]), written `<timing>` below:
+Every class below sets the animation's timing from the same parameters as `animate-in` and `animate-out` ([`animation-duration-*`][Docs_Duration] or [`duration-*`][Docs_Duration], [`ease-*`][Docs_Ease], [`animation-delay-*`][Docs_Delay] or [`delay-*`][Docs_Delay], [`repeat-*`][Docs_Repeat], [`direction-*`][Docs_Direction] and [`fill-mode-*`][Docs_Fill_Mode]), written `<timing>` below:
 
 ```css
 <timing>: var(--tw-animation-duration, var(--tw-duration, 150ms)) var(--tw-ease, ease)

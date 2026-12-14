@@ -1,5 +1,7 @@
 # Animation Timing Function
 
+`ease-*` is Tailwind's own utility. It sets `--tw-ease`, which the tw-animate-css animations (`animate-in`, `animate-out`, accordion, collapsible and the shadow classes) read as their timing function, and Tailwind's `transition-timing-function`. It sets no `animation-timing-function`, so it changes no other animation. `ease-initial` sets only `--tw-ease: initial`, which brings back each animation's default.
+
 ## `ease-*`
 
 <table>
@@ -19,7 +21,8 @@
 <td>
 
 ```css
-animation-timing-function: linear;
+--tw-ease: linear;
+transition-timing-function: linear;
 ```
 
 </td>
@@ -33,7 +36,8 @@ animation-timing-function: linear;
 <td>
 
 ```css
-animation-timing-function: var(--ease-in); /* cubic-bezier(0.4, 0, 1, 1) */
+--tw-ease: var(--ease-in); /* cubic-bezier(0.4, 0, 1, 1) */
+transition-timing-function: var(--ease-in);
 ```
 
 </td>
@@ -47,7 +51,8 @@ animation-timing-function: var(--ease-in); /* cubic-bezier(0.4, 0, 1, 1) */
 <td>
 
 ```css
-animation-timing-function: var(--ease-out); /* cubic-bezier(0, 0, 0.2, 1) */
+--tw-ease: var(--ease-out); /* cubic-bezier(0, 0, 0.2, 1) */
+transition-timing-function: var(--ease-out);
 ```
 
 </td>
@@ -61,7 +66,8 @@ animation-timing-function: var(--ease-out); /* cubic-bezier(0, 0, 0.2, 1) */
 <td>
 
 ```css
-animation-timing-function: var(--ease-in-out); /* cubic-bezier(0.4, 0, 0.2, 1) */
+--tw-ease: var(--ease-in-out); /* cubic-bezier(0.4, 0, 0.2, 1) */
+transition-timing-function: var(--ease-in-out);
 ```
 
 </td>
@@ -75,7 +81,7 @@ animation-timing-function: var(--ease-in-out); /* cubic-bezier(0.4, 0, 0.2, 1) *
 <td>
 
 ```css
-animation-timing-function: initial;
+--tw-ease: initial;
 ```
 
 </td>
@@ -89,7 +95,8 @@ animation-timing-function: initial;
 <td>
 
 ```css
-animation-timing-function: var(<custom-property>);
+--tw-ease: var(<custom-property>);
+transition-timing-function: var(<custom-property>);
 ```
 
 </td>
@@ -103,7 +110,8 @@ animation-timing-function: var(<custom-property>);
 <td>
 
 ```css
-animation-timing-function: <value>;
+--tw-ease: <value>;
+transition-timing-function: <value>;
 ```
 
 </td>
@@ -112,7 +120,7 @@ animation-timing-function: <value>;
 </table>
 
 > [!NOTE]
-> This utility is not defined in `tw-animate-css` and is included only for completeness. It uses the `--tw-ease` variable to apply the timing function. Check out the [Tailwind CSS documentation][TailwindCSS_Easing] to see the actual implementation.
+> This utility is not defined in `tw-animate-css` and is included only for completeness. Check out the [Tailwind CSS documentation][TailwindCSS_Easing] to see the actual implementation.
 
 <!-- Links -->
 

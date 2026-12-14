@@ -1,5 +1,7 @@
 # Accordion Animations
 
+Both animations read the same variables as [`animate-in` and `animate-out`](./in-out.md): `ease-*` changes their timing function (`ease-out` by default), and the [parameter classes](../parameters/README.md) set their duration (200ms by default), delay, iteration count, direction and fill mode.
+
 ## `animate-accordion-down`
 
 Animation for opening an accordion. This animation slides the accordion content down until it reaches its full height.
@@ -24,7 +26,9 @@ Animation for opening an accordion. This animation slides the accordion content 
 <td>
 
 ```css
-animation: accordion-down var(--tw-duration, 200ms) ease-out;
+animation: accordion-down var(--tw-animation-duration, var(--tw-duration, 200ms))
+  var(--tw-ease, ease-out) var(--tw-animation-delay, 0s) var(--tw-animation-iteration-count, 1)
+  var(--tw-animation-direction, normal) var(--tw-animation-fill-mode, none);
 
 @keyframes accordion-down {
   from {
@@ -77,7 +81,9 @@ Animation for closing an accordion. This animation slides the accordion content 
 <td>
 
 ```css
-animation: accordion-up var(--tw-duration, 200ms) ease-out;
+animation: accordion-up var(--tw-animation-duration, var(--tw-duration, 200ms))
+  var(--tw-ease, ease-out) var(--tw-animation-delay, 0s) var(--tw-animation-iteration-count, 1)
+  var(--tw-animation-direction, normal) var(--tw-animation-fill-mode, none);
 
 @keyframes accordion-up {
   from {

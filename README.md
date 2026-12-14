@@ -128,9 +128,11 @@ To customize the animation parameters, use the following classes:
 
 | Class                             | Description                                                                                                                                              |
 | --------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [`duration-*`][Docs_Duration]     | Sets [`animation-duration`][MDN_Duration]. Uses `--tw-duration`, see [Tailwind CSS docs][TailwindCSS_Duration]. Defaults to `duration-150`.              |
-| [`ease-*`][Docs_Ease]             | Sets [`animation-timing-function`][MDN_Ease]. Uses `--tw-ease`, see [Tailwind CSS docs][TailwindCSS_Easing]. Defaults to `ease-[ease]`.                  |
+| [`duration-*`][Docs_Duration]     | Sets `--tw-duration`, which the animations read as their [`animation-duration`][MDN_Duration], and Tailwind's `transition-duration`, see [Tailwind CSS docs][TailwindCSS_Duration]. Defaults to `duration-150`. |
+| [`animation-duration-*`][Docs_Duration] | Sets [`animation-duration`][MDN_Duration] alone. Possible values: Any `<number>`, `initial`, or any other `[<value>]`.                                   |
+| [`ease-*`][Docs_Ease]             | Sets `--tw-ease`, which the animations read as their [`animation-timing-function`][MDN_Ease], and Tailwind's `transition-timing-function`, see [Tailwind CSS docs][TailwindCSS_Easing]. Defaults to `ease-[ease]`. |
 | [`delay-*`][Docs_Delay]           | Sets [`animation-delay`][MDN_Delay]. Possible values: Any `<number>`, `initial`, or any other `[<value>]`.                                               |
+| [`animation-delay-*`][Docs_Delay] | Sets [`animation-delay`][MDN_Delay] alone. Possible values: Any `<number>`, `initial`, or any other `[<value>]`.                                         |
 | [`repeat-*`][Docs_Repeat]         | Sets [`animation-iteration-count`][MDN_Repeat]. Possible values: Any `<number>`, `infinite`, `initial` or any other `[<value>]`.                         |
 | [`direction-*`][Docs_Direction]   | Sets [`animation-direction`][MDN_Direction]. Possible values: `normal`, `reverse`, `alternate`, `alternate-reverse`, `initial` or any other `[<value>]`. |
 | [`fill-mode-*`][Docs_Fill_Mode]   | Sets [`animation-fill-mode`][MDN_Fill_Mode]. Possible values: `none`, `forwards`, `backwards`, `both`, `initial` or any other `[<value>]`.               |
@@ -147,9 +149,9 @@ To customize the animation parameters, use the following classes:
 | [`fade-<io>`][Docs_Fade]      | Fades the element in from or out to `opacity: 0`.                                                                                                                                                                  |
 | [`fade-<io>-*`][Docs_Fade]    | Fades the element in from or out to the specified value. Possible values: Any `<number>` (percentage) or any other `[<value>]`.                                                                                    |
 | [`zoom-<io>`][Docs_Zoom]      | Zooms the element in from or out to `scale3D(0,0,0)`.                                                                                                                                                              |
-| [`zoom-<io>-*`][Docs_Zoom]    | Zooms the element in from or out to the specified value. Possible values: Any `<number>` (percentage) or any other `[<value>]`.                                                                                    |
-| [`spin-<io>`][Docs_Spin]      | Spins the element in from or out to `rotate(30deg)`.                                                                                                                                                               |
-| [`spin-<io>-*`][Docs_Spin]    | Spins the element in from or out to the specified value. Possible values: Any `<number>` (degrees) or any other `[<value>]`.                                                                                       |
+| [`zoom-<io>-*`][Docs_Zoom]    | Zooms the element in from or out to the specified value. Possible values: Any `<number>` (percentage) or any other `[<value>]`. A `-` prefix negates it, such as `-zoom-in-50`.                                    |
+| [`spin-<io>`][Docs_Spin]      | Spins the element in from or out to `rotate(30deg)`. A `-` prefix negates it, such as `-spin-in`.                                                                                                                  |
+| [`spin-<io>-*`][Docs_Spin]    | Spins the element in from or out to the specified value. Possible values: Any `<number>` (degrees) or any other `[<value>]`. A `-` prefix negates it, such as `-spin-in-90`.                                       |
 | [`slide-<dir>`][Docs_Slide]   | Slides the element in from or out to the specified direction (`100%`).                                                                                                                                             |
 | [`slide-<dir>-*`][Docs_Slide] | Slides the element in from or out to the specified value. Possible values: a multiple of 5 from `0` to `100`, a fraction or `full` (percentage), any other whole number (spacing steps), or any other `[<value>]`. |
 | [`shadow-<io>`][Docs_Shadow] | Animates the element's box shadow in from or out to none (`0 0 #0000`), and runs the enter or exit animation itself. |
@@ -165,13 +167,13 @@ To customize the animation parameters, use the following classes:
 | [`animate-collapsible-up`][Docs_Collapsible]   | Collapsible up animation. Requires `--radix-collapsible-content-height` or one of the [other collapsible content height variables][Docs_Collapsible_Content_Height] to be set to the content's height.   |
 | [`animate-caret-blink`][Docs_Caret]            | Blinking animation for caret/cursor.                                                                                                                                                                     |
 
-If you don't use some of the above animations, they are not included in your final CSS file. See [What Ends Up in Your CSS](#what-ends-up-in-your-css).
+An animation you don't use writes none of its own CSS. A small fixed part of the package is written on every page, see [What Ends Up in Your CSS](#what-ends-up-in-your-css).
 
 ## What Ends Up in Your CSS
 
 Tailwind CSS v4 writes a utility's CSS only when its class appears in the files it scans. Every `@utility` in tw-animate-css, `animation-delay-*`, `shadow-in-*` and `shadow-out-*` included, compiles to nothing until a class uses it, and an `@keyframes` rule is written only when a class that runs it is used.
 
-One part is written whatever classes you use: the 17 `@property` rules that stop the `--tw-animation-*`, `--tw-enter-*` and `--tw-exit-*` variables from inheriting (every one but `--tw-enter-shadow` and `--tw-exit-shadow`, which have none), and the fallback block Tailwind CSS adds to set their initial values in browsers without `@property`. Together they add 1,925 bytes to a minified build (2,368 unminified).
+One part is written whatever classes you use: the 17 `@property` rules that stop the `--tw-animation-*`, `--tw-enter-*` and `--tw-exit-*` variables from inheriting (every one but `--tw-enter-shadow` and `--tw-exit-shadow`, which have none), and the fallback block Tailwind CSS adds to set their initial values in browsers without `@property`. The first row of the table below gives their size.
 
 The package's own file grows with each utility, but Tailwind CSS reads it at build time, and only the compiled CSS reaches the browser.
 
@@ -179,7 +181,7 @@ Measured with Tailwind CSS v4.3.5 and the default import:
 
 | What the page uses                                       | Minified CSS added                                                |
 | -------------------------------------------------------- | ----------------------------------------------------------------- |
-| None of the package's classes                            | 1,925 B: the `@property` rules and their fallback block           |
+| None of the package's classes                            | 1,925 B (2,368 B unminified): the `@property` rules and their fallback block |
 | `animation-delay-500`, beside other animation classes    | 66 B: its rule only                                               |
 | `shadow-in`, beside `animate-in`                         | 555 B: its rule and `@keyframes enter-shadow`                     |
 | `shadow-in`, beside animation classes but `animate-in`   | 847 B: its rule, `@keyframes enter` and `@keyframes enter-shadow` |

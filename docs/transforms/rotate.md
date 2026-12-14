@@ -8,6 +8,9 @@ Rotate transforms can be used to spin elements in and out with a rotation animat
 > [!WARNING]
 > In older browsers (Safari before 16.4, Firefox before 128), a spin class with a value that is not an angle, such as `spin-in-[2rem]` or the v3 shorthand `spin-in-[--x]`, can drop a slide or zoom on the same element.
 
+> [!NOTE]
+> A `-` in front of a class negates it: `-spin-in` and `-spin-out` set `-30deg`, `-spin-in-90` sets `--tw-enter-rotate: calc(90 * -1deg)`, and `-spin-out-[45deg]` and `-spin-out-(--my-angle)` work the same way.
+
 ## `spin-in-*`
 
 <table>

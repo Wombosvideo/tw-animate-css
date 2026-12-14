@@ -57,7 +57,6 @@ While technically not a transform, blur can be used to unblur elements when they
 
 </td>
 </tr>
-</tr>
 <tr>
 <td>
 
@@ -126,7 +125,6 @@ While technically not a transform, blur can be used to unblur elements when they
 ```
 
 </td>
-</tr>
 </tr>
 <tr>
 <td>
