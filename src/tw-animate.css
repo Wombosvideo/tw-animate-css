@@ -48,13 +48,13 @@
 }
 
 @property --tw-enter-rotate {
-  syntax: "*";
+  syntax: "<angle>";
   inherits: false;
-  initial-value: 0;
+  initial-value: 0deg;
 }
 
 @property --tw-enter-scale {
-  syntax: "*";
+  syntax: "<number> | <percentage>";
   inherits: false;
   initial-value: 1;
 }
@@ -83,13 +83,13 @@
 }
 
 @property --tw-exit-rotate {
-  syntax: "*";
+  syntax: "<angle>";
   inherits: false;
-  initial-value: 0;
+  initial-value: 0deg;
 }
 
 @property --tw-exit-scale {
-  syntax: "*";
+  syntax: "<number> | <percentage>";
   inherits: false;
   initial-value: 1;
 }
@@ -182,6 +182,18 @@
         scale3d(var(--tw-exit-scale, 1), var(--tw-exit-scale, 1), var(--tw-exit-scale, 1))
         rotate(var(--tw-exit-rotate, 0));
       filter: blur(var(--tw-exit-blur));
+    }
+  }
+
+  @keyframes enter-shadow {
+    from {
+      box-shadow: var(--tw-enter-shadow);
+    }
+  }
+
+  @keyframes exit-shadow {
+    to {
+      box-shadow: var(--tw-exit-shadow);
     }
   }
 
@@ -301,6 +313,13 @@
   animation-duration: --value(--animation-duration-*, [duration], "initial", [*]);
 }
 
+@utility animation-delay-* {
+  --tw-animation-delay: calc(--value(number) * 1ms);
+  --tw-animation-delay: --value(--animation-delay-*, [duration], "initial", [*]);
+  animation-delay: calc(--value(number) * 1ms);
+  animation-delay: --value(--animation-delay-*, [duration], "initial", [*]);
+}
+
 @utility delay-* {
   animation-delay: calc(--value(number) * 1ms);
   animation-delay: --value(--animation-delay-*, [duration], "initial", [*]);
@@ -347,6 +366,53 @@
 @utility blur-out-* {
   --tw-exit-blur: calc(--value(number) * 1px);
   --tw-exit-blur: --value(--blur-*, [*]);
+}
+
+/* Opt-in: enter or exit plus a shadow animation on the same timing, so an app that never uses it compiles as before */
+@utility shadow-in {
+  --tw-sort: cursor;
+  --tw-enter-shadow: 0 0 #0000;
+  animation:
+    enter var(--tw-animation-duration, var(--tw-duration, 150ms)) var(--tw-ease, ease)
+      var(--tw-animation-delay, 0s) var(--tw-animation-iteration-count, 1)
+      var(--tw-animation-direction, normal) var(--tw-animation-fill-mode, none),
+    enter-shadow var(--tw-animation-duration, var(--tw-duration, 150ms)) var(--tw-ease, ease)
+      var(--tw-animation-delay, 0s) var(--tw-animation-iteration-count, 1)
+      var(--tw-animation-direction, normal) var(--tw-animation-fill-mode, none);
+}
+@utility shadow-in-* {
+  --tw-sort: cursor;
+  --tw-enter-shadow: --value(--shadow-*, [*]);
+  animation:
+    enter var(--tw-animation-duration, var(--tw-duration, 150ms)) var(--tw-ease, ease)
+      var(--tw-animation-delay, 0s) var(--tw-animation-iteration-count, 1)
+      var(--tw-animation-direction, normal) var(--tw-animation-fill-mode, none),
+    enter-shadow var(--tw-animation-duration, var(--tw-duration, 150ms)) var(--tw-ease, ease)
+      var(--tw-animation-delay, 0s) var(--tw-animation-iteration-count, 1)
+      var(--tw-animation-direction, normal) var(--tw-animation-fill-mode, none);
+}
+
+@utility shadow-out {
+  --tw-sort: cursor;
+  --tw-exit-shadow: 0 0 #0000;
+  animation:
+    exit var(--tw-animation-duration, var(--tw-duration, 150ms)) var(--tw-ease, ease)
+      var(--tw-animation-delay, 0s) var(--tw-animation-iteration-count, 1)
+      var(--tw-animation-direction, normal) var(--tw-animation-fill-mode, none),
+    exit-shadow var(--tw-animation-duration, var(--tw-duration, 150ms)) var(--tw-ease, ease)
+      var(--tw-animation-delay, 0s) var(--tw-animation-iteration-count, 1)
+      var(--tw-animation-direction, normal) var(--tw-animation-fill-mode, none);
+}
+@utility shadow-out-* {
+  --tw-sort: cursor;
+  --tw-exit-shadow: --value(--shadow-*, [*]);
+  animation:
+    exit var(--tw-animation-duration, var(--tw-duration, 150ms)) var(--tw-ease, ease)
+      var(--tw-animation-delay, 0s) var(--tw-animation-iteration-count, 1)
+      var(--tw-animation-direction, normal) var(--tw-animation-fill-mode, none),
+    exit-shadow var(--tw-animation-duration, var(--tw-duration, 150ms)) var(--tw-ease, ease)
+      var(--tw-animation-delay, 0s) var(--tw-animation-iteration-count, 1)
+      var(--tw-animation-direction, normal) var(--tw-animation-fill-mode, none);
 }
 
 @utility fade-in {
