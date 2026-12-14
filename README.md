@@ -21,11 +21,27 @@ This package is a replacement for [`tailwindcss-animate`][Original_Plugin_GitHub
   - [Manual Download](#manual-download)
   - [Tailwind CSS Prefix](#tailwind-css-prefix)
 - [Usage](#usage)
-  - [Enter/Exit Animations](#enterexit-animations)
-    - [Base Classes](#base-classes)
-    - [Parameter Classes](#parameter-classes)
-    - [Transform Classes](#transform-classes)
+  - [Enter and Exit Animations](#enter-and-exit-animations)
+    - [Adding enter animations](#adding-enter-animations)
+    - [Adding exit animations](#adding-exit-animations)
+    - [Changing the starting or ending opacity](#changing-the-starting-or-ending-opacity)
+    - [Changing the starting or ending scale](#changing-the-starting-or-ending-scale)
+    - [Changing the starting or ending rotation](#changing-the-starting-or-ending-rotation)
+    - [Changing the starting or ending position](#changing-the-starting-or-ending-position)
+    - [Changing the starting or ending blur](#changing-the-starting-or-ending-blur)
+    - [Animating the box shadow](#animating-the-box-shadow)
+  - [Animation Parameters](#animation-parameters)
+    - [Changing animation duration](#changing-animation-duration)
+    - [Changing animation timing function](#changing-animation-timing-function)
+    - [Changing animation delay](#changing-animation-delay)
+    - [Changing animation iteration count](#changing-animation-iteration-count)
+    - [Changing animation direction](#changing-animation-direction)
+    - [Changing animation fill mode](#changing-animation-fill-mode)
+    - [Changing animation play state](#changing-animation-play-state)
   - [Ready-to-Use Animations](#ready-to-use-animations)
+    - [Animating an accordion](#animating-an-accordion)
+    - [Animating a collapsible](#animating-a-collapsible)
+    - [Animating a caret](#animating-a-caret)
 - [What Ends Up in Your CSS](#what-ends-up-in-your-css)
 - [Examples](#examples)
 - [Notes on Compatibility](#notes-on-compatibility)
@@ -110,70 +126,218 @@ Then use the classes with your prefix, for example `tw:animate-in tw:fade-in tw:
 
 ## Usage
 
-### Enter/Exit Animations
+### Enter and Exit Animations
 
-To keep the README concise, I'll define a few variables:
+#### Adding enter animations
 
-- `<io>`: Specify the type of animation. This can be `in` for enter or `out` for exit animations.
-- `<dir>`: Specify the direction of the slide. This can be `in-from-top`, `in-from-bottom`, `in-from-left`, `in-from-right`, `in-from-start`, `in-from-end`, `out-to-top`, `out-to-bottom`, `out-to-left`, `out-to-right`, `out-to-start`, or `out-to-end`.
-- `*`: Specify a value to apply. See list of possible values.
+Use the `animate-in` utility to give an element an enter animation, together with one or more of the [`fade-in`][Docs_Fade], [`zoom-in`][Docs_Zoom], [`spin-in`][Docs_Spin], [`slide-in-from-*`][Docs_Slide], [`blur-in`][Docs_Blur] and [`shadow-in`][Docs_Shadow] utilities.
 
-#### Base Classes
+```html
+<div class="animate-in fade-in">...</div>
+<div class="animate-in zoom-in-95">...</div>
+<div class="animate-in fade-in slide-in-from-top-8">...</div>
+```
 
-> Every enter or exit animation needs its base class.
+Learn more in the [enter and exit animations][Docs_IO] documentation.
 
-| Class                     | What it does                     | Values      |
-| ------------------------- | -------------------------------- | ----------- |
-| [`animate-<io>`][Docs_IO] | runs the enter or exit animation | `in`, `out` |
+#### Adding exit animations
 
-#### Parameter Classes
+Use the `animate-out` utility to give an element an exit animation, together with one or more of the [`fade-out`][Docs_Fade], [`zoom-out`][Docs_Zoom], [`spin-out`][Docs_Spin], [`slide-out-to-*`][Docs_Slide], [`blur-out`][Docs_Blur] and [`shadow-out`][Docs_Shadow] utilities.
 
-> Customize the animation's duration, easing, delay, repeat, direction, fill mode and play state.
+```html
+<div class="animate-out fade-out">...</div>
+<div class="animate-out zoom-out-95">...</div>
+<div class="animate-out fade-out slide-out-to-bottom-8">...</div>
+```
 
-| Class                                   | What it does                                               | Values                                                                         |
-| --------------------------------------- | ---------------------------------------------------------- | ------------------------------------------------------------------------------ |
-| [`duration-*`][Docs_Duration]           | sets the animation and transition duration[^duration]      | `<number>`, `initial`, `(<custom-property>)`, `[<value>]`                      |
-| [`animation-duration-*`][Docs_Duration] | sets [`animation-duration`][MDN_Duration] alone            | `<number>`, `initial`, `[<value>]`                                             |
-| [`ease-*`][Docs_Ease]                   | sets the animation and transition easing[^ease]            | `linear`, `in`, `out`, `in-out`, `initial`, `(<custom-property>)`, `[<value>]` |
-| [`delay-*`][Docs_Delay]                 | sets [`animation-delay`][MDN_Delay]                        | `<number>`, `initial`, `[<value>]`                                             |
-| [`animation-delay-*`][Docs_Delay]       | sets [`animation-delay`][MDN_Delay] alone                  | `<number>`, `initial`, `[<value>]`                                             |
-| [`repeat-*`][Docs_Repeat]               | sets [`animation-iteration-count`][MDN_Repeat]             | `<number>`, `infinite`, `initial`, `[<value>]`                                 |
-| [`direction-*`][Docs_Direction]         | sets [`animation-direction`][MDN_Direction]                | `normal`, `reverse`, `alternate`, `alternate-reverse`, `initial`, `[<value>]`  |
-| [`fill-mode-*`][Docs_Fill_Mode]         | sets [`animation-fill-mode`][MDN_Fill_Mode]                | `none`, `forwards`, `backwards`, `both`, `initial`, `[<value>]`                |
-| [`running`][Docs_Running]               | sets [`animation-play-state`][MDN_Play_State] to `running` | -                                                                              |
-| [`paused`][Docs_Paused]                 | sets [`animation-play-state`][MDN_Play_State] to `paused`  | -                                                                              |
-| [`play-state-*`][Docs_Play_State]       | sets [`animation-play-state`][MDN_Play_State]              | `initial`, `[<value>]`                                                         |
+Learn more in the [enter and exit animations][Docs_IO] documentation.
 
-#### Transform Classes
+#### Changing the starting or ending opacity
 
-> Set where an enter animation starts and where an exit animation ends.
+Use the `fade-in-{amount}` and `fade-out-{amount}` utilities to set the opacity an element enters from or exits to.
 
-| Class                          | What it does                                               | Values                                              |
-| ------------------------------ | ---------------------------------------------------------- | --------------------------------------------------- |
-| [`blur-<io>`][Docs_Blur]       | blurs in from or out to `20px`                             | -                                                   |
-| [`blur-<io>-*`][Docs_Blur]     | blurs in from or out to a value                            | `<number>` (px), `(<custom-property>)`, `[<value>]` |
-| [`fade-<io>`][Docs_Fade]       | fades in from or out to `opacity: 0`                       | -                                                   |
-| [`fade-<io>-*`][Docs_Fade]     | fades in from or out to a value                            | `<number>` (%), `[<value>]`                         |
-| [`zoom-<io>`][Docs_Zoom]       | zooms in from or out to `scale3D(0,0,0)`                   | -                                                   |
-| [`zoom-<io>-*`][Docs_Zoom]     | zooms in from or out to a value[^negate]                   | `<number>` (%), `[<value>]`                         |
-| [`spin-<io>`][Docs_Spin]       | spins in from or out to `rotate(30deg)`[^negate]           | -                                                   |
-| [`spin-<io>-*`][Docs_Spin]     | spins in from or out to a value[^negate]                   | `<number>` (deg), `[<value>]`                       |
-| [`slide-<dir>`][Docs_Slide]    | slides in from or out to a side (`100%`)                   | -                                                   |
-| [`slide-<dir>-*`][Docs_Slide]  | slides in from or out to a value                           | `<number>`, a fraction, `full`, `[<value>]`[^slide] |
-| [`shadow-<io>`][Docs_Shadow]   | animates the box shadow in from or out to none[^shadow]    | -                                                   |
-| [`shadow-<io>-*`][Docs_Shadow] | animates the box shadow in from or out to a value[^shadow] | a theme key, `(<custom-property>)`, `[<value>]`     |
+```html
+<div class="animate-in fade-in">...</div>
+<div class="animate-in fade-in-50">...</div>
+<div class="animate-out fade-out-25">...</div>
+```
+
+Learn more in the [opacity][Docs_Fade] documentation.
+
+#### Changing the starting or ending scale
+
+Use the `zoom-in-{amount}` and `zoom-out-{amount}` utilities to set the scale an element enters from or exits to.
+
+```html
+<div class="animate-in zoom-in">...</div>
+<div class="animate-in zoom-in-95">...</div>
+<div class="animate-out zoom-out-75">...</div>
+```
+
+Learn more in the [scale][Docs_Zoom] documentation.
+
+#### Changing the starting or ending rotation
+
+Use the `spin-in-{amount}` and `spin-out-{amount}` utilities to set the rotation an element enters from or exits to.
+
+```html
+<div class="animate-in spin-in">...</div>
+<div class="animate-in spin-in-90">...</div>
+<div class="animate-out -spin-out-45">...</div>
+```
+
+Learn more in the [rotate][Docs_Spin] documentation.
+
+#### Changing the starting or ending position
+
+Use the `slide-in-from-{side}-{amount}` and `slide-out-to-{side}-{amount}` utilities to set where an element enters from or exits to, where `{side}` is `top`, `bottom`, `left`, `right`, `start` or `end`.
+
+```html
+<div class="animate-in slide-in-from-top">...</div>
+<div class="animate-in slide-in-from-left-8">...</div>
+<div class="animate-out slide-out-to-end-1/2">...</div>
+```
+
+Learn more in the [translate][Docs_Slide] documentation.
+
+#### Changing the starting or ending blur
+
+Use the `blur-in-{amount}` and `blur-out-{amount}` utilities to set the blur an element enters from or exits to.
+
+```html
+<div class="animate-in blur-in">...</div>
+<div class="animate-out blur-out-8">...</div>
+```
+
+Learn more in the [blur][Docs_Blur] documentation.
+
+#### Animating the box shadow
+
+Use the `shadow-in-{size}` and `shadow-out-{size}` utilities to animate an element's box shadow as it enters or exits.
+
+```html
+<div class="data-[state=open]:shadow-in data-[state=closed]:shadow-out shadow-lg">...</div>
+```
+
+Learn more in the [shadow][Docs_Shadow] documentation.
+
+### Animation Parameters
+
+#### Changing animation duration
+
+Use the `animation-duration-{amount}` utilities to control an element's [`animation-duration`][MDN_Duration].
+
+```html
+<div class="animate-in fade-in animation-duration-300">...</div>
+<div class="animate-in fade-in animation-duration-700">...</div>
+```
+
+Learn more in the [animation duration][Docs_Duration] documentation.
+
+#### Changing animation timing function
+
+Use the `ease-{keyword}` utilities to set the [timing function][MDN_Ease] the enter, exit, accordion, collapsible and shadow animations read.
+
+```html
+<div class="animate-in fade-in ease-linear">...</div>
+<div class="animate-in fade-in ease-out">...</div>
+<div class="animate-in fade-in ease-in-out">...</div>
+```
+
+Learn more in the [animation timing function][Docs_Ease] documentation.
+
+#### Changing animation delay
+
+Use the `animation-delay-{amount}` utilities to control an element's [`animation-delay`][MDN_Delay].
+
+```html
+<div class="animate-in fade-in fill-mode-both animation-delay-150">...</div>
+<div class="animate-in fade-in fill-mode-both animation-delay-300">...</div>
+<div class="animate-in fade-in fill-mode-both animation-delay-700">...</div>
+```
+
+Learn more in the [animation delay][Docs_Delay] documentation.
+
+#### Changing animation iteration count
+
+Use the `repeat-{amount}` utilities to control an element's [`animation-iteration-count`][MDN_Repeat].
+
+```html
+<div class="animate-in spin-in repeat-1">...</div>
+<div class="animate-in spin-in repeat-3">...</div>
+<div class="animate-in spin-in repeat-infinite">...</div>
+```
+
+Learn more in the [animation iteration count][Docs_Repeat] documentation.
+
+#### Changing animation direction
+
+Use the `direction-{keyword}` utilities to control an element's [`animation-direction`][MDN_Direction].
+
+```html
+<div class="animate-in zoom-in-95 repeat-infinite direction-alternate">...</div>
+<div class="animate-in zoom-in-95 repeat-infinite direction-alternate-reverse">...</div>
+```
+
+Learn more in the [animation direction][Docs_Direction] documentation.
+
+#### Changing animation fill mode
+
+Use the `fill-mode-{keyword}` utilities to control an element's [`animation-fill-mode`][MDN_Fill_Mode].
+
+```html
+<div class="animate-out fade-out fill-mode-forwards">...</div>
+<div class="animate-in fade-in fill-mode-both animation-delay-500">...</div>
+```
+
+Learn more in the [animation fill mode][Docs_Fill_Mode] documentation.
+
+#### Changing animation play state
+
+Use the `running` and `paused` utilities to control an element's [`animation-play-state`][MDN_Play_State].
+
+```html
+<div class="animate-in spin-in repeat-infinite running">...</div>
+<div class="animate-in spin-in repeat-infinite hover:paused">...</div>
+```
+
+Learn more in the [animation play state](./docs/parameters/animation-play-state.md) documentation.
 
 ### Ready-to-Use Animations
 
-> Finished animations for accordions, collapsibles and carets.
+#### Animating an accordion
 
-| Class                                          | What it does                       | Values |
-| ---------------------------------------------- | ---------------------------------- | ------ |
-| [`animate-accordion-down`][Docs_Accordion]     | opens an accordion[^accordion]     | -      |
-| [`animate-accordion-up`][Docs_Accordion]       | closes an accordion[^accordion]    | -      |
-| [`animate-collapsible-down`][Docs_Collapsible] | opens a collapsible[^collapsible]  | -      |
-| [`animate-collapsible-up`][Docs_Collapsible]   | closes a collapsible[^collapsible] | -      |
-| [`animate-caret-blink`][Docs_Caret]            | blinks a caret or cursor           | -      |
+Use the `animate-accordion-down` and `animate-accordion-up` utilities to open and close an accordion's content.
+
+```html
+<div class="data-[state=open]:animate-accordion-down data-[state=closed]:animate-accordion-up">
+  ...
+</div>
+```
+
+Learn more in the [accordion animations][Docs_Accordion] documentation.
+
+#### Animating a collapsible
+
+Use the `animate-collapsible-down` and `animate-collapsible-up` utilities to open and close a collapsible's content.
+
+```html
+<div class="data-[state=open]:animate-collapsible-down data-[state=closed]:animate-collapsible-up">
+  ...
+</div>
+```
+
+Learn more in the [collapsible animations][Docs_Collapsible] documentation.
+
+#### Animating a caret
+
+Use the `animate-caret-blink` utility to make a caret or cursor blink.
+
+```html
+<span class="animate-caret-blink">|</span>
+```
+
+Learn more in the [caret blink animation][Docs_Caret] documentation.
 
 An animation you don't use writes none of its own CSS. A small fixed part of the package is written on every page, see [What Ends Up in Your CSS](#what-ends-up-in-your-css).
 
@@ -239,27 +403,11 @@ By default, an element shows again once `animate-out` ends, and shows during the
 > [!NOTE]
 > I use only a small portion of the original plugin, so it might not be a 100% compatible drop-in replacement. If you notice any inconsistencies, feel free to contribute to this repository by opening a pull-request.
 
-[^duration]: `duration-*` sets `--tw-duration`, which the enter, exit, accordion, collapsible and shadow animations read as their [`animation-duration`][MDN_Duration], and Tailwind's `transition-duration`, see [Tailwind CSS docs][TailwindCSS_Duration]. Defaults to 150ms, or 200ms for accordion and collapsible.
-
-[^ease]: `ease-*` sets `--tw-ease`, which the enter, exit, accordion, collapsible and shadow animations read as their [`animation-timing-function`][MDN_Ease], and Tailwind's `transition-timing-function`, see [Tailwind CSS docs][TailwindCSS_Easing]. Defaults to `ease`, or `ease-out` for accordion and collapsible.
-
-[^negate]: A `-` prefix negates it, such as `-zoom-in-50`, `-spin-in` or `-spin-in-90`.
-
-[^slide]: A multiple of 5 from `0` to `100`, a fraction or `full` is a percentage of the element; any other whole number is spacing steps.
-
-[^shadow]: Runs the enter or exit animation itself. None is `0 0 #0000`, and a theme key is any `--shadow-*` key, `2xs` to `2xl` by default.
-
-[^accordion]: Requires `--radix-accordion-content-height` or one of the [other accordion content height variables][Docs_Accordion_Content_Height] to be set to the content's height.
-
-[^collapsible]: Requires `--radix-collapsible-content-height` or one of the [other collapsible content height variables][Docs_Collapsible_Content_Height] to be set to the content's height.
-
 <!-- Links -->
 
 [Original_Plugin_GitHub]: https://github.com/jamiebuilds/tailwindcss-animate
 [Original_Plugin_Docs]: https://github.com/jamiebuilds/tailwindcss-animate/blob/main/README.md
 [TailwindCSS_Custom_Utilities]: https://tailwindcss.com/docs/adding-custom-styles#adding-custom-utilities
-[TailwindCSS_Duration]: https://tailwindcss.com/docs/transition-duration
-[TailwindCSS_Easing]: https://tailwindcss.com/docs/transition-timing-function
 [TailwindCSS_Delay]: https://tailwindcss.com/docs/transition-delay
 [TailwindCSS_Prefix]: https://tailwindcss.com/docs/styling-with-utility-classes#using-the-prefix-option
 [Docs_IO]: ./docs/animations/in-out.md
@@ -269,9 +417,6 @@ By default, an element shows again once `animate-out` ends, and shows during the
 [Docs_Repeat]: ./docs/parameters/animation-iteration-count.md
 [Docs_Direction]: ./docs/parameters/animation-direction.md
 [Docs_Fill_Mode]: ./docs/parameters/animation-fill-mode.md
-[Docs_Running]: ./docs/parameters/animation-play-state.md#running
-[Docs_Paused]: ./docs/parameters/animation-play-state.md#paused
-[Docs_Play_State]: ./docs/parameters/animation-play-state.md#play-state-
 [Docs_Blur]: ./docs/transforms/blur.md
 [Docs_Fade]: ./docs/transforms/opacity.md
 [Docs_Zoom]: ./docs/transforms/scale.md
@@ -279,9 +424,7 @@ By default, an element shows again once `animate-out` ends, and shows during the
 [Docs_Slide]: ./docs/transforms/translate.md
 [Docs_Shadow]: ./docs/transforms/shadow.md
 [Docs_Accordion]: ./docs/animations/accordion.md
-[Docs_Accordion_Content_Height]: ./docs/animations/accordion.md#setting-content-height
 [Docs_Collapsible]: ./docs/animations/collapsible.md
-[Docs_Collapsible_Content_Height]: ./docs/animations/collapsible.md#setting-content-height
 [Docs_Caret]: ./docs/animations/caret-blink.md
 [Docs_Start_End_State]: ./docs/animations/start-end-state.md
 [MDN_Duration]: https://developer.mozilla.org/en-US/docs/Web/CSS/animation-duration

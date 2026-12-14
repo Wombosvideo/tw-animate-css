@@ -1,6 +1,6 @@
 # Animation Timing Function
 
-`ease-*` is Tailwind's own utility. It sets `--tw-ease`, which the tw-animate-css animations (`animate-in`, `animate-out`, accordion, collapsible and the shadow classes) read as their timing function, and Tailwind's `transition-timing-function`. It sets no `animation-timing-function`, so it changes no other animation. `ease-initial` sets only `--tw-ease: initial`, which brings back each animation's default.
+`ease-*` is Tailwind's own utility. It sets `--tw-ease`, which the tw-animate-css animations (`animate-in`, `animate-out`, accordion, collapsible and the shadow classes) read as their timing function, and Tailwind's `transition-timing-function`. It sets no `animation-timing-function`, so it changes no other animation. `ease-initial` sets only `--tw-ease: initial`, which brings back each animation's default: `ease`, or `ease-out` for accordion and collapsible.
 
 With the default theme, `--ease-in` is `cubic-bezier(0.4, 0, 1, 1)`, `--ease-out` is `cubic-bezier(0, 0, 0.2, 1)` and `--ease-in-out` is `cubic-bezier(0.4, 0, 0.2, 1)`.
 

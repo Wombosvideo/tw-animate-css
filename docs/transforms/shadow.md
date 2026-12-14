@@ -25,6 +25,8 @@ Every class below sets the animation's timing from the same parameters as `anima
 | `shadow-in-(<custom-property>)` | `--tw-enter-shadow: var(<custom-property>);`<br>`animation: enter <timing>, enter-shadow <timing>;` |
 | `shadow-in-[<value>]`           | `--tw-enter-shadow: <value>;`<br>`animation: enter <timing>, enter-shadow <timing>;`                |
 
+`<size>` is any key of Tailwind CSS's [`--shadow-*` theme][TailwindCSS_Shadow]: `2xs`, `xs`, `sm`, `md`, `lg`, `xl` or `2xl` by default.
+
 ## `shadow-out-*`
 
 | Class                            | Properties                                                                                       |
@@ -33,6 +35,8 @@ Every class below sets the animation's timing from the same parameters as `anima
 | `shadow-out-<size>`              | `--tw-exit-shadow: var(--shadow-<size>);`<br>`animation: exit <timing>, exit-shadow <timing>;`   |
 | `shadow-out-(<custom-property>)` | `--tw-exit-shadow: var(<custom-property>);`<br>`animation: exit <timing>, exit-shadow <timing>;` |
 | `shadow-out-[<value>]`           | `--tw-exit-shadow: <value>;`<br>`animation: exit <timing>, exit-shadow <timing>;`                |
+
+`<size>` is any key of Tailwind CSS's [`--shadow-*` theme][TailwindCSS_Shadow]: `2xs`, `xs`, `sm`, `md`, `lg`, `xl` or `2xl` by default.
 
 ## Example
 
