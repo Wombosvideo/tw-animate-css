@@ -8,6 +8,9 @@ Translate transforms can be used to slide elements in and out from different dir
 > [!NOTE]
 > A whole number is spacing steps, so `slide-in-from-top-8` slides by `2rem` with the default spacing. A multiple of 5 from `0` to `100` is the exception: it is a percentage of the element, so `slide-in-from-top-50` slides by `50%`. A fraction such as `1/2`, and `full`, are percentages too. A custom property works bare, such as `slide-in-from-top-(--my-offset)`, or with a type hint, such as `slide-in-from-top-(length:--my-offset)`.
 
+> [!WARNING]
+> In older browsers (Safari before 16.4, Firefox before 128), a slide class with a value that is not a length, such as the v3 shorthand `slide-in-from-top-[--x]` or `[45deg]`, can drop a zoom or spin on the same element. The typed form `slide-in-from-top-(length:--x)` works everywhere.
+
 ## `slide-in-from-top-*`
 
 <table>

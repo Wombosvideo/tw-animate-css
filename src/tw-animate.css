@@ -60,13 +60,13 @@
 }
 
 @property --tw-enter-translate-x {
-  syntax: "*";
+  syntax: "<length-percentage>";
   inherits: false;
   initial-value: 0;
 }
 
 @property --tw-enter-translate-y {
-  syntax: "*";
+  syntax: "<length-percentage>";
   inherits: false;
   initial-value: 0;
 }
@@ -95,13 +95,13 @@
 }
 
 @property --tw-exit-translate-x {
-  syntax: "*";
+  syntax: "<length-percentage>";
   inherits: false;
   initial-value: 0;
 }
 
 @property --tw-exit-translate-y {
-  syntax: "*";
+  syntax: "<length-percentage>";
   inherits: false;
   initial-value: 0;
 }
