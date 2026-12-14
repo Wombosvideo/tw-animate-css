@@ -313,6 +313,13 @@
   animation-duration: --value(--animation-duration-*, [duration], "initial", [*]);
 }
 
+@utility animation-delay-* {
+  --tw-animation-delay: calc(--value(number) * 1ms);
+  --tw-animation-delay: --value(--animation-delay-*, [duration], "initial", [*]);
+  animation-delay: calc(--value(number) * 1ms);
+  animation-delay: --value(--animation-delay-*, [duration], "initial", [*]);
+}
+
 @utility delay-* {
   animation-delay: calc(--value(number) * 1ms);
   animation-delay: --value(--animation-delay-*, [duration], "initial", [*]);
