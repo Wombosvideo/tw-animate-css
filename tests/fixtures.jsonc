@@ -1,0 +1,84 @@
+// Real repos that use tw-animate-css, each pinned to a commit, scanned by `tests/fixtures.test.ts`.
+// `library` is the headless library whose classes the paths use, `stars` the count when the fixture was added.
+[
+  // A component library for each height fallback in the accordion and collapsible keyframes
+  {
+    "repo": "shadcn-ui/ui",
+    "sha": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5",
+    "paths": ["apps/v4/registry/new-york-v4/ui"],
+    "library": "Radix UI",
+    "stars": 130595,
+  },
+  {
+    "repo": "shadcn-ui/ui",
+    "sha": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5",
+    "paths": ["apps/v4/registry/bases/base/ui", "apps/v4/registry/styles"],
+    "library": "Base UI",
+    "stars": 130595,
+  },
+  {
+    "repo": "unovue/shadcn-vue",
+    "sha": "834601f3d2dc8ac892d6a6966e00f1711051c706",
+    "paths": ["apps/v4/registry/new-york-v4/ui"],
+    "library": "Reka UI",
+    "stars": 10906,
+  },
+  {
+    "repo": "huntabyte/shadcn-svelte",
+    "sha": "7da90a37d6d55912dac175b6eac988e6830f0136",
+    "paths": ["docs/src/lib/registry/ui"],
+    "library": "Bits UI",
+    "stars": 9286,
+  },
+  {
+    "repo": "spartan-ng/spartan",
+    "sha": "bbdfe3c28a5cf187c135bd41b27354355f739848",
+    "paths": ["libs/helm"],
+    "library": "spartan",
+    "stars": 3024,
+  },
+  {
+    "repo": "stefan-karger/solid-ui",
+    "sha": "21ba4fa59b775a8bf9ee8249883de34aba1cf807",
+    "paths": ["apps/docs/src/registry/ui"],
+    "library": "Kobalte",
+    "stars": 1610,
+  },
+  {
+    "repo": "angularcafe/slateui",
+    "sha": "84d08848a666e6132b0e82ec66625e033363d662",
+    "paths": ["projects/ui/src"],
+    "library": "NG Primitives",
+    "stars": 38,
+  },
+  // Apps
+  {
+    "repo": "better-auth/better-auth",
+    "sha": "85bcfe3cf6bd96c2f8731895cb38c1c84e927d68",
+    "paths": ["docs/components"],
+    "library": "Radix UI",
+    "stars": 31095,
+  },
+  {
+    "repo": "mastra-ai/mastra",
+    "sha": "7d7be12c9566cecf6ff197137a145da7c25c7bc3",
+    "paths": ["packages/playground-ui/src"],
+    "library": "Base UI",
+    "stars": 30187,
+  },
+  {
+    "repo": "openstatusHQ/openstatus",
+    "sha": "7e67f08171bf5cd1b7a42dc8672d284d738a274c",
+    "paths": ["apps/dashboard/src", "packages/ui/src"],
+    "library": "Radix UI",
+    "stars": 9309,
+  },
+  // A starter template that ships with tw-animate-css
+  {
+    "repo": "nrjdalal/zerostarter",
+    "sha": "0de6e9406a30c3b88859fca7c7b9b18d46ba17c9",
+    "paths": ["web/next"],
+    "library": "Base UI",
+    "stars": 65,
+  },
+]
