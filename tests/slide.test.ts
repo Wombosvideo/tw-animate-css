@@ -3,6 +3,7 @@
  * A bare number that is a multiple of 5 from 0 to 100 reads as a percentage and any other as spacing (Wombosvideo/tw-animate-css#49).
  */
 
+import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { describe, test } from "node:test";
@@ -45,8 +46,19 @@ describe(`Tailwind CSS ${version}: slide values`, async () => {
     { name: "slide-prefix.txt", system: await designSystem(distPrefix, "tw"), prefix: "tw:" },
   ];
 
+  test("bare multiple-of-5 slide values read as percent (#49, changes in v2)", () => {
+    const [five, seven] = builds[0].system.candidatesToCss([
+      "slide-in-from-top-5",
+      "slide-in-from-top-7",
+    ]);
+    assert.deepEqual(declarations(five!), { "--tw-enter-translate-y": "calc(.05 * -100%)" });
+    assert.deepEqual(declarations(seven!), {
+      "--tw-enter-translate-y": "calc(7 * var(--spacing) * -1)",
+    });
+  });
+
   for (const { name, system, prefix } of builds) {
-    test(`${slides.length} slide utilities, ${values.length} values, ${prefix ? "prefix" : "default"} build`, () => {
+    test(`${slides.length} slide utilities x ${values.length} values as in v1 (#49 changes bare values in v2), ${prefix ? "prefix" : "default"} build`, () => {
       const css = system.candidatesToCss(classes.map((className) => prefix + className));
       const lines = classes.map((className, i) => {
         const found = css[i] && Object.entries(declarations(css[i]));
