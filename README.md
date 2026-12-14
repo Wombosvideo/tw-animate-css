@@ -133,7 +133,7 @@ By default, an element shows again once `animate-out` ends, and shows during the
 ## 🎬 Usage
 
 > [!TIP]
-> Add Tailwind CSS's `motion-safe:` variant, as in `motion-safe:animate-in`, to run an animation only for users who have not asked for reduced motion, or `motion-reduce:animate-none` to stop one for those who have.
+> Add Tailwind CSS's `motion-safe:` variant, as in `motion-safe:animate-in` or `motion-safe:data-[state=open]:animate-in`, to run an animation only for users who have not asked for reduced motion, or `motion-reduce:animate-none!` to stop one for those who have. Without the `!`, a class such as `data-[state=open]:animate-in` wins on specificity and keeps running.
 
 ### Enter and Exit Animations
 
