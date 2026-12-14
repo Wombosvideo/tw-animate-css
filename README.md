@@ -2,7 +2,7 @@
 
 [![npm version](https://img.shields.io/npm/v/tw-animate-css?color=red&logo=npm)](https://www.npmjs.com/package/tw-animate-css)
 [![npm downloads](https://img.shields.io/npm/dt/tw-animate-css?color=red&logo=npm)](https://www.npmjs.com/package/tw-animate-css)
-[![MIT license](https://img.shields.io/github/license/Wombosvideo/tw-animate-css)](<>)
+[![MIT license](https://img.shields.io/github/license/Wombosvideo/tw-animate-css)]()
 [![GitHub stars](https://img.shields.io/github/stars/Wombosvideo/tw-animate-css?color=blue)](https://github.com/Wombosvideo/tw-animate-css)
 
 A collection of Tailwind CSS v4.0 utilities for creating beautiful animations. Includes ready-to-use animations `animate-accordion-down`, `animate-accordion-up`, `animate-collapsible-down`, `animate-collapsible-up` and `animate-caret-blink`, as well as a set of utilities for creating your own animations.
@@ -55,10 +55,10 @@ This package is a replacement for [`tailwindcss-animate`][Original_Plugin_GitHub
    <div class="animate-out slide-out-to-top slide-out-to-left">...</div>
 
    <!-- Control animation duration -->
-   <div class="duration-300 ...">...</div>
+   <div class="... duration-300">...</div>
 
    <!-- Control animation delay -->
-   <div class="delay-150 ...">...</div>
+   <div class="... delay-150">...</div>
 
    <!-- And so much more! -->
    ```
@@ -86,10 +86,10 @@ This package is a replacement for [`tailwindcss-animate`][Original_Plugin_GitHub
    <div class="animate-out slide-out-to-top slide-out-to-left">...</div>
 
    <!-- Control animation duration -->
-   <div class="duration-300 ...">...</div>
+   <div class="... duration-300">...</div>
 
    <!-- Control animation delay -->
-   <div class="delay-150 ...">...</div>
+   <div class="... delay-150">...</div>
 
    <!-- And so much more! -->
    ```
