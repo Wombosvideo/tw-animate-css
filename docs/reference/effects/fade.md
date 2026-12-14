@@ -5,6 +5,9 @@ While technically not a transform, opacity can be used to fade elements in and o
 > [!NOTE]
 > You also need to apply [`animate-in`][Animate_in] or [`animate-out`][Animate_out] classes respectively.
 
+> [!NOTE]
+> A multiple of 5 from `0` to `100` also writes its theme form, with the same value: `fade-in-50` writes `calc(50 / 100)`, then `.5`. The `<number>` rows below show the first form.
+
 ## `fade-in-*`
 
 <table>

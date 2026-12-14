@@ -18,6 +18,8 @@
 
 - [✨ Features](#-features)
 - [🚀 Quick Start](#-quick-start)
+  - [Manual Download](#manual-download)
+  - [Tailwind CSS Prefix](#tailwind-css-prefix)
 - [📖 Examples](#-examples)
 - [🎬 Usage](#-usage)
   - [Enter and Exit Animations](#enter-and-exit-animations)
@@ -377,7 +379,7 @@ Learn more in the [caret blink animation](docs/reference/animation/caret-blink.m
 
 ## 📦 Bundle Size
 
-Tailwind CSS only writes the CSS for classes you use, so unused animations add nothing to your bundle. The only fixed cost is about 1.9 KB of `@property` rules; see [bundle size](docs/guides/bundle-size.md) for the measurements.
+Tailwind CSS only writes the CSS for classes you use, so unused animations add nothing to your bundle. The only fixed cost is about 1.9 KB of `@property` rules and their fallback; see [bundle size](docs/guides/bundle-size.md) for the measurements.
 
 ## 🔁 Migrating From `tailwindcss-animate`
 

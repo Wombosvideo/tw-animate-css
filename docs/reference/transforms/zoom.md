@@ -9,7 +9,10 @@ Scale transforms can be used to zoom elements in and out.
 > In older browsers (Safari before 16.4, Firefox before 128), a zoom class with a value that is not a number or a percentage, such as `zoom-in-[45deg]` or the v3 shorthand `zoom-in-[--x]`, can drop a slide or spin on the same element.
 
 > [!NOTE]
-> A `-` in front of a class with a value negates it: `-zoom-in-50` sets `--tw-enter-scale: calc(.5 * -1)`, `-zoom-out-75` sets `--tw-exit-scale: calc(.75 * -1)`, and `-zoom-in-[0.5]` and `-zoom-in-(--my-scale)` work the same way. The bare `zoom-in` and `zoom-out` have no negative form.
+> A multiple of 5 from `0` to `100` also writes its theme form, with the same value: `zoom-in-50` writes `calc(50 * 1%)`, then `.5`. The `<number>` rows below show the first form.
+
+> [!NOTE]
+> A `-` in front of a class with a value negates it: `-zoom-in-50` sets `--tw-enter-scale: calc(50 * -1%)`, then `calc(.5 * -1)`, `-zoom-out-75` sets `--tw-exit-scale: calc(75 * -1%)`, then `calc(.75 * -1)`, and `-zoom-in-[0.5]` and `-zoom-in-(--my-scale)` work the same way. The bare `zoom-in` and `zoom-out` have no negative form.
 
 ## `zoom-in-*`
 

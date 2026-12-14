@@ -2,6 +2,8 @@
 
 Utilities for setting how long an animation waits before it starts.
 
+A theme key, such as `75`, `500` or `1000`, also writes its theme form, with the same value: `animation-delay-500` writes `calc(500 * 1ms)`, then `.5s`. The `<number>` rows below show the first form.
+
 ## `animation-delay-*`
 
 > [!NOTE]
