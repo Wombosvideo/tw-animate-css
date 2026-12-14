@@ -5,105 +5,117 @@
  * @license MIT
  */
 
-/* @property declarations for animation variables, to prevent inheritance */
-@property --tw-animation-delay {
-  syntax: "*";
-  inherits: false;
-  initial-value: 0s;
+/* @property declarations for animation variables, to prevent inheritance; each group emits only with a utility that sets one of its variables */
+@custom-variant tw-animate-props-animation {
+  @property --tw-animation-delay {
+    syntax: "*";
+    inherits: false;
+    initial-value: 0s;
+  }
+
+  @property --tw-animation-direction {
+    syntax: "*";
+    inherits: false;
+    initial-value: normal;
+  }
+
+  @property --tw-animation-duration {
+    syntax: "*";
+    inherits: false;
+    /* does not have an initial value in order for the `--tw-duration` variable to work */
+  }
+
+  @property --tw-animation-fill-mode {
+    syntax: "*";
+    inherits: false;
+    initial-value: none;
+  }
+
+  @property --tw-animation-iteration-count {
+    syntax: "*";
+    inherits: false;
+    initial-value: 1;
+  }
+
+  @slot;
 }
 
-@property --tw-animation-direction {
-  syntax: "*";
-  inherits: false;
-  initial-value: normal;
+@custom-variant tw-animate-props-enter {
+  @property --tw-enter-blur {
+    syntax: "*";
+    inherits: false;
+  }
+
+  @property --tw-enter-opacity {
+    syntax: "*";
+    inherits: false;
+    initial-value: 1;
+  }
+
+  @property --tw-enter-rotate {
+    syntax: "<angle>";
+    inherits: false;
+    initial-value: 0deg;
+  }
+
+  @property --tw-enter-scale {
+    syntax: "<number>|<percentage>";
+    inherits: false;
+    initial-value: 1;
+  }
+
+  @property --tw-enter-translate-x {
+    syntax: "<length-percentage>";
+    inherits: false;
+    initial-value: 0;
+  }
+
+  @property --tw-enter-translate-y {
+    syntax: "<length-percentage>";
+    inherits: false;
+    initial-value: 0;
+  }
+
+  @slot;
 }
 
-@property --tw-animation-duration {
-  syntax: "*";
-  inherits: false;
-  /* does not have an initial value in order for the `--tw-duration` variable to work */
-}
+@custom-variant tw-animate-props-exit {
+  @property --tw-exit-blur {
+    syntax: "*";
+    inherits: false;
+  }
 
-@property --tw-animation-fill-mode {
-  syntax: "*";
-  inherits: false;
-  initial-value: none;
-}
+  @property --tw-exit-opacity {
+    syntax: "*";
+    inherits: false;
+    initial-value: 1;
+  }
 
-@property --tw-animation-iteration-count {
-  syntax: "*";
-  inherits: false;
-  initial-value: 1;
-}
+  @property --tw-exit-rotate {
+    syntax: "<angle>";
+    inherits: false;
+    initial-value: 0deg;
+  }
 
-@property --tw-enter-blur {
-  syntax: "*";
-  inherits: false;
-}
+  @property --tw-exit-scale {
+    syntax: "<number>|<percentage>";
+    inherits: false;
+    initial-value: 1;
+  }
 
-@property --tw-enter-opacity {
-  syntax: "*";
-  inherits: false;
-  initial-value: 1;
-}
+  @property --tw-exit-translate-x {
+    syntax: "<length-percentage>";
+    inherits: false;
+    initial-value: 0;
+  }
 
-@property --tw-enter-rotate {
-  syntax: "<angle>";
-  inherits: false;
-  initial-value: 0deg;
-}
+  @property --tw-exit-translate-y {
+    syntax: "<length-percentage>";
+    inherits: false;
+    initial-value: 0;
+  }
 
-@property --tw-enter-scale {
-  syntax: "<number> | <percentage>";
-  inherits: false;
-  initial-value: 1;
-}
-
-@property --tw-enter-translate-x {
-  syntax: "<length-percentage>";
-  inherits: false;
-  initial-value: 0;
-}
-
-@property --tw-enter-translate-y {
-  syntax: "<length-percentage>";
-  inherits: false;
-  initial-value: 0;
-}
-
-@property --tw-exit-blur {
-  syntax: "*";
-  inherits: false;
-}
-
-@property --tw-exit-opacity {
-  syntax: "*";
-  inherits: false;
-  initial-value: 1;
-}
-
-@property --tw-exit-rotate {
-  syntax: "<angle>";
-  inherits: false;
-  initial-value: 0deg;
-}
-
-@property --tw-exit-scale {
-  syntax: "<number> | <percentage>";
-  inherits: false;
-  initial-value: 1;
-}
-
-@property --tw-exit-translate-x {
-  syntax: "<length-percentage>";
-  inherits: false;
-  initial-value: 0;
-}
-
-@property --tw-exit-translate-y {
-  syntax: "<length-percentage>";
-  inherits: false;
-  initial-value: 0;
+  @slot;
 }
 
 @theme inline {
@@ -311,6 +323,8 @@
   --tw-animation-duration: --value(--animation-duration-*, [duration], "initial", [*]);
   animation-duration: calc(--value(number) * 1ms);
   animation-duration: --value(--animation-duration-*, [duration], "initial", [*]);
+  @variant tw-animate-props-animation {
+  }
 }
 
 @utility animation-delay-* {
@@ -318,6 +332,8 @@
   --tw-animation-delay: --value(--animation-delay-*, [duration], "initial", [*]);
   animation-delay: calc(--value(number) * 1ms);
   animation-delay: --value(--animation-delay-*, [duration], "initial", [*]);
+  @variant tw-animate-props-animation {
+  }
 }
 
 @utility delay-* {
@@ -325,21 +341,29 @@
   animation-delay: --value(--animation-delay-*, [duration], "initial", [*]);
   --tw-animation-delay: calc(--value(number) * 1ms);
   --tw-animation-delay: --value(--animation-delay-*, [duration], "initial", [*]);
+  @variant tw-animate-props-animation {
+  }
 }
 
 @utility repeat-* {
   animation-iteration-count: --value(--animation-repeat-*, number, "initial", [*]);
   --tw-animation-iteration-count: --value(--animation-repeat-*, number, "initial", [*]);
+  @variant tw-animate-props-animation {
+  }
 }
 
 @utility direction-* {
   animation-direction: --value(--animation-direction-*, "initial", [*]);
   --tw-animation-direction: --value(--animation-direction-*, "initial", [*]);
+  @variant tw-animate-props-animation {
+  }
 }
 
 @utility fill-mode-* {
   animation-fill-mode: --value(--animation-fill-mode-*, "initial", [*]);
   --tw-animation-fill-mode: --value(--animation-fill-mode-*, "initial", [*]);
+  @variant tw-animate-props-animation {
+  }
 }
 
 @utility running {
@@ -354,18 +378,26 @@
 
 @utility blur-in {
   --tw-enter-blur: 20px;
+  @variant tw-animate-props-enter {
+  }
 }
 @utility blur-in-* {
   --tw-enter-blur: calc(--value(number) * 1px);
   --tw-enter-blur: --value(--blur-*, [*]);
+  @variant tw-animate-props-enter {
+  }
 }
 
 @utility blur-out {
   --tw-exit-blur: 20px;
+  @variant tw-animate-props-exit {
+  }
 }
 @utility blur-out-* {
   --tw-exit-blur: calc(--value(number) * 1px);
   --tw-exit-blur: --value(--blur-*, [*]);
+  @variant tw-animate-props-exit {
+  }
 }
 
 /* Opt-in: enter or exit plus a shadow animation on the same timing, so an app that never uses it compiles as before */
@@ -417,117 +449,169 @@
 
 @utility fade-in {
   --tw-enter-opacity: 0;
+  @variant tw-animate-props-enter {
+  }
 }
 @utility fade-in-* {
   --tw-enter-opacity: calc(--value(number) / 100);
   --tw-enter-opacity: --value(--percentage-*, [*]);
+  @variant tw-animate-props-enter {
+  }
 }
 
 @utility fade-out {
   --tw-exit-opacity: 0;
+  @variant tw-animate-props-exit {
+  }
 }
 @utility fade-out-* {
   --tw-exit-opacity: calc(--value(number) / 100);
   --tw-exit-opacity: --value(--percentage-*, [*]);
+  @variant tw-animate-props-exit {
+  }
 }
 
 @utility zoom-in {
   --tw-enter-scale: 0;
+  @variant tw-animate-props-enter {
+  }
 }
 @utility zoom-in-* {
   --tw-enter-scale: calc(--value(number) * 1%);
   --tw-enter-scale: calc(--value(ratio));
   --tw-enter-scale: --value(--percentage-*, [*]);
+  @variant tw-animate-props-enter {
+  }
 }
 @utility -zoom-in-* {
   --tw-enter-scale: calc(--value(number) * -1%);
   --tw-enter-scale: calc(--value(ratio) * -1);
   --tw-enter-scale: calc(--value(--percentage-*, [*]) * -1);
+  @variant tw-animate-props-enter {
+  }
 }
 
 @utility zoom-out {
   --tw-exit-scale: 0;
+  @variant tw-animate-props-exit {
+  }
 }
 @utility zoom-out-* {
   --tw-exit-scale: calc(--value(number) * 1%);
   --tw-exit-scale: calc(--value(ratio));
   --tw-exit-scale: --value(--percentage-*, [*]);
+  @variant tw-animate-props-exit {
+  }
 }
 @utility -zoom-out-* {
   --tw-exit-scale: calc(--value(number) * -1%);
   --tw-exit-scale: calc(--value(ratio) * -1);
   --tw-exit-scale: calc(--value(--percentage-*, [*]) * -1);
+  @variant tw-animate-props-exit {
+  }
 }
 
 @utility spin-in {
   --tw-enter-rotate: 30deg;
+  @variant tw-animate-props-enter {
+  }
 }
 @utility spin-in-* {
   --tw-enter-rotate: calc(--value(number) * 1deg);
   --tw-enter-rotate: calc(--value(ratio) * 360deg);
   --tw-enter-rotate: --value(--rotate-*, [*]);
+  @variant tw-animate-props-enter {
+  }
 }
 @utility -spin-in {
   --tw-enter-rotate: -30deg;
+  @variant tw-animate-props-enter {
+  }
 }
 @utility -spin-in-* {
   --tw-enter-rotate: calc(--value(number) * -1deg);
   --tw-enter-rotate: calc(--value(ratio) * -360deg);
   --tw-enter-rotate: calc(--value(--rotate-*, [*]) * -1);
+  @variant tw-animate-props-enter {
+  }
 }
 
 @utility spin-out {
   --tw-exit-rotate: 30deg;
+  @variant tw-animate-props-exit {
+  }
 }
 @utility spin-out-* {
   --tw-exit-rotate: calc(--value(number) * 1deg);
   --tw-exit-rotate: calc(--value(ratio) * 360deg);
   --tw-exit-rotate: --value(--rotate-*, [*]);
+  @variant tw-animate-props-exit {
+  }
 }
 @utility -spin-out {
   --tw-exit-rotate: -30deg;
+  @variant tw-animate-props-exit {
+  }
 }
 @utility -spin-out-* {
   --tw-exit-rotate: calc(--value(number) * -1deg);
   --tw-exit-rotate: calc(--value(ratio) * -360deg);
   --tw-exit-rotate: calc(--value(--rotate-*, [*]) * -1);
+  @variant tw-animate-props-exit {
+  }
 }
 
 @utility slide-in-from-top {
   --tw-enter-translate-y: -100%;
+  @variant tw-animate-props-enter {
+  }
 }
 @utility slide-in-from-top-* {
   --tw-enter-translate-y: calc(--value(integer) * var(--spacing) * -1);
   --tw-enter-translate-y: calc(--value(--percentage-*, --percentage-translate-*) * -100%);
   --tw-enter-translate-y: calc(--value(ratio) * -100%);
   --tw-enter-translate-y: calc(--value(--translate-*, [*]) * -1);
+  @variant tw-animate-props-enter {
+  }
 }
 @utility slide-in-from-bottom {
   --tw-enter-translate-y: 100%;
+  @variant tw-animate-props-enter {
+  }
 }
 @utility slide-in-from-bottom-* {
   --tw-enter-translate-y: calc(--value(integer) * var(--spacing));
   --tw-enter-translate-y: calc(--value(--percentage-*, --percentage-translate-*) * 100%);
   --tw-enter-translate-y: calc(--value(ratio) * 100%);
   --tw-enter-translate-y: --value(--translate-*, [*]);
+  @variant tw-animate-props-enter {
+  }
 }
 @utility slide-in-from-left {
   --tw-enter-translate-x: -100%;
+  @variant tw-animate-props-enter {
+  }
 }
 @utility slide-in-from-left-* {
   --tw-enter-translate-x: calc(--value(integer) * var(--spacing) * -1);
   --tw-enter-translate-x: calc(--value(--percentage-*, --percentage-translate-*) * -100%);
   --tw-enter-translate-x: calc(--value(ratio) * -100%);
   --tw-enter-translate-x: calc(--value(--translate-*, [*]) * -1);
+  @variant tw-animate-props-enter {
+  }
 }
 @utility slide-in-from-right {
   --tw-enter-translate-x: 100%;
+  @variant tw-animate-props-enter {
+  }
 }
 @utility slide-in-from-right-* {
   --tw-enter-translate-x: calc(--value(integer) * var(--spacing));
   --tw-enter-translate-x: calc(--value(--percentage-*, --percentage-translate-*) * 100%);
   --tw-enter-translate-x: calc(--value(ratio) * 100%);
   --tw-enter-translate-x: --value(--translate-*, [*]);
+  @variant tw-animate-props-enter {
+  }
 }
 @utility slide-in-from-start {
   &:dir(ltr) {
@@ -535,6 +619,8 @@
   }
   &:dir(rtl) {
     --tw-enter-translate-x: 100%;
+  }
+  @variant tw-animate-props-enter {
   }
 }
 @utility slide-in-from-start-* {
@@ -550,6 +636,8 @@
     --tw-enter-translate-x: calc(--value(ratio) * 100%);
     --tw-enter-translate-x: --value(--translate-*, [*]);
   }
+  @variant tw-animate-props-enter {
+  }
 }
 @utility slide-in-from-end {
   &:dir(ltr) {
@@ -557,6 +645,8 @@
   }
   &:dir(rtl) {
     --tw-enter-translate-x: -100%;
+  }
+  @variant tw-animate-props-enter {
   }
 }
 @utility slide-in-from-end-* {
@@ -572,43 +662,61 @@
     --tw-enter-translate-x: calc(--value(ratio) * -100%);
     --tw-enter-translate-x: calc(--value(--translate-*, [*]) * -1);
   }
+  @variant tw-animate-props-enter {
+  }
 }
 
 @utility slide-out-to-top {
   --tw-exit-translate-y: -100%;
+  @variant tw-animate-props-exit {
+  }
 }
 @utility slide-out-to-top-* {
   --tw-exit-translate-y: calc(--value(integer) * var(--spacing) * -1);
   --tw-exit-translate-y: calc(--value(--percentage-*, --percentage-translate-*) * -100%);
   --tw-exit-translate-y: calc(--value(ratio) * -100%);
   --tw-exit-translate-y: calc(--value(--translate-*, [*]) * -1);
+  @variant tw-animate-props-exit {
+  }
 }
 @utility slide-out-to-bottom {
   --tw-exit-translate-y: 100%;
+  @variant tw-animate-props-exit {
+  }
 }
 @utility slide-out-to-bottom-* {
   --tw-exit-translate-y: calc(--value(integer) * var(--spacing));
   --tw-exit-translate-y: calc(--value(--percentage-*, --percentage-translate-*) * 100%);
   --tw-exit-translate-y: calc(--value(ratio) * 100%);
   --tw-exit-translate-y: --value(--translate-*, [*]);
+  @variant tw-animate-props-exit {
+  }
 }
 @utility slide-out-to-left {
   --tw-exit-translate-x: -100%;
+  @variant tw-animate-props-exit {
+  }
 }
 @utility slide-out-to-left-* {
   --tw-exit-translate-x: calc(--value(integer) * var(--spacing) * -1);
   --tw-exit-translate-x: calc(--value(--percentage-*, --percentage-translate-*) * -100%);
   --tw-exit-translate-x: calc(--value(ratio) * -100%);
   --tw-exit-translate-x: calc(--value(--translate-*, [*]) * -1);
+  @variant tw-animate-props-exit {
+  }
 }
 @utility slide-out-to-right {
   --tw-exit-translate-x: 100%;
+  @variant tw-animate-props-exit {
+  }
 }
 @utility slide-out-to-right-* {
   --tw-exit-translate-x: calc(--value(integer) * var(--spacing));
   --tw-exit-translate-x: calc(--value(--percentage-*, --percentage-translate-*) * 100%);
   --tw-exit-translate-x: calc(--value(ratio) * 100%);
   --tw-exit-translate-x: --value(--translate-*, [*]);
+  @variant tw-animate-props-exit {
+  }
 }
 @utility slide-out-to-start {
   &:dir(ltr) {
@@ -616,6 +724,8 @@
   }
   &:dir(rtl) {
     --tw-exit-translate-x: 100%;
+  }
+  @variant tw-animate-props-exit {
   }
 }
 @utility slide-out-to-start-* {
@@ -631,6 +741,8 @@
     --tw-exit-translate-x: calc(--value(ratio) * 100%);
     --tw-exit-translate-x: --value(--translate-*, [*]);
   }
+  @variant tw-animate-props-exit {
+  }
 }
 @utility slide-out-to-end {
   &:dir(ltr) {
@@ -638,6 +750,8 @@
   }
   &:dir(rtl) {
     --tw-exit-translate-x: -100%;
+  }
+  @variant tw-animate-props-exit {
   }
 }
 @utility slide-out-to-end-* {
@@ -652,5 +766,7 @@
     --tw-exit-translate-x: calc(--value(--percentage-*, --percentage-translate-*) * -100%);
     --tw-exit-translate-x: calc(--value(ratio) * -100%);
     --tw-exit-translate-x: calc(--value(--translate-*, [*]) * -1);
+  }
+  @variant tw-animate-props-exit {
   }
 }

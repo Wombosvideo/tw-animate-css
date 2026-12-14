@@ -16,7 +16,7 @@ if (!input || !output) {
 }
 
 // Lightning CSS does not know Tailwind's own at-rules and keeps them as written, so only other warnings matter.
-const tailwindAtRules = ["theme", "utility"];
+const tailwindAtRules = ["custom-variant", "theme", "utility"];
 
 function minify(code: Uint8Array) {
   const result = transform({ filename: input, code, minify: true, errorRecovery: true });
