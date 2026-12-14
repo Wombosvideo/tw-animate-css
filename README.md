@@ -16,7 +16,7 @@
 
 ## Table of Contents
 
-- [✨ Features](#-features)
+- [💫 Features](#-features)
 - [🚀 Quick Start](#-quick-start)
   - [Manual Download](#manual-download)
   - [Tailwind CSS Prefix](#tailwind-css-prefix)
@@ -50,7 +50,7 @@
 - [❤️ Contributors](#️-contributors)
 - [📄 License](#-license)
 
-## ✨ Features
+## 💫 Features
 
 - Enter and exit animations with `animate-in` and `animate-out`, built from fade, zoom, spin, slide, blur and shadow
 - Duration, delay, timing function, iteration count, direction, fill mode and play state utilities
