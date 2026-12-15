@@ -115,7 +115,7 @@ describe(`Tailwind CSS ${version}: start and end slides follow the nearest direc
     if (dir) return element.dirSupported && element.nearest === dir[1];
     const own = /^\[dir="(ltr|rtl)"\]$/.exec(part);
     if (own) return element.own === own[1];
-    const ancestor = /^\[dir="(ltr|rtl)"\]\s*\*$/.exec(part);
+    const ancestor = /^\[dir="(ltr|rtl)"\] \*$/.exec(part);
     if (ancestor) return element.ancestors.includes(ancestor[1]);
     throw new Error(`Unknown direction part ${part}`);
   };
@@ -138,6 +138,11 @@ describe(`Tailwind CSS ${version}: start and end slides follow the nearest direc
       "a whole RTL page, without :dir()",
       { dirSupported: false, ancestors: ["rtl"], nearest: "rtl" },
       "rtl",
+    ],
+    [
+      "an LTR element on an RTL page, without :dir()",
+      { dirSupported: false, own: "ltr", ancestors: ["rtl"], nearest: "ltr" },
+      "ltr",
     ],
     [
       "an LTR block on an RTL page, with :dir()",
