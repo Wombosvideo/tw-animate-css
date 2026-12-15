@@ -11,7 +11,6 @@ import { describe, test } from "node:test";
 import {
   declarations,
   designSystem,
-  dist,
   distPrefix,
   matchSnapshot,
   root,
@@ -74,39 +73,85 @@ describe(`Tailwind CSS ${version}: slide values`, async () => {
 
 /**
  * A start or end slide follows the element's own direction, the nearest `dir` around it, as `:dir()` reads it.
- * A descendant part such as `[dir="rtl"] *` also matches inside an LTR block on an RTL page, and wins by source order.
+ * In a browser without `:dir()`, the `@supports not selector(:dir(ltr))` rules read the `dir` of any ancestor instead (Wombosvideo/tw-animate-css#67).
  */
 describe(`Tailwind CSS ${version}: start and end slides follow the nearest direction`, async () => {
   const system = await designSystem();
   const startEnd = slides
-    .filter((name) => /-(start|end)(-\*)?$/.test(name))
-    .map((name) => (name.endsWith("-*") ? name.slice(0, -1) + "4" : name));
+    .filter((name) => /-(start|end)-\*$/.test(name))
+    .map((name) => name.slice(0, -1) + "4");
 
-  test("the built files hold no descendant direction part", () => {
-    for (const file of [dist, distPrefix]) {
-      const parts = readFileSync(file, "utf8").match(/\[dir="(?:ltr|rtl)"\]\s*\*/g);
-      assert.deepEqual(parts, null, file);
+  type Element = { dirSupported: boolean; own?: string; ancestors: string[]; nearest: string };
+
+  /** Each rule of a class's CSS in source order: its direction part and whether it sits in the `@supports not` branch. */
+  const rules = (css: string) => {
+    const found: { part: string; fallback: boolean }[] = [];
+    const path: string[] = [];
+    let text = "";
+    for (const char of css) {
+      if (char === "{") {
+        path.push(text.trim());
+        const part = /(?::where\((.*)\)|(:dir\((?:ltr|rtl)\)))$/.exec(text.trim());
+        if (part)
+          found.push({
+            part: part[1] ?? part[2],
+            fallback: path.some((p) => p.startsWith("@supports not")),
+          });
+        text = "";
+      } else if (char === "}") {
+        path.pop();
+        text = "";
+      } else if (char === ";") {
+        text = "";
+      } else {
+        text += char;
+      }
     }
-  });
+    return found;
+  };
 
-  // An element with no `dir` of its own, in `<div dir="ltr">` on `<html dir="rtl">`
-  const matches = (part: string) => {
+  const matches = (element: Element, part: string) => {
     const dir = /^:dir\((ltr|rtl)\)$/.exec(part);
-    if (dir) return dir[1] === "ltr";
-    if (/^\[dir="(?:ltr|rtl)"\]$/.test(part)) return false;
-    if (/^\[dir="(?:ltr|rtl)"\]\s*\*$/.test(part)) return true;
+    if (dir) return element.dirSupported && element.nearest === dir[1];
+    const own = /^\[dir="(ltr|rtl)"\]$/.exec(part);
+    if (own) return element.own === own[1];
+    const ancestor = /^\[dir="(ltr|rtl)"\]\s*\*$/.exec(part);
+    if (ancestor) return element.ancestors.includes(ancestor[1]);
     throw new Error(`Unknown direction part ${part}`);
   };
 
-  test(`${startEnd.length} start and end slides read ltr in an LTR block on an RTL page`, () => {
-    const css = system.candidatesToCss(startEnd);
-    for (const [i, className] of startEnd.entries()) {
-      const rules = [...css[i]!.matchAll(/(:where\((.*)\)|:dir\((?:ltr|rtl)\))\s*\{/g)];
-      assert.equal(rules.length, 2, className);
-      const winner = rules
-        .filter(([, selector, list]) => (list ?? selector).split(/,\s*/).some(matches))
-        .at(-1);
-      assert.match(winner?.[1] ?? "", /:dir\(ltr\)/, className);
-    }
-  });
+  /** The direction whose rule wins, the last one that matches. */
+  const winner = (css: string, element: Element) =>
+    rules(css)
+      .filter(({ fallback }) => !fallback || !element.dirSupported)
+      .filter(({ part }) => part.split(/,\s*(?![^(]*\))/).some((p) => matches(element, p)))
+      .at(-1)
+      ?.part.match(/ltr|rtl/)?.[0];
+
+  const rows: [string, Element, string][] = [
+    [
+      "a whole RTL page, with :dir()",
+      { dirSupported: true, ancestors: ["rtl"], nearest: "rtl" },
+      "rtl",
+    ],
+    [
+      "a whole RTL page, without :dir()",
+      { dirSupported: false, ancestors: ["rtl"], nearest: "rtl" },
+      "rtl",
+    ],
+    [
+      "an LTR block on an RTL page, with :dir()",
+      { dirSupported: true, ancestors: ["ltr", "rtl"], nearest: "ltr" },
+      "ltr",
+    ],
+  ];
+
+  for (const [name, element, expected] of rows) {
+    test(`${startEnd.length} start and end slides read ${expected} in ${name}`, () => {
+      const css = system.candidatesToCss(startEnd);
+      for (const [i, className] of startEnd.entries()) {
+        assert.equal(winner(css[i]!, element), expected, className);
+      }
+    });
+  }
 });
