@@ -15,7 +15,7 @@ Utilities for setting the offset an element slides in from or out to.
 > In older browsers (Safari before 16.4, Firefox before 128), a slide class with a value that is not a length, such as the v3 shorthand `slide-in-from-top-[--x]` or `[45deg]`, can drop a zoom or spin on the same element. The typed form `slide-in-from-top-(length:--x)` works everywhere.
 
 > [!NOTE]
-> The `start` and `end` classes slide by the reading direction. The bare class (`slide-in-from-start`) uses `:dir(ltr)` and `:dir(rtl)`. A class with a value (`slide-in-from-start-4`) uses `:where(:dir(ltr), [dir="ltr"], [dir="ltr"] *)` and the same for `rtl`, so it also follows a `dir` attribute in browsers without `:dir()`.
+> The `start` and `end` classes slide by the reading direction. The bare class (`slide-in-from-start`) uses `:dir(ltr)` and `:dir(rtl)`. A class with a value (`slide-in-from-start-4`) uses `:where(:dir(ltr), [dir="ltr"])` and the same for `rtl`, so it follows the nearest `dir` around it, an LTR block on an RTL page included. In browsers without `:dir()`, an `@supports not selector(:dir(ltr))` block reads the `dir` attributes around the element up to two direction switches, such as an LTR block on an RTL page, or an RTL block inside that. An element inside three or more switches gets no offset there rather than the wrong one, since an attribute selector cannot pick the nearest `dir` at any depth.
 
 > [!NOTE]
 > A `-` in front of a class with a value negates it, for every side: `-slide-in-from-top-4` sets `--tw-enter-translate-y: calc(4 * var(--spacing))`, `-slide-out-to-left-1/2` sets `--tw-exit-translate-x: calc(1 / 2 * 100%)`, and `-slide-in-from-bottom-[2rem]` sets `--tw-enter-translate-y: calc(2rem * -1)`. A negated class gives the same value as the opposite side, so `-slide-in-from-top-4` matches `slide-in-from-bottom-4`, and a negated `start` or `end` class flips both reading directions. The bare `slide-in-from-top` and the other bare slide classes have no negative form.
@@ -735,18 +735,10 @@ Utilities for setting the offset an element slides in from or out to.
 
 <!-- prettier-ignore -->
 ```css
-&:where(
-  :dir(ltr),
-  [dir="ltr"],
-  [dir="ltr"] *
-) {
+&:where(:dir(ltr), [dir="ltr"]) {
   --tw-enter-translate-x: calc(<number> * var(--spacing) * -1);
 }
-&:where(
-  :dir(rtl),
-  [dir="rtl"],
-  [dir="rtl"] *
-) {
+&:where(:dir(rtl), [dir="rtl"]) {
   --tw-enter-translate-x: calc(<number> * var(--spacing));
 }
 ```
@@ -763,19 +755,11 @@ Utilities for setting the offset an element slides in from or out to.
 
 <!-- prettier-ignore -->
 ```css
-&:where(
-  :dir(ltr),
-  [dir="ltr"],
-  [dir="ltr"] *
-) {
+&:where(:dir(ltr), [dir="ltr"]) {
   --tw-enter-translate-x: calc(50 * var(--spacing) * -1);
   --tw-enter-translate-x: calc(0.5 * -100%);
 }
-&:where(
-  :dir(rtl),
-  [dir="rtl"],
-  [dir="rtl"] *
-) {
+&:where(:dir(rtl), [dir="rtl"]) {
   --tw-enter-translate-x: calc(50 * var(--spacing));
   --tw-enter-translate-x: calc(0.5 * 100%);
 }
@@ -793,18 +777,10 @@ Utilities for setting the offset an element slides in from or out to.
 
 <!-- prettier-ignore -->
 ```css
-&:where(
-  :dir(ltr),
-  [dir="ltr"],
-  [dir="ltr"] *
-) {
+&:where(:dir(ltr), [dir="ltr"]) {
   --tw-enter-translate-x: calc(1px * -1);
 }
-&:where(
-  :dir(rtl),
-  [dir="rtl"],
-  [dir="rtl"] *
-) {
+&:where(:dir(rtl), [dir="rtl"]) {
   --tw-enter-translate-x: 1px;
 }
 ```
@@ -821,18 +797,10 @@ Utilities for setting the offset an element slides in from or out to.
 
 <!-- prettier-ignore -->
 ```css
-&:where(
-  :dir(ltr),
-  [dir="ltr"],
-  [dir="ltr"] *
-) {
+&:where(:dir(ltr), [dir="ltr"]) {
   --tw-enter-translate-x: calc(var(<custom-property>) * -1);
 }
-&:where(
-  :dir(rtl),
-  [dir="rtl"],
-  [dir="rtl"] *
-) {
+&:where(:dir(rtl), [dir="rtl"]) {
   --tw-enter-translate-x: var(<custom-property>);
 }
 ```
@@ -849,18 +817,10 @@ Utilities for setting the offset an element slides in from or out to.
 
 <!-- prettier-ignore -->
 ```css
-&:where(
-  :dir(ltr),
-  [dir="ltr"],
-  [dir="ltr"] *
-) {
+&:where(:dir(ltr), [dir="ltr"]) {
   --tw-enter-translate-x: calc(<value> * -1);
 }
-&:where(
-  :dir(rtl),
-  [dir="rtl"],
-  [dir="rtl"] *
-) {
+&:where(:dir(rtl), [dir="rtl"]) {
   --tw-enter-translate-x: <value>;
 }
 ```
@@ -877,18 +837,10 @@ Utilities for setting the offset an element slides in from or out to.
 
 <!-- prettier-ignore -->
 ```css
-&:where(
-  :dir(ltr),
-  [dir="ltr"],
-  [dir="ltr"] *
-) {
+&:where(:dir(ltr), [dir="ltr"]) {
   --tw-enter-translate-x: calc(<number> * var(--spacing));
 }
-&:where(
-  :dir(rtl),
-  [dir="rtl"],
-  [dir="rtl"] *
-) {
+&:where(:dir(rtl), [dir="rtl"]) {
   --tw-enter-translate-x: calc(<number> * var(--spacing) * -1);
 }
 ```
@@ -905,19 +857,11 @@ Utilities for setting the offset an element slides in from or out to.
 
 <!-- prettier-ignore -->
 ```css
-&:where(
-  :dir(ltr),
-  [dir="ltr"],
-  [dir="ltr"] *
-) {
+&:where(:dir(ltr), [dir="ltr"]) {
   --tw-enter-translate-x: calc(50 * var(--spacing));
   --tw-enter-translate-x: calc(0.5 * 100%);
 }
-&:where(
-  :dir(rtl),
-  [dir="rtl"],
-  [dir="rtl"] *
-) {
+&:where(:dir(rtl), [dir="rtl"]) {
   --tw-enter-translate-x: calc(50 * var(--spacing) * -1);
   --tw-enter-translate-x: calc(0.5 * -100%);
 }
@@ -935,18 +879,10 @@ Utilities for setting the offset an element slides in from or out to.
 
 <!-- prettier-ignore -->
 ```css
-&:where(
-  :dir(ltr),
-  [dir="ltr"],
-  [dir="ltr"] *
-) {
+&:where(:dir(ltr), [dir="ltr"]) {
   --tw-enter-translate-x: 1px;
 }
-&:where(
-  :dir(rtl),
-  [dir="rtl"],
-  [dir="rtl"] *
-) {
+&:where(:dir(rtl), [dir="rtl"]) {
   --tw-enter-translate-x: calc(1px * -1);
 }
 ```
@@ -963,18 +899,10 @@ Utilities for setting the offset an element slides in from or out to.
 
 <!-- prettier-ignore -->
 ```css
-&:where(
-  :dir(ltr),
-  [dir="ltr"],
-  [dir="ltr"] *
-) {
+&:where(:dir(ltr), [dir="ltr"]) {
   --tw-enter-translate-x: var(<custom-property>);
 }
-&:where(
-  :dir(rtl),
-  [dir="rtl"],
-  [dir="rtl"] *
-) {
+&:where(:dir(rtl), [dir="rtl"]) {
   --tw-enter-translate-x: calc(var(<custom-property>) * -1);
 }
 ```
@@ -991,18 +919,10 @@ Utilities for setting the offset an element slides in from or out to.
 
 <!-- prettier-ignore -->
 ```css
-&:where(
-  :dir(ltr),
-  [dir="ltr"],
-  [dir="ltr"] *
-) {
+&:where(:dir(ltr), [dir="ltr"]) {
   --tw-enter-translate-x: <value>;
 }
-&:where(
-  :dir(rtl),
-  [dir="rtl"],
-  [dir="rtl"] *
-) {
+&:where(:dir(rtl), [dir="rtl"]) {
   --tw-enter-translate-x: calc(<value> * -1);
 }
 ```
@@ -1051,18 +971,10 @@ Utilities for setting the offset an element slides in from or out to.
 
 <!-- prettier-ignore -->
 ```css
-&:where(
-  :dir(ltr),
-  [dir="ltr"],
-  [dir="ltr"] *
-) {
+&:where(:dir(ltr), [dir="ltr"]) {
   --tw-enter-translate-x: calc(<number> * var(--spacing));
 }
-&:where(
-  :dir(rtl),
-  [dir="rtl"],
-  [dir="rtl"] *
-) {
+&:where(:dir(rtl), [dir="rtl"]) {
   --tw-enter-translate-x: calc(<number> * var(--spacing) * -1);
 }
 ```
@@ -1079,19 +991,11 @@ Utilities for setting the offset an element slides in from or out to.
 
 <!-- prettier-ignore -->
 ```css
-&:where(
-  :dir(ltr),
-  [dir="ltr"],
-  [dir="ltr"] *
-) {
+&:where(:dir(ltr), [dir="ltr"]) {
   --tw-enter-translate-x: calc(50 * var(--spacing));
   --tw-enter-translate-x: calc(0.5 * 100%);
 }
-&:where(
-  :dir(rtl),
-  [dir="rtl"],
-  [dir="rtl"] *
-) {
+&:where(:dir(rtl), [dir="rtl"]) {
   --tw-enter-translate-x: calc(50 * var(--spacing) * -1);
   --tw-enter-translate-x: calc(0.5 * -100%);
 }
@@ -1109,18 +1013,10 @@ Utilities for setting the offset an element slides in from or out to.
 
 <!-- prettier-ignore -->
 ```css
-&:where(
-  :dir(ltr),
-  [dir="ltr"],
-  [dir="ltr"] *
-) {
+&:where(:dir(ltr), [dir="ltr"]) {
   --tw-enter-translate-x: 1px;
 }
-&:where(
-  :dir(rtl),
-  [dir="rtl"],
-  [dir="rtl"] *
-) {
+&:where(:dir(rtl), [dir="rtl"]) {
   --tw-enter-translate-x: calc(1px * -1);
 }
 ```
@@ -1137,18 +1033,10 @@ Utilities for setting the offset an element slides in from or out to.
 
 <!-- prettier-ignore -->
 ```css
-&:where(
-  :dir(ltr),
-  [dir="ltr"],
-  [dir="ltr"] *
-) {
+&:where(:dir(ltr), [dir="ltr"]) {
   --tw-enter-translate-x: var(<custom-property>);
 }
-&:where(
-  :dir(rtl),
-  [dir="rtl"],
-  [dir="rtl"] *
-) {
+&:where(:dir(rtl), [dir="rtl"]) {
   --tw-enter-translate-x: calc(var(<custom-property>) * -1);
 }
 ```
@@ -1165,18 +1053,10 @@ Utilities for setting the offset an element slides in from or out to.
 
 <!-- prettier-ignore -->
 ```css
-&:where(
-  :dir(ltr),
-  [dir="ltr"],
-  [dir="ltr"] *
-) {
+&:where(:dir(ltr), [dir="ltr"]) {
   --tw-enter-translate-x: <value>;
 }
-&:where(
-  :dir(rtl),
-  [dir="rtl"],
-  [dir="rtl"] *
-) {
+&:where(:dir(rtl), [dir="rtl"]) {
   --tw-enter-translate-x: calc(<value> * -1);
 }
 ```
@@ -1193,18 +1073,10 @@ Utilities for setting the offset an element slides in from or out to.
 
 <!-- prettier-ignore -->
 ```css
-&:where(
-  :dir(ltr),
-  [dir="ltr"],
-  [dir="ltr"] *
-) {
+&:where(:dir(ltr), [dir="ltr"]) {
   --tw-enter-translate-x: calc(<number> * var(--spacing) * -1);
 }
-&:where(
-  :dir(rtl),
-  [dir="rtl"],
-  [dir="rtl"] *
-) {
+&:where(:dir(rtl), [dir="rtl"]) {
   --tw-enter-translate-x: calc(<number> * var(--spacing));
 }
 ```
@@ -1221,19 +1093,11 @@ Utilities for setting the offset an element slides in from or out to.
 
 <!-- prettier-ignore -->
 ```css
-&:where(
-  :dir(ltr),
-  [dir="ltr"],
-  [dir="ltr"] *
-) {
+&:where(:dir(ltr), [dir="ltr"]) {
   --tw-enter-translate-x: calc(50 * var(--spacing) * -1);
   --tw-enter-translate-x: calc(0.5 * -100%);
 }
-&:where(
-  :dir(rtl),
-  [dir="rtl"],
-  [dir="rtl"] *
-) {
+&:where(:dir(rtl), [dir="rtl"]) {
   --tw-enter-translate-x: calc(50 * var(--spacing));
   --tw-enter-translate-x: calc(0.5 * 100%);
 }
@@ -1251,18 +1115,10 @@ Utilities for setting the offset an element slides in from or out to.
 
 <!-- prettier-ignore -->
 ```css
-&:where(
-  :dir(ltr),
-  [dir="ltr"],
-  [dir="ltr"] *
-) {
+&:where(:dir(ltr), [dir="ltr"]) {
   --tw-enter-translate-x: calc(1px * -1);
 }
-&:where(
-  :dir(rtl),
-  [dir="rtl"],
-  [dir="rtl"] *
-) {
+&:where(:dir(rtl), [dir="rtl"]) {
   --tw-enter-translate-x: 1px;
 }
 ```
@@ -1279,18 +1135,10 @@ Utilities for setting the offset an element slides in from or out to.
 
 <!-- prettier-ignore -->
 ```css
-&:where(
-  :dir(ltr),
-  [dir="ltr"],
-  [dir="ltr"] *
-) {
+&:where(:dir(ltr), [dir="ltr"]) {
   --tw-enter-translate-x: calc(var(<custom-property>) * -1);
 }
-&:where(
-  :dir(rtl),
-  [dir="rtl"],
-  [dir="rtl"] *
-) {
+&:where(:dir(rtl), [dir="rtl"]) {
   --tw-enter-translate-x: var(<custom-property>);
 }
 ```
@@ -1307,18 +1155,10 @@ Utilities for setting the offset an element slides in from or out to.
 
 <!-- prettier-ignore -->
 ```css
-&:where(
-  :dir(ltr),
-  [dir="ltr"],
-  [dir="ltr"] *
-) {
+&:where(:dir(ltr), [dir="ltr"]) {
   --tw-enter-translate-x: calc(<value> * -1);
 }
-&:where(
-  :dir(rtl),
-  [dir="rtl"],
-  [dir="rtl"] *
-) {
+&:where(:dir(rtl), [dir="rtl"]) {
   --tw-enter-translate-x: <value>;
 }
 ```
@@ -2043,18 +1883,10 @@ Utilities for setting the offset an element slides in from or out to.
 
 <!-- prettier-ignore -->
 ```css
-&:where(
-  :dir(ltr),
-  [dir="ltr"],
-  [dir="ltr"] *
-) {
+&:where(:dir(ltr), [dir="ltr"]) {
   --tw-exit-translate-x: calc(<number> * var(--spacing) * -1);
 }
-&:where(
-  :dir(rtl),
-  [dir="rtl"],
-  [dir="rtl"] *
-) {
+&:where(:dir(rtl), [dir="rtl"]) {
   --tw-exit-translate-x: calc(<number> * var(--spacing));
 }
 ```
@@ -2071,19 +1903,11 @@ Utilities for setting the offset an element slides in from or out to.
 
 <!-- prettier-ignore -->
 ```css
-&:where(
-  :dir(ltr),
-  [dir="ltr"],
-  [dir="ltr"] *
-) {
+&:where(:dir(ltr), [dir="ltr"]) {
   --tw-exit-translate-x: calc(50 * var(--spacing) * -1);
   --tw-exit-translate-x: calc(0.5 * -100%);
 }
-&:where(
-  :dir(rtl),
-  [dir="rtl"],
-  [dir="rtl"] *
-) {
+&:where(:dir(rtl), [dir="rtl"]) {
   --tw-exit-translate-x: calc(50 * var(--spacing));
   --tw-exit-translate-x: calc(0.5 * 100%);
 }
@@ -2101,18 +1925,10 @@ Utilities for setting the offset an element slides in from or out to.
 
 <!-- prettier-ignore -->
 ```css
-&:where(
-  :dir(ltr),
-  [dir="ltr"],
-  [dir="ltr"] *
-) {
+&:where(:dir(ltr), [dir="ltr"]) {
   --tw-exit-translate-x: calc(1px * -1);
 }
-&:where(
-  :dir(rtl),
-  [dir="rtl"],
-  [dir="rtl"] *
-) {
+&:where(:dir(rtl), [dir="rtl"]) {
   --tw-exit-translate-x: 1px;
 }
 ```
@@ -2129,18 +1945,10 @@ Utilities for setting the offset an element slides in from or out to.
 
 <!-- prettier-ignore -->
 ```css
-&:where(
-  :dir(ltr),
-  [dir="ltr"],
-  [dir="ltr"] *
-) {
+&:where(:dir(ltr), [dir="ltr"]) {
   --tw-exit-translate-x: calc(var(<custom-property>) * -1);
 }
-&:where(
-  :dir(rtl),
-  [dir="rtl"],
-  [dir="rtl"] *
-) {
+&:where(:dir(rtl), [dir="rtl"]) {
   --tw-exit-translate-x: var(<custom-property>);
 }
 ```
@@ -2157,18 +1965,10 @@ Utilities for setting the offset an element slides in from or out to.
 
 <!-- prettier-ignore -->
 ```css
-&:where(
-  :dir(ltr),
-  [dir="ltr"],
-  [dir="ltr"] *
-) {
+&:where(:dir(ltr), [dir="ltr"]) {
   --tw-exit-translate-x: calc(<value> * -1);
 }
-&:where(
-  :dir(rtl),
-  [dir="rtl"],
-  [dir="rtl"] *
-) {
+&:where(:dir(rtl), [dir="rtl"]) {
   --tw-exit-translate-x: <value>;
 }
 ```
@@ -2185,18 +1985,10 @@ Utilities for setting the offset an element slides in from or out to.
 
 <!-- prettier-ignore -->
 ```css
-&:where(
-  :dir(ltr),
-  [dir="ltr"],
-  [dir="ltr"] *
-) {
+&:where(:dir(ltr), [dir="ltr"]) {
   --tw-exit-translate-x: calc(<number> * var(--spacing));
 }
-&:where(
-  :dir(rtl),
-  [dir="rtl"],
-  [dir="rtl"] *
-) {
+&:where(:dir(rtl), [dir="rtl"]) {
   --tw-exit-translate-x: calc(<number> * var(--spacing) * -1);
 }
 ```
@@ -2213,19 +2005,11 @@ Utilities for setting the offset an element slides in from or out to.
 
 <!-- prettier-ignore -->
 ```css
-&:where(
-  :dir(ltr),
-  [dir="ltr"],
-  [dir="ltr"] *
-) {
+&:where(:dir(ltr), [dir="ltr"]) {
   --tw-exit-translate-x: calc(50 * var(--spacing));
   --tw-exit-translate-x: calc(0.5 * 100%);
 }
-&:where(
-  :dir(rtl),
-  [dir="rtl"],
-  [dir="rtl"] *
-) {
+&:where(:dir(rtl), [dir="rtl"]) {
   --tw-exit-translate-x: calc(50 * var(--spacing) * -1);
   --tw-exit-translate-x: calc(0.5 * -100%);
 }
@@ -2243,18 +2027,10 @@ Utilities for setting the offset an element slides in from or out to.
 
 <!-- prettier-ignore -->
 ```css
-&:where(
-  :dir(ltr),
-  [dir="ltr"],
-  [dir="ltr"] *
-) {
+&:where(:dir(ltr), [dir="ltr"]) {
   --tw-exit-translate-x: 1px;
 }
-&:where(
-  :dir(rtl),
-  [dir="rtl"],
-  [dir="rtl"] *
-) {
+&:where(:dir(rtl), [dir="rtl"]) {
   --tw-exit-translate-x: calc(1px * -1);
 }
 ```
@@ -2271,18 +2047,10 @@ Utilities for setting the offset an element slides in from or out to.
 
 <!-- prettier-ignore -->
 ```css
-&:where(
-  :dir(ltr),
-  [dir="ltr"],
-  [dir="ltr"] *
-) {
+&:where(:dir(ltr), [dir="ltr"]) {
   --tw-exit-translate-x: var(<custom-property>);
 }
-&:where(
-  :dir(rtl),
-  [dir="rtl"],
-  [dir="rtl"] *
-) {
+&:where(:dir(rtl), [dir="rtl"]) {
   --tw-exit-translate-x: calc(var(<custom-property>) * -1);
 }
 ```
@@ -2299,18 +2067,10 @@ Utilities for setting the offset an element slides in from or out to.
 
 <!-- prettier-ignore -->
 ```css
-&:where(
-  :dir(ltr),
-  [dir="ltr"],
-  [dir="ltr"] *
-) {
+&:where(:dir(ltr), [dir="ltr"]) {
   --tw-exit-translate-x: <value>;
 }
-&:where(
-  :dir(rtl),
-  [dir="rtl"],
-  [dir="rtl"] *
-) {
+&:where(:dir(rtl), [dir="rtl"]) {
   --tw-exit-translate-x: calc(<value> * -1);
 }
 ```
@@ -2359,18 +2119,10 @@ Utilities for setting the offset an element slides in from or out to.
 
 <!-- prettier-ignore -->
 ```css
-&:where(
-  :dir(ltr),
-  [dir="ltr"],
-  [dir="ltr"] *
-) {
+&:where(:dir(ltr), [dir="ltr"]) {
   --tw-exit-translate-x: calc(<number> * var(--spacing));
 }
-&:where(
-  :dir(rtl),
-  [dir="rtl"],
-  [dir="rtl"] *
-) {
+&:where(:dir(rtl), [dir="rtl"]) {
   --tw-exit-translate-x: calc(<number> * var(--spacing) * -1);
 }
 ```
@@ -2387,19 +2139,11 @@ Utilities for setting the offset an element slides in from or out to.
 
 <!-- prettier-ignore -->
 ```css
-&:where(
-  :dir(ltr),
-  [dir="ltr"],
-  [dir="ltr"] *
-) {
+&:where(:dir(ltr), [dir="ltr"]) {
   --tw-exit-translate-x: calc(50 * var(--spacing));
   --tw-exit-translate-x: calc(0.5 * 100%);
 }
-&:where(
-  :dir(rtl),
-  [dir="rtl"],
-  [dir="rtl"] *
-) {
+&:where(:dir(rtl), [dir="rtl"]) {
   --tw-exit-translate-x: calc(50 * var(--spacing) * -1);
   --tw-exit-translate-x: calc(0.5 * -100%);
 }
@@ -2417,18 +2161,10 @@ Utilities for setting the offset an element slides in from or out to.
 
 <!-- prettier-ignore -->
 ```css
-&:where(
-  :dir(ltr),
-  [dir="ltr"],
-  [dir="ltr"] *
-) {
+&:where(:dir(ltr), [dir="ltr"]) {
   --tw-exit-translate-x: 1px;
 }
-&:where(
-  :dir(rtl),
-  [dir="rtl"],
-  [dir="rtl"] *
-) {
+&:where(:dir(rtl), [dir="rtl"]) {
   --tw-exit-translate-x: calc(1px * -1);
 }
 ```
@@ -2445,18 +2181,10 @@ Utilities for setting the offset an element slides in from or out to.
 
 <!-- prettier-ignore -->
 ```css
-&:where(
-  :dir(ltr),
-  [dir="ltr"],
-  [dir="ltr"] *
-) {
+&:where(:dir(ltr), [dir="ltr"]) {
   --tw-exit-translate-x: var(<custom-property>);
 }
-&:where(
-  :dir(rtl),
-  [dir="rtl"],
-  [dir="rtl"] *
-) {
+&:where(:dir(rtl), [dir="rtl"]) {
   --tw-exit-translate-x: calc(var(<custom-property>) * -1);
 }
 ```
@@ -2473,18 +2201,10 @@ Utilities for setting the offset an element slides in from or out to.
 
 <!-- prettier-ignore -->
 ```css
-&:where(
-  :dir(ltr),
-  [dir="ltr"],
-  [dir="ltr"] *
-) {
+&:where(:dir(ltr), [dir="ltr"]) {
   --tw-exit-translate-x: <value>;
 }
-&:where(
-  :dir(rtl),
-  [dir="rtl"],
-  [dir="rtl"] *
-) {
+&:where(:dir(rtl), [dir="rtl"]) {
   --tw-exit-translate-x: calc(<value> * -1);
 }
 ```
@@ -2501,18 +2221,10 @@ Utilities for setting the offset an element slides in from or out to.
 
 <!-- prettier-ignore -->
 ```css
-&:where(
-  :dir(ltr),
-  [dir="ltr"],
-  [dir="ltr"] *
-) {
+&:where(:dir(ltr), [dir="ltr"]) {
   --tw-exit-translate-x: calc(<number> * var(--spacing) * -1);
 }
-&:where(
-  :dir(rtl),
-  [dir="rtl"],
-  [dir="rtl"] *
-) {
+&:where(:dir(rtl), [dir="rtl"]) {
   --tw-exit-translate-x: calc(<number> * var(--spacing));
 }
 ```
@@ -2529,19 +2241,11 @@ Utilities for setting the offset an element slides in from or out to.
 
 <!-- prettier-ignore -->
 ```css
-&:where(
-  :dir(ltr),
-  [dir="ltr"],
-  [dir="ltr"] *
-) {
+&:where(:dir(ltr), [dir="ltr"]) {
   --tw-exit-translate-x: calc(50 * var(--spacing) * -1);
   --tw-exit-translate-x: calc(0.5 * -100%);
 }
-&:where(
-  :dir(rtl),
-  [dir="rtl"],
-  [dir="rtl"] *
-) {
+&:where(:dir(rtl), [dir="rtl"]) {
   --tw-exit-translate-x: calc(50 * var(--spacing));
   --tw-exit-translate-x: calc(0.5 * 100%);
 }
@@ -2559,18 +2263,10 @@ Utilities for setting the offset an element slides in from or out to.
 
 <!-- prettier-ignore -->
 ```css
-&:where(
-  :dir(ltr),
-  [dir="ltr"],
-  [dir="ltr"] *
-) {
+&:where(:dir(ltr), [dir="ltr"]) {
   --tw-exit-translate-x: calc(1px * -1);
 }
-&:where(
-  :dir(rtl),
-  [dir="rtl"],
-  [dir="rtl"] *
-) {
+&:where(:dir(rtl), [dir="rtl"]) {
   --tw-exit-translate-x: 1px;
 }
 ```
@@ -2587,18 +2283,10 @@ Utilities for setting the offset an element slides in from or out to.
 
 <!-- prettier-ignore -->
 ```css
-&:where(
-  :dir(ltr),
-  [dir="ltr"],
-  [dir="ltr"] *
-) {
+&:where(:dir(ltr), [dir="ltr"]) {
   --tw-exit-translate-x: calc(var(<custom-property>) * -1);
 }
-&:where(
-  :dir(rtl),
-  [dir="rtl"],
-  [dir="rtl"] *
-) {
+&:where(:dir(rtl), [dir="rtl"]) {
   --tw-exit-translate-x: var(<custom-property>);
 }
 ```
@@ -2615,18 +2303,10 @@ Utilities for setting the offset an element slides in from or out to.
 
 <!-- prettier-ignore -->
 ```css
-&:where(
-  :dir(ltr),
-  [dir="ltr"],
-  [dir="ltr"] *
-) {
+&:where(:dir(ltr), [dir="ltr"]) {
   --tw-exit-translate-x: calc(<value> * -1);
 }
-&:where(
-  :dir(rtl),
-  [dir="rtl"],
-  [dir="rtl"] *
-) {
+&:where(:dir(rtl), [dir="rtl"]) {
   --tw-exit-translate-x: <value>;
 }
 ```

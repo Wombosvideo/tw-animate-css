@@ -563,13 +563,28 @@
   }
 }
 @utility slide-in-from-start-* {
-  &:where(:dir(ltr), [dir="ltr"], [dir="ltr"] *) {
+  /* prettier-ignore */
+  @supports not selector(:dir(ltr)) {
+    &:where([dir="ltr"] *:not([dir="rtl"], [dir="ltr"] [dir="rtl"] *), [dir="rtl"] [dir="ltr"] *:not([dir="rtl"], [dir="rtl"] [dir="ltr"] [dir="rtl"] *)) {
+      --tw-enter-translate-x: calc(--value(number) * var(--spacing) * -1);
+      --tw-enter-translate-x: calc(--value(--percentage-*, --percentage-translate-*) * -100%);
+      --tw-enter-translate-x: calc(--value(ratio) * -100%);
+      --tw-enter-translate-x: calc(--value(--translate-*, --length-translate-*, [*]) * -1);
+    }
+    &:where([dir="rtl"] *:not([dir="ltr"], [dir="rtl"] [dir="ltr"] *), [dir="ltr"] [dir="rtl"] *:not([dir="ltr"], [dir="ltr"] [dir="rtl"] [dir="ltr"] *)) {
+      --tw-enter-translate-x: calc(--value(number) * var(--spacing));
+      --tw-enter-translate-x: calc(--value(--percentage-*, --percentage-translate-*) * 100%);
+      --tw-enter-translate-x: calc(--value(ratio) * 100%);
+      --tw-enter-translate-x: --value(--translate-*, --length-translate-*, [*]);
+    }
+  }
+  &:where(:dir(ltr), [dir="ltr"]) {
     --tw-enter-translate-x: calc(--value(number) * var(--spacing) * -1);
     --tw-enter-translate-x: calc(--value(--percentage-*, --percentage-translate-*) * -100%);
     --tw-enter-translate-x: calc(--value(ratio) * -100%);
     --tw-enter-translate-x: calc(--value(--translate-*, --length-translate-*, [*]) * -1);
   }
-  &:where(:dir(rtl), [dir="rtl"], [dir="rtl"] *) {
+  &:where(:dir(rtl), [dir="rtl"]) {
     --tw-enter-translate-x: calc(--value(number) * var(--spacing));
     --tw-enter-translate-x: calc(--value(--percentage-*, --percentage-translate-*) * 100%);
     --tw-enter-translate-x: calc(--value(ratio) * 100%);
@@ -577,13 +592,28 @@
   }
 }
 @utility -slide-in-from-start-* {
-  &:where(:dir(ltr), [dir="ltr"], [dir="ltr"] *) {
+  /* prettier-ignore */
+  @supports not selector(:dir(ltr)) {
+    &:where([dir="ltr"] *:not([dir="rtl"], [dir="ltr"] [dir="rtl"] *), [dir="rtl"] [dir="ltr"] *:not([dir="rtl"], [dir="rtl"] [dir="ltr"] [dir="rtl"] *)) {
+      --tw-enter-translate-x: calc(--value(number) * var(--spacing));
+      --tw-enter-translate-x: calc(--value(--percentage-*, --percentage-translate-*) * 100%);
+      --tw-enter-translate-x: calc(--value(ratio) * 100%);
+      --tw-enter-translate-x: --value(--translate-*, --length-translate-*, [*]);
+    }
+    &:where([dir="rtl"] *:not([dir="ltr"], [dir="rtl"] [dir="ltr"] *), [dir="ltr"] [dir="rtl"] *:not([dir="ltr"], [dir="ltr"] [dir="rtl"] [dir="ltr"] *)) {
+      --tw-enter-translate-x: calc(--value(number) * var(--spacing) * -1);
+      --tw-enter-translate-x: calc(--value(--percentage-*, --percentage-translate-*) * -100%);
+      --tw-enter-translate-x: calc(--value(ratio) * -100%);
+      --tw-enter-translate-x: calc(--value(--translate-*, --length-translate-*, [*]) * -1);
+    }
+  }
+  &:where(:dir(ltr), [dir="ltr"]) {
     --tw-enter-translate-x: calc(--value(number) * var(--spacing));
     --tw-enter-translate-x: calc(--value(--percentage-*, --percentage-translate-*) * 100%);
     --tw-enter-translate-x: calc(--value(ratio) * 100%);
     --tw-enter-translate-x: --value(--translate-*, --length-translate-*, [*]);
   }
-  &:where(:dir(rtl), [dir="rtl"], [dir="rtl"] *) {
+  &:where(:dir(rtl), [dir="rtl"]) {
     --tw-enter-translate-x: calc(--value(number) * var(--spacing) * -1);
     --tw-enter-translate-x: calc(--value(--percentage-*, --percentage-translate-*) * -100%);
     --tw-enter-translate-x: calc(--value(ratio) * -100%);
@@ -599,13 +629,28 @@
   }
 }
 @utility slide-in-from-end-* {
-  &:where(:dir(ltr), [dir="ltr"], [dir="ltr"] *) {
+  /* prettier-ignore */
+  @supports not selector(:dir(ltr)) {
+    &:where([dir="ltr"] *:not([dir="rtl"], [dir="ltr"] [dir="rtl"] *), [dir="rtl"] [dir="ltr"] *:not([dir="rtl"], [dir="rtl"] [dir="ltr"] [dir="rtl"] *)) {
+      --tw-enter-translate-x: calc(--value(number) * var(--spacing));
+      --tw-enter-translate-x: calc(--value(--percentage-*, --percentage-translate-*) * 100%);
+      --tw-enter-translate-x: calc(--value(ratio) * 100%);
+      --tw-enter-translate-x: --value(--translate-*, --length-translate-*, [*]);
+    }
+    &:where([dir="rtl"] *:not([dir="ltr"], [dir="rtl"] [dir="ltr"] *), [dir="ltr"] [dir="rtl"] *:not([dir="ltr"], [dir="ltr"] [dir="rtl"] [dir="ltr"] *)) {
+      --tw-enter-translate-x: calc(--value(number) * var(--spacing) * -1);
+      --tw-enter-translate-x: calc(--value(--percentage-*, --percentage-translate-*) * -100%);
+      --tw-enter-translate-x: calc(--value(ratio) * -100%);
+      --tw-enter-translate-x: calc(--value(--translate-*, --length-translate-*, [*]) * -1);
+    }
+  }
+  &:where(:dir(ltr), [dir="ltr"]) {
     --tw-enter-translate-x: calc(--value(number) * var(--spacing));
     --tw-enter-translate-x: calc(--value(--percentage-*, --percentage-translate-*) * 100%);
     --tw-enter-translate-x: calc(--value(ratio) * 100%);
     --tw-enter-translate-x: --value(--translate-*, --length-translate-*, [*]);
   }
-  &:where(:dir(rtl), [dir="rtl"], [dir="rtl"] *) {
+  &:where(:dir(rtl), [dir="rtl"]) {
     --tw-enter-translate-x: calc(--value(number) * var(--spacing) * -1);
     --tw-enter-translate-x: calc(--value(--percentage-*, --percentage-translate-*) * -100%);
     --tw-enter-translate-x: calc(--value(ratio) * -100%);
@@ -613,13 +658,28 @@
   }
 }
 @utility -slide-in-from-end-* {
-  &:where(:dir(ltr), [dir="ltr"], [dir="ltr"] *) {
+  /* prettier-ignore */
+  @supports not selector(:dir(ltr)) {
+    &:where([dir="ltr"] *:not([dir="rtl"], [dir="ltr"] [dir="rtl"] *), [dir="rtl"] [dir="ltr"] *:not([dir="rtl"], [dir="rtl"] [dir="ltr"] [dir="rtl"] *)) {
+      --tw-enter-translate-x: calc(--value(number) * var(--spacing) * -1);
+      --tw-enter-translate-x: calc(--value(--percentage-*, --percentage-translate-*) * -100%);
+      --tw-enter-translate-x: calc(--value(ratio) * -100%);
+      --tw-enter-translate-x: calc(--value(--translate-*, --length-translate-*, [*]) * -1);
+    }
+    &:where([dir="rtl"] *:not([dir="ltr"], [dir="rtl"] [dir="ltr"] *), [dir="ltr"] [dir="rtl"] *:not([dir="ltr"], [dir="ltr"] [dir="rtl"] [dir="ltr"] *)) {
+      --tw-enter-translate-x: calc(--value(number) * var(--spacing));
+      --tw-enter-translate-x: calc(--value(--percentage-*, --percentage-translate-*) * 100%);
+      --tw-enter-translate-x: calc(--value(ratio) * 100%);
+      --tw-enter-translate-x: --value(--translate-*, --length-translate-*, [*]);
+    }
+  }
+  &:where(:dir(ltr), [dir="ltr"]) {
     --tw-enter-translate-x: calc(--value(number) * var(--spacing) * -1);
     --tw-enter-translate-x: calc(--value(--percentage-*, --percentage-translate-*) * -100%);
     --tw-enter-translate-x: calc(--value(ratio) * -100%);
     --tw-enter-translate-x: calc(--value(--translate-*, --length-translate-*, [*]) * -1);
   }
-  &:where(:dir(rtl), [dir="rtl"], [dir="rtl"] *) {
+  &:where(:dir(rtl), [dir="rtl"]) {
     --tw-enter-translate-x: calc(--value(number) * var(--spacing));
     --tw-enter-translate-x: calc(--value(--percentage-*, --percentage-translate-*) * 100%);
     --tw-enter-translate-x: calc(--value(ratio) * 100%);
@@ -696,13 +756,28 @@
   }
 }
 @utility slide-out-to-start-* {
-  &:where(:dir(ltr), [dir="ltr"], [dir="ltr"] *) {
+  /* prettier-ignore */
+  @supports not selector(:dir(ltr)) {
+    &:where([dir="ltr"] *:not([dir="rtl"], [dir="ltr"] [dir="rtl"] *), [dir="rtl"] [dir="ltr"] *:not([dir="rtl"], [dir="rtl"] [dir="ltr"] [dir="rtl"] *)) {
+      --tw-exit-translate-x: calc(--value(number) * var(--spacing) * -1);
+      --tw-exit-translate-x: calc(--value(--percentage-*, --percentage-translate-*) * -100%);
+      --tw-exit-translate-x: calc(--value(ratio) * -100%);
+      --tw-exit-translate-x: calc(--value(--translate-*, --length-translate-*, [*]) * -1);
+    }
+    &:where([dir="rtl"] *:not([dir="ltr"], [dir="rtl"] [dir="ltr"] *), [dir="ltr"] [dir="rtl"] *:not([dir="ltr"], [dir="ltr"] [dir="rtl"] [dir="ltr"] *)) {
+      --tw-exit-translate-x: calc(--value(number) * var(--spacing));
+      --tw-exit-translate-x: calc(--value(--percentage-*, --percentage-translate-*) * 100%);
+      --tw-exit-translate-x: calc(--value(ratio) * 100%);
+      --tw-exit-translate-x: --value(--translate-*, --length-translate-*, [*]);
+    }
+  }
+  &:where(:dir(ltr), [dir="ltr"]) {
     --tw-exit-translate-x: calc(--value(number) * var(--spacing) * -1);
     --tw-exit-translate-x: calc(--value(--percentage-*, --percentage-translate-*) * -100%);
     --tw-exit-translate-x: calc(--value(ratio) * -100%);
     --tw-exit-translate-x: calc(--value(--translate-*, --length-translate-*, [*]) * -1);
   }
-  &:where(:dir(rtl), [dir="rtl"], [dir="rtl"] *) {
+  &:where(:dir(rtl), [dir="rtl"]) {
     --tw-exit-translate-x: calc(--value(number) * var(--spacing));
     --tw-exit-translate-x: calc(--value(--percentage-*, --percentage-translate-*) * 100%);
     --tw-exit-translate-x: calc(--value(ratio) * 100%);
@@ -710,13 +785,28 @@
   }
 }
 @utility -slide-out-to-start-* {
-  &:where(:dir(ltr), [dir="ltr"], [dir="ltr"] *) {
+  /* prettier-ignore */
+  @supports not selector(:dir(ltr)) {
+    &:where([dir="ltr"] *:not([dir="rtl"], [dir="ltr"] [dir="rtl"] *), [dir="rtl"] [dir="ltr"] *:not([dir="rtl"], [dir="rtl"] [dir="ltr"] [dir="rtl"] *)) {
+      --tw-exit-translate-x: calc(--value(number) * var(--spacing));
+      --tw-exit-translate-x: calc(--value(--percentage-*, --percentage-translate-*) * 100%);
+      --tw-exit-translate-x: calc(--value(ratio) * 100%);
+      --tw-exit-translate-x: --value(--translate-*, --length-translate-*, [*]);
+    }
+    &:where([dir="rtl"] *:not([dir="ltr"], [dir="rtl"] [dir="ltr"] *), [dir="ltr"] [dir="rtl"] *:not([dir="ltr"], [dir="ltr"] [dir="rtl"] [dir="ltr"] *)) {
+      --tw-exit-translate-x: calc(--value(number) * var(--spacing) * -1);
+      --tw-exit-translate-x: calc(--value(--percentage-*, --percentage-translate-*) * -100%);
+      --tw-exit-translate-x: calc(--value(ratio) * -100%);
+      --tw-exit-translate-x: calc(--value(--translate-*, --length-translate-*, [*]) * -1);
+    }
+  }
+  &:where(:dir(ltr), [dir="ltr"]) {
     --tw-exit-translate-x: calc(--value(number) * var(--spacing));
     --tw-exit-translate-x: calc(--value(--percentage-*, --percentage-translate-*) * 100%);
     --tw-exit-translate-x: calc(--value(ratio) * 100%);
     --tw-exit-translate-x: --value(--translate-*, --length-translate-*, [*]);
   }
-  &:where(:dir(rtl), [dir="rtl"], [dir="rtl"] *) {
+  &:where(:dir(rtl), [dir="rtl"]) {
     --tw-exit-translate-x: calc(--value(number) * var(--spacing) * -1);
     --tw-exit-translate-x: calc(--value(--percentage-*, --percentage-translate-*) * -100%);
     --tw-exit-translate-x: calc(--value(ratio) * -100%);
@@ -732,13 +822,28 @@
   }
 }
 @utility slide-out-to-end-* {
-  &:where(:dir(ltr), [dir="ltr"], [dir="ltr"] *) {
+  /* prettier-ignore */
+  @supports not selector(:dir(ltr)) {
+    &:where([dir="ltr"] *:not([dir="rtl"], [dir="ltr"] [dir="rtl"] *), [dir="rtl"] [dir="ltr"] *:not([dir="rtl"], [dir="rtl"] [dir="ltr"] [dir="rtl"] *)) {
+      --tw-exit-translate-x: calc(--value(number) * var(--spacing));
+      --tw-exit-translate-x: calc(--value(--percentage-*, --percentage-translate-*) * 100%);
+      --tw-exit-translate-x: calc(--value(ratio) * 100%);
+      --tw-exit-translate-x: --value(--translate-*, --length-translate-*, [*]);
+    }
+    &:where([dir="rtl"] *:not([dir="ltr"], [dir="rtl"] [dir="ltr"] *), [dir="ltr"] [dir="rtl"] *:not([dir="ltr"], [dir="ltr"] [dir="rtl"] [dir="ltr"] *)) {
+      --tw-exit-translate-x: calc(--value(number) * var(--spacing) * -1);
+      --tw-exit-translate-x: calc(--value(--percentage-*, --percentage-translate-*) * -100%);
+      --tw-exit-translate-x: calc(--value(ratio) * -100%);
+      --tw-exit-translate-x: calc(--value(--translate-*, --length-translate-*, [*]) * -1);
+    }
+  }
+  &:where(:dir(ltr), [dir="ltr"]) {
     --tw-exit-translate-x: calc(--value(number) * var(--spacing));
     --tw-exit-translate-x: calc(--value(--percentage-*, --percentage-translate-*) * 100%);
     --tw-exit-translate-x: calc(--value(ratio) * 100%);
     --tw-exit-translate-x: --value(--translate-*, --length-translate-*, [*]);
   }
-  &:where(:dir(rtl), [dir="rtl"], [dir="rtl"] *) {
+  &:where(:dir(rtl), [dir="rtl"]) {
     --tw-exit-translate-x: calc(--value(number) * var(--spacing) * -1);
     --tw-exit-translate-x: calc(--value(--percentage-*, --percentage-translate-*) * -100%);
     --tw-exit-translate-x: calc(--value(ratio) * -100%);
@@ -746,13 +851,28 @@
   }
 }
 @utility -slide-out-to-end-* {
-  &:where(:dir(ltr), [dir="ltr"], [dir="ltr"] *) {
+  /* prettier-ignore */
+  @supports not selector(:dir(ltr)) {
+    &:where([dir="ltr"] *:not([dir="rtl"], [dir="ltr"] [dir="rtl"] *), [dir="rtl"] [dir="ltr"] *:not([dir="rtl"], [dir="rtl"] [dir="ltr"] [dir="rtl"] *)) {
+      --tw-exit-translate-x: calc(--value(number) * var(--spacing) * -1);
+      --tw-exit-translate-x: calc(--value(--percentage-*, --percentage-translate-*) * -100%);
+      --tw-exit-translate-x: calc(--value(ratio) * -100%);
+      --tw-exit-translate-x: calc(--value(--translate-*, --length-translate-*, [*]) * -1);
+    }
+    &:where([dir="rtl"] *:not([dir="ltr"], [dir="rtl"] [dir="ltr"] *), [dir="ltr"] [dir="rtl"] *:not([dir="ltr"], [dir="ltr"] [dir="rtl"] [dir="ltr"] *)) {
+      --tw-exit-translate-x: calc(--value(number) * var(--spacing));
+      --tw-exit-translate-x: calc(--value(--percentage-*, --percentage-translate-*) * 100%);
+      --tw-exit-translate-x: calc(--value(ratio) * 100%);
+      --tw-exit-translate-x: --value(--translate-*, --length-translate-*, [*]);
+    }
+  }
+  &:where(:dir(ltr), [dir="ltr"]) {
     --tw-exit-translate-x: calc(--value(number) * var(--spacing) * -1);
     --tw-exit-translate-x: calc(--value(--percentage-*, --percentage-translate-*) * -100%);
     --tw-exit-translate-x: calc(--value(ratio) * -100%);
     --tw-exit-translate-x: calc(--value(--translate-*, --length-translate-*, [*]) * -1);
   }
-  &:where(:dir(rtl), [dir="rtl"], [dir="rtl"] *) {
+  &:where(:dir(rtl), [dir="rtl"]) {
     --tw-exit-translate-x: calc(--value(number) * var(--spacing));
     --tw-exit-translate-x: calc(--value(--percentage-*, --percentage-translate-*) * 100%);
     --tw-exit-translate-x: calc(--value(ratio) * 100%);
