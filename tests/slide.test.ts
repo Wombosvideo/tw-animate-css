@@ -11,6 +11,7 @@ import { describe, test } from "node:test";
 import {
   declarations,
   designSystem,
+  dist,
   distPrefix,
   matchSnapshot,
   root,
@@ -69,4 +70,43 @@ describe(`Tailwind CSS ${version}: slide values`, async () => {
       matchSnapshot(name, `${lines.join("\n")}\n`);
     });
   }
+});
+
+/**
+ * A start or end slide follows the element's own direction, the nearest `dir` around it, as `:dir()` reads it.
+ * A descendant part such as `[dir="rtl"] *` also matches inside an LTR block on an RTL page, and wins by source order.
+ */
+describe(`Tailwind CSS ${version}: start and end slides follow the nearest direction`, async () => {
+  const system = await designSystem();
+  const startEnd = slides
+    .filter((name) => /-(start|end)(-\*)?$/.test(name))
+    .map((name) => (name.endsWith("-*") ? name.slice(0, -1) + "4" : name));
+
+  test("the built files hold no descendant direction part", () => {
+    for (const file of [dist, distPrefix]) {
+      const parts = readFileSync(file, "utf8").match(/\[dir="(?:ltr|rtl)"\]\s*\*/g);
+      assert.deepEqual(parts, null, file);
+    }
+  });
+
+  // An element with no `dir` of its own, in `<div dir="ltr">` on `<html dir="rtl">`
+  const matches = (part: string) => {
+    const dir = /^:dir\((ltr|rtl)\)$/.exec(part);
+    if (dir) return dir[1] === "ltr";
+    if (/^\[dir="(?:ltr|rtl)"\]$/.test(part)) return false;
+    if (/^\[dir="(?:ltr|rtl)"\]\s*\*$/.test(part)) return true;
+    throw new Error(`Unknown direction part ${part}`);
+  };
+
+  test(`${startEnd.length} start and end slides read ltr in an LTR block on an RTL page`, () => {
+    const css = system.candidatesToCss(startEnd);
+    for (const [i, className] of startEnd.entries()) {
+      const rules = [...css[i]!.matchAll(/(:where\((.*)\)|:dir\((?:ltr|rtl)\))\s*\{/g)];
+      assert.equal(rules.length, 2, className);
+      const winner = rules
+        .filter(([, selector, list]) => (list ?? selector).split(/,\s*/).some(matches))
+        .at(-1);
+      assert.match(winner?.[1] ?? "", /:dir\(ltr\)/, className);
+    }
+  });
 });

@@ -66,7 +66,7 @@ pnpm test 4.2     # one minor, or one exact version such as 4.2.4
 There are three test files, each run with `node:test`:
 
 - `tests/utilities.test.ts` holds a table of classes and the declarations each one compiles to, with at least one row for every `@utility` and animation in `src/tw-animate.css`. Add a row when you add a utility, or the coverage test fails.
-- `tests/slide.test.ts` records what every slide utility compiles to for each kind of value: bare numbers, fractions, theme keys, CSS variables and arbitrary values.
+- `tests/slide.test.ts` records what every slide utility compiles to for each kind of value: bare numbers, fractions, theme keys, CSS variables and arbitrary values, and checks that start and end slides follow the nearest `dir`.
 - `tests/fixtures.test.ts` scans real repos that use this package with Tailwind's own scanner, checks that every class from this package it finds compiles, and records the CSS per repo.
 
 ### Adding a fixture
