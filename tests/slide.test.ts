@@ -163,7 +163,7 @@ describe(`Tailwind CSS ${version}: start and end slides follow the nearest direc
       .at(-1)
       ?.selector.match(/ltr|rtl/)?.[0];
 
-  // Each chain starts at `<html dir="rtl">`, then `<body>`
+  // Each chain starts at `<html dir="...">`, then `<body>`
   const rows: [string, boolean, Chain, string | undefined][] = [
     ["a whole RTL page, with :dir()", true, ["rtl", undefined, undefined], "rtl"],
     ["an LTR block on an RTL page, with :dir()", true, ["rtl", undefined, "ltr", undefined], "ltr"],
@@ -186,6 +186,13 @@ describe(`Tailwind CSS ${version}: start and end slides follow the nearest direc
       false,
       ["rtl", undefined, "ltr", "rtl"],
       "rtl",
+    ],
+    ["a whole LTR page, without :dir()", false, ["ltr", undefined, undefined], "ltr"],
+    [
+      "an LTR block in an RTL block on an LTR page, without :dir()",
+      false,
+      ["ltr", undefined, "rtl", "ltr", undefined],
+      "ltr",
     ],
     [
       "three direction switches, without :dir()",
